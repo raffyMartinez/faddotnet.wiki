@@ -6,7 +6,7 @@ The fisher, fishing vessel and fishing gear inventory database is part of the Fi
 |2. A target area already defined in the database||
 |3.A target area with at least one enumerator |[Enumerators](https://github.com/raffyMartinez/faddotnet/wiki/Enumerators)|
 
- If we already accomplished the three prerequisites, then we can proceed with using the fishers, vessels and fishing gear inventory database.  If you are interested, there is also a longer version of this document.
+ If we already accomplished the three prerequisites, then we can proceed with using the fishers, vessels and fishing gear inventory database.
 
 When we conduct a fisheries inventory for fishers, vessels, and gears, we are actually doing a project. It is a project because determining how many fishers, boats, and gears are found in a location is definitely time bound. This activity has a definite beginning and end. When we do another inventory in the future, that will be another project.
 
