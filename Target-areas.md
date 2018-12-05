@@ -1,0 +1,26 @@
+Target areas are where a collection of fish landing sites are located. While there is no hard rule what defines a target area, usually it is a contiguous coastline, or a recognized ecosystem which can stretch in size from coves, to bays, to entire islands, or can be as large as biodiversity areas.
+
+In this example, we will use Boracay as an example because there was a recent concern regarding the status of ecosystem health of the island due to the effects of tourism. In our example, we wish to find out what is the status of the fisheries in the island and vicinity and we do this by conducting a fishery stock assessment. A healthy fisheries would not only provide a secure food source for the island's residents, it would also provide excellent income since the price of fish would be relatively higher compared to areas outside Boracay due to the spending power of tourists.
+
+So to create a new target area, we right click on the Database item that is found on the Navigation pane and choose New target area in the menu.
+
+![new aoi](https://user-images.githubusercontent.com/32430299/49494966-6ea9ab80-f89c-11e8-9b4a-8560afe537a0.jpg)
+
+You will be asked for the details of the new Target Area/AOI.
+
+![addnewaoi](https://user-images.githubusercontent.com/32430299/49495019-97ca3c00-f89c-11e8-9730-c1166503dd59.jpg)
+
+|Part|Description|
+|----|--------|
+|1. Target area name|the name of the target area. This is required|
+|2. Code|Code for the target area. The code is from one to five characters long and is used for reference numbers. Codes are checked for uniqueness and duplicated codes will not be accepted. This is required|
+|3. Grid25 tab|this tab contains the information for the Grid25 fishing ground for the target area. For new fishery stock assessment projects, the use of the Grid25 map is required. You will not be able to enter sampling data if this is not provided.|
+|4. Other grid tab|used to define a fishing grid that other than Grid25. This is the older version of the grid map which is based on one nautical mile sized grids. This is only used for databases encoded using earlier versions of FAD|
+|5. MBR tab|used to define the MBR or minimum bounding rectangle of the study area|
+|6. UTM zone selection|There are only 2 choices, Zone 50 and Zone 51. Zone 50 is used if the target area is in Palawan and vicinity. Zone 51 is used for other areas in the Philippines.|
+|7. Description and extent of Grid25 fishing ground grid maps|This is where we enter the extent of the fishing ground for the target area. We can use one or more maps per target area.<br>**NOTE:**If this information is missing, you will not be able to encode sampling data.|
+|8. Remove a map|used to remove a grid map|
+|9. Add a map|used to add a grid map|
+
+The most important task that we have to do is to define the extent of the fishing ground of our target area. In order to do this, we use gridded maps of our fishing ground. We can use one or more maps for our fishing ground. It is encouraged to use more than one map in order to avoid squeezing into one map our gridded fishing ground. If we have a large fishing ground and is fitted into one piece of paper, it will always result in a very small grids that is hard to read and easy to commit mistakes.
+
