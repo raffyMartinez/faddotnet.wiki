@@ -18,7 +18,7 @@ You will be asked for the details of the new Target Area/AOI.
 |4. Other grid tab|used to define a fishing grid that other than Grid25. This is the older version of the grid map which is based on one nautical mile sized grids. This is only used for databases encoded using earlier versions of FAD|
 |5. MBR tab|used to define the MBR or minimum bounding rectangle of the study area|
 |6. UTM zone selection|There are only 2 choices, Zone 50 and Zone 51. Zone 50 is used if the target area is in Palawan and vicinity. Zone 51 is used for other areas in the Philippines.|
-|7. Description and extent of Grid25 fishing ground grid maps|This is where we enter the extent of the fishing ground for the target area. We can use one or more maps per target area.<br>**NOTE:**If this information is missing, you will not be able to encode sampling data.|
+|7. Description and extent of Grid25 fishing ground grid maps|This is where we enter the extent of the fishing ground for the target area. We can use one or more maps per target area.<br> **NOTE:** If this information is missing, you will not be able to encode sampling data.|
 |8. Remove a map|used to remove a grid map|
 |9. Add a map|used to add a grid map|
 
