@@ -51,18 +51,20 @@ Using the right-click menu on our inventory project (1), we select  Add fisher a
 
 The form for encoding fisher and vessel data at the sitio or barangay appears. It will ask from you the following information.
 
-![form encode fisher and boat](https://user-images.githubusercontent.com/32430299/49488546-09e15780-f882-11e8-8584-c2c1c4b0fde7.jpg)
+|Form|Field|
+|---|---|
+|![form encode fisher and boat](https://user-images.githubusercontent.com/32430299/49488546-09e15780-f882-11e8-8584-c2c1c4b0fde7.jpg)|
 
-1. Province - required
-2. Municipality -required
-3. Barangay -required
-4. Sitio – optional and maybe left blank. Do not put “none” or “not applicable” otherwise you will be entering a sitio with a name of none.
-5. Number of fishers – required
-6. Number of commercial fishing vessels – required
-7. Number of municipal motorized vessels – required
-8. Number of municipal non-motorized vessels-required
-9. Date of survey – required
-10. Name of enumerator – required
+1. Province - required<br>
+2. Municipality -required<br>
+3. Barangay -required<br>
+4. Sitio – optional and maybe left blank. Do not put “none” or “not applicable” otherwise you will be entering a sitio with a name of none.<br>
+5. Number of fishers – required<br>
+6. Number of commercial fishing vessels – required<br>
+7. Number of municipal motorized vessels – required<br>
+8. Number of municipal non-motorized vessels-required<br>
+9. Date of survey – required<br>
+10. Name of enumerator – required<br>|
 
 
 
