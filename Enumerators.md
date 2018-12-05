@@ -57,6 +57,26 @@ The list will be updated after clicking on the OK button.
 
 ## Exporting and importing enumerators
 
+You can export or import the list of enumerators in a target area.
+
+To export enumerators, click on the export button on the toolbar. Provide a filename for the file. Currently, xml is the working file format for exporting enumerators.
+
+To import enumerators, click on the import button. Provide the filename of the xml file that contains the enumerator data.
+
+## Adding a new enumerator name while encoding inventory or fish catch assessment data
+
+When you type an enumerator’s name and it is not found in the dropdown list of enumerators, the database will inform you of that using this message
+
+![new enumerator name not found](https://user-images.githubusercontent.com/32430299/49486898-2d54d400-f87b-11e8-9fc4-3df750f073a6.jpg)
+
+Click on the Yes button if you want to add the new name to the database.
+
+You will then be asked to provide more details regarding the new enumerator.
+
+![enumerator detail 1](https://user-images.githubusercontent.com/32430299/49486913-465d8500-f87b-11e8-827f-0f06b1be0466.jpg)
+
+After completing all the fields, press on the OK button to save the new enumerator.
+
 
 
 
