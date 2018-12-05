@@ -2,6 +2,6 @@ The fisher, fishing vessel and fishing gear inventory database is part of the Fi
 
 |Requirement|Reading material|
 |---|---|
-|1. A computer with the fisheries assessment database already installed|[installing FAD](https://github.com/raffyMartinez/faddotnet/wiki/Installing-FAD), [installing mapping component (optional)](https://github.com/raffyMartinez/faddotnet/wiki/Installing-the-mapping-component), [the installation folder](https://github.com/raffyMartinez/faddotnet/wiki/Opening-FAD-for-the-first-time)[opening FAD for the first time](https://github.com/raffyMartinez/faddotnet/wiki/Opening-FAD-for-the-first-time)|
+|1. A computer with the fisheries assessment database already installed|[installing FAD](https://github.com/raffyMartinez/faddotnet/wiki/Installing-FAD), [installing mapping component (optional)](https://github.com/raffyMartinez/faddotnet/wiki/Installing-the-mapping-component), [the installation folder](https://github.com/raffyMartinez/faddotnet/wiki/Opening-FAD-for-the-first-time), [opening FAD for the first time](https://github.com/raffyMartinez/faddotnet/wiki/Opening-FAD-for-the-first-time)|
 |2. A target area already defined in the database||
 |3.A target area with at least one enumerator |[enumerators](https://github.com/raffyMartinez/faddotnet/wiki/Enumerators)|
