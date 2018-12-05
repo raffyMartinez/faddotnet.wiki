@@ -12,3 +12,5 @@ Two of these folders (LGUs and Ph) contain GIS shapefiles that we will use when 
 The content of the other folder, Database, folder is shown below.
 
 ![mdb in database folder](https://user-images.githubusercontent.com/32430299/49484641-bc112300-f872-11e8-95e7-10ffcd3916aa.jpg)
+
+Remember this folder because we will refer to this when we open our database for the first time
