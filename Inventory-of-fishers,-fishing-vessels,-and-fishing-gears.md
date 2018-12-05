@@ -221,7 +221,7 @@ Select an accessory in the dropdown list (28).
 
 To add the selected accessory, click on the Add button (29).
 
-This is optional.
+Accessories data are optional.
 
 If an accessory is not listed, just type it on the dropdown (28). The database will ask you to confirm if you want to add a new accessory.
 
@@ -259,3 +259,26 @@ Remember, almost all values in the database form are required. The only exceptio
 When the data is successfully saved, the database gives a feedback by listing the newly entered gear inventory data into the main inventory database window.
 
 ![detail of saved gear inventory](https://user-images.githubusercontent.com/32430299/49490169-980d0c00-f889-11e8-8700-59268c7b9d0c.jpg)
+
+## Exporting our data
+The database provides us an easy way to enter our inventory data while avoiding errors and simple mistakes like entering numerical data that is not really a number. For further analysis and distribution of results to stakeholders, we can export our data to Excel.
+
+First, we have to open our data so that it is arranged in a tabular format similar to how it will appear in Excel. We do this by first, selecting our inventory project (1) and then clicking on icon (2) in the toolbar
+
+![toolbar view data table](https://user-images.githubusercontent.com/32430299/49490360-97c14080-f88a-11e8-83d1-c1e88f79144d.jpg)
+
+After that, the table view of inventory data form will appear.
+
+![inventory table 1](https://user-images.githubusercontent.com/32430299/49490378-bc1d1d00-f88a-11e8-9dbf-a1ede1322461.jpg)
+
+On the tree on the left is a list of topics similar to the tabbed pages of the form where we encoded our gear inventory data (shown below). On the right is shown a tabular view of the data per topic.
+
+![tabbed pages gear inventory](https://user-images.githubusercontent.com/32430299/49490409-e242bd00-f88a-11e8-9e88-c1ba41f32eb2.jpg)
+
+### Examples of tabular view.
+
+Months of fishing.
+![inventory table 2](https://user-images.githubusercontent.com/32430299/49490447-0dc5a780-f88b-11e8-805d-0b211e8d07ee.jpg)
+
+CPUE historical trends
+![inventory table 3](https://user-images.githubusercontent.com/32430299/49490454-1d44f080-f88b-11e8-868a-b968a8b69b11.jpg)
