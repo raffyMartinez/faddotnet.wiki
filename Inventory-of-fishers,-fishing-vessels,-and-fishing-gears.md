@@ -19,6 +19,10 @@ So the first step is to define where the inventory is taking place. In our softw
 ## Creating an inventory database
 To create an inventory database for a target area, we use the right click menu on any target area. In our example below, we right-clicked on Surigao del Norte target area. Then we selected from the menu, Inventory of fishers, gears, and vessels.
 
+### Local names of gear
+The first tab in our inventory form is local names of fishing gear.
+
+![fishing gear inventory form 1](https://user-images.githubusercontent.com/32430299/49489498-3dbe7c00-f886-11e8-9f0b-e8da0be36a35.jpg)
 ![access menu inventory](https://user-images.githubusercontent.com/32430299/49488179-870bcd00-f880-11e8-955f-3945f1a1c36b.jpg)
 
 The window for encoding inventory data will show up.
