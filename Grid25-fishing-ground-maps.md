@@ -18,3 +18,13 @@ Our example map has a title (1), column names (2), row names (3), upper left gri
 The upper left grid is 588-A1, and the lower right grid is 589-G25.
 
 ![boracay grid](https://user-images.githubusercontent.com/32430299/49495612-8eda6a00-f89e-11e8-8b43-c3ae8169cd20.jpg)
+
+Our grid maps will obviously have many minor grids. Some of them will be in water, some wholly inland, and some will be in the shoreline. FAD will know if any grid inputted is inland. When this happens, FAD will ask you to confirm if this is really what you wanted to do.
+
+The upper left grid, ULG (4), and the lower right grid, LRG (5), define a rectangular area which has a special meaning. It defines the extent of our fishing ground. Knowing the extent allows the software to know whether any inputted grid location is inside or outside this special rectangular area. Thus, when a user, for example, enters a valid grid name such as 589-J15, FAD will know right away that this location is outside the extent
+
+![extent](https://user-images.githubusercontent.com/32430299/49495889-73bc2a00-f89f-11e8-8f7d-1731c0be8ff9.jpg)
+
+For emphasis, the ULG for our example map is 588-A1 and LRG is 589-G25.
+
+When you create a new target area, you will be asked to enter the ULG and LRG of you fishing ground.
