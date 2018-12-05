@@ -11,7 +11,8 @@ A grid is named based on three parts:
 
 The grid map below is the one used for our Boracay example. So to write the grid cell near the southernmost tip of Boracay, we write:
 
-## 588-R15
+**588-R15**
+
 Our example map has a title (1), column names (2), row names (3), upper left grid (4), lower right grid (5), major grid number (6), and UTM zone (7). It is also composed of one or more major grids (blue square) and many minor grids (red square)
 
 The upper left grid is 588-A1, and the lower right grid is 589-G25.
