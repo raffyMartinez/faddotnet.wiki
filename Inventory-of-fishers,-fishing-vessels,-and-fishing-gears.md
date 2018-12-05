@@ -202,3 +202,32 @@ Enter the historical CPUE at (21) and unit at (22). Save the historical data by 
 The database gives feedback by adding the new CPUE historical data to the list.
 
 ![historical cpue form feedback save](https://user-images.githubusercontent.com/32430299/49489883-0e107380-f888-11e8-9b90-6b187c8976c2.jpg)
+
+### Catch composition
+![fishing gear inventory form 5](https://user-images.githubusercontent.com/32430299/49489921-3b5d2180-f888-11e8-9e02-8f0e6f603b37.jpg)
+
+Select the name of catch in the drop-down at (24). If you want the selected local name to appear in the list of dominant catch, click on (25). Its color will turn light-blue. Press on the Add button to add the name to the list. 
+
+Click on (26) if you want the local name to appear on non-dominant catch. 
+
+Enter the percentage of dominance (i.e greater than 50%) at (27). 
+
+Composition of dominant catch (25) as well as percentage of dominant catch (27) are required.
+
+### Accessories
+![fishing gear inventory form 7](https://user-images.githubusercontent.com/32430299/49489952-647db200-f888-11e8-91b5-1d633d0ee00c.jpg)
+
+Select an accessory in the dropdown list (28).
+
+To add the selected accessory, click on the Add button (29).
+
+This is optional.
+
+If an accessory is not listed, just type it on the dropdown (28). The database will ask you to confirm if you want to add a new accessory.
+
+![new accessory](https://user-images.githubusercontent.com/32430299/49489985-97c04100-f888-11e8-92f7-531cf0a4794f.jpg)
+
+Select Yes to save the accessory to the database. Feedback is given by the software by adding it to the list of accessories
+### Expenses
+
+
