@@ -229,5 +229,33 @@ If an accessory is not listed, just type it on the dropdown (28). The database w
 
 Select Yes to save the accessory to the database. Feedback is given by the software by adding it to the list of accessories
 ### Expenses
+![fishing gear inventory form 8](https://user-images.githubusercontent.com/32430299/49490023-d35b0b00-f888-11e8-875e-fd1f5f0eda07.jpg)
 
+Double click on the list (32) or click on the Add button (31) to add a new expense item.
 
+The new expense item will appear.
+
+![new expense form](https://user-images.githubusercontent.com/32430299/49490056-07363080-f889-11e8-9637-192bbb592f0d.jpg)
+
+Provide the expense item (33), cost (34), source of funds(35), and notes (36). Press on the Ok button (37) when done
+
+Expenses are optional.
+
+### Notes
+![fishing gear inventory form 9](https://user-images.githubusercontent.com/32430299/49490094-3ea4dd00-f889-11e8-94c3-49a05a4d9f67.jpg)
+
+If you have notes for this gear inventory, enter them in 38. 
+
+This is optional.
+
+### Saving the gear inventory
+To save the data we entered for gear inventory, click on the OK button (39). The database examines what we have entered in our form and if any required values are missing, it will inform us using this message.
+
+![cannot save gear inventory](https://user-images.githubusercontent.com/32430299/49490132-6ac05e00-f889-11e8-95d1-7b4c86f12245.jpg)
+
+Remember, almost all values in the database form are required. The only exceptions are CPUE historical data, accessories, expenses, and composition of non-dominant catch. In other words, all fields should be answered but only historical CPUE, accessories, expenses, and non-dominant catch are optional.
+
+### Feedback after saving fishing gear inventory data
+When the data is successfully saved, the database gives a feedback by listing the newly entered gear inventory data into the main inventory database window.
+
+![detail of saved gear inventory](https://user-images.githubusercontent.com/32430299/49490169-980d0c00-f889-11e8-8700-59268c7b9d0c.jpg)
