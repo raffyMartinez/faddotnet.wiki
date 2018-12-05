@@ -1,4 +1,4 @@
-The reason for defining the extent of the fishing ground of a target area is to let the database know the limits of the fishing ground so that areas outside of the defined area will not be included. The fishing ground extent is taken from Grid25 maps. To proceed, we must already have one or more Grid25 maps of our target area.
+The reason for defining the extent of the fishing ground of a target area is to let the database know the limits of the fishing ground so that areas outside of the defined area will not be included. The fishing ground extent is taken from [Grid25 maps](https://github.com/raffyMartinez/faddotnet/wiki/Grid25-fishing-ground-maps). To proceed, we must already have one or more Grid25 maps of our target area.
 
 We do this by clicking on the + button which is the button encircled in red.
 
