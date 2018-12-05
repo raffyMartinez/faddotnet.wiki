@@ -22,3 +22,12 @@ To create an inventory database for a target area, we use the right click menu o
 The window for encoding inventory data will show up.
 
 ![new inventory](https://user-images.githubusercontent.com/32430299/49488236-ba4e5c00-f880-11e8-9cd8-186942514065.jpg)
+
+What does the form say? All it says is that for now, there are 0 inventories in our database.
+
+## Creating an inventory project
+Using the right click menu, we click on the Fishery inventory item (1) and from the menu, select Add fishery inventory project (2).
+
+![new inventory project](https://user-images.githubusercontent.com/32430299/49488299-fa154380-f880-11e8-930a-ca69a3ae9824.jpg)
+
+As mentioned earlier, a project has a well defined starting date. We provide it here.
