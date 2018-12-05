@@ -43,3 +43,26 @@ When that is saved, we get a feedback similar to our example below.
 We see our newly entered project (1) and the details of the current project (2) and a summary of the data (3). The summary shows all zeros because we haven’t encoded anything yet.
 
 The next steps will now cover encoding inventory data. As designed, the government unit where we do the actual counting in our inventories is the _sitio_. If a _barangay_ is small and _sitios_ are not considered, then the unit is the _barangay_. A _sitio_ or _barangay_ will have fishers and vessels. It will also have many fishing gears. We encode fishers and vessels in one step and encode fishing gears in a separate step.
+
+## Encoding fisher and vessel inventory data
+Using the right-click menu on our inventory project (1), we select  Add fisher and boat inventory(2)
+
+![menu encode fisher and boat data](https://user-images.githubusercontent.com/32430299/49488539-02ba4980-f882-11e8-81f2-639d88f5ab6c.jpg)
+
+The form for encoding fisher and vessel data at the sitio or barangay appears. It will ask from you the following information.
+
+![form encode fisher and boat](https://user-images.githubusercontent.com/32430299/49488546-09e15780-f882-11e8-8584-c2c1c4b0fde7.jpg)
+
+1. Province - required
+2. Municipality -required
+3. Barangay -required
+4. Sitio – optional and maybe left blank. Do not put “none” or “not applicable” otherwise you will be entering a sitio with a name of none.
+5. Number of fishers – required
+6. Number of commercial fishing vessels – required
+7. Number of municipal motorized vessels – required
+8. Number of municipal non-motorized vessels-required
+9. Date of survey – required
+10. Name of enumerator – required
+
+
+
