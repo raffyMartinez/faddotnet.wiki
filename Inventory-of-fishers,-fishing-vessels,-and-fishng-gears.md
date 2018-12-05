@@ -31,3 +31,11 @@ Using the right click menu, we click on the Fishery inventory item (1) and from 
 ![new inventory project](https://user-images.githubusercontent.com/32430299/49488299-fa154380-f880-11e8-930a-ca69a3ae9824.jpg)
 
 As mentioned earlier, a project has a well defined starting date. We provide it here.
+
+![new inventory details](https://user-images.githubusercontent.com/32430299/49488337-3183f000-f881-11e8-8b9b-0e7e891d9eaf.jpg)
+
+We give our inventory project a name (1) and starting date (2). We should give a concise but descriptive name for our project so that we can distinguish one project from another.
+
+When that is saved, we get a feedback similar to our example below.
+
+![new inventory details saved](https://user-images.githubusercontent.com/32430299/49488385-66904280-f881-11e8-9101-99568f8e697a.jpg)
