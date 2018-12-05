@@ -51,7 +51,7 @@ Using the right-click menu on our inventory project (1), we select  Add fisher a
 
 The form for encoding fisher and vessel data at the sitio or barangay appears. It will ask from you the following information.
 
-[form encode fisher and boat](https://user-images.githubusercontent.com/32430299/49488546-09e15780-f882-11e8-8584-c2c1c4b0fde7.jpg)
+![form encode fisher and boat](https://user-images.githubusercontent.com/32430299/49488546-09e15780-f882-11e8-8584-c2c1c4b0fde7.jpg)
 
 1. Province - required
 2. Municipality -required
@@ -64,5 +64,21 @@ The form for encoding fisher and vessel data at the sitio or barangay appears. I
 9. Date of survey – required
 10. Name of enumerator – required
 
+If there are no values for a type of vessel, put in zero not a blank. But you cannot put zero for fishers.
+
+To save the data, click on the Ok button.
+
+## Adding a new enumerator’s name
+When you type an enumerator’s name and it is not found in the dropdown list of enumerators, the database will inform you of that using this message
+
+![new enumerator name not found](https://user-images.githubusercontent.com/32430299/49486898-2d54d400-f87b-11e8-9fc4-3df750f073a6.jpg)
+
+Click on the Yes button if you want to add the new name to the database
+
+You will then be asked to provide more details regarding the new enumerator
+
+![enumerator detail 1](https://user-images.githubusercontent.com/32430299/49486913-465d8500-f87b-11e8-827f-0f06b1be0466.jpg)
+
+After completing all the fields, press on the OK button to save the new enumerator.
 
 
