@@ -18,7 +18,7 @@ Double click on this file to install the Dot Net framework 4.6.1
 
 ![Installer file icons](https://user-images.githubusercontent.com/32430299/49482818-a77d5c80-f86b-11e8-8c09-9eeb35d1d998.jpg)
 
-You can download the installer file in the [FAD github page](https://github.com/raffyMartinez/faddotnet/releases).
+You can download the installer file in the [FAD releases github page](https://github.com/raffyMartinez/faddotnet/releases).
 
 The releases page contains a list of installers for FAD. The latest version of the installer is listed first and will be tagged “Latest release” (encircled in green in our example). So, to download the latest installer, always click on the topmost zipped installer file (encircled in red).
 
