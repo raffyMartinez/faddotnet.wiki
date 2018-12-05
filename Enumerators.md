@@ -30,6 +30,6 @@ The form's toolbar has the following buttons:
 |3. Export enumerators|Button to export the target area enumerators to a file|
 |4. Import enumerators|Button to import a file containing enumerators into the database|
 
-To add a new enumerator, we click on the add enumerator button (3).![add button](https://user-images.githubusercontent.com/32430299/49486512-af43fd80-f879-11e8-911a-24cc1d2b720d.jpg) or the Add button in the toolbar.
+To add a new enumerator, we click on the add enumerator button (3) ![add button](https://user-images.githubusercontent.com/32430299/49486512-af43fd80-f879-11e8-911a-24cc1d2b720d.jpg) or the Add button in the toolbar.
 
 
