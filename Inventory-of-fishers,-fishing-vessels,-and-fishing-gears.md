@@ -282,3 +282,19 @@ Months of fishing.
 
 CPUE historical trends
 ![inventory table 3](https://user-images.githubusercontent.com/32430299/49490454-1d44f080-f88b-11e8-868a-b968a8b69b11.jpg)
+
+## Exporting the data
+Exporting data is done by clicking on a button in the toolbar.
+
+![Inventory table view toolbar](https://user-images.githubusercontent.com/32430299/49490548-8b89b300-f88b-11e8-9949-5013ad5497cc.jpg)
+
+When the export button (1) is clicked the database asks you for the filename that will contain the exported data. For now, the only working option is to export the data as an Excel file (2).
+ 
+Provide the filename in the field (3).
+
+![Dialog box asking for filename](https://user-images.githubusercontent.com/32430299/49490608-ba078e00-f88b-11e8-847e-3f691397c37f.jpg)
+
+The new excel file will now contain all the data topics, with each topic in a separate sheet. In other words, all the inventory data in one project is found in the excel file.
+
+![Excel view of the data](https://user-images.githubusercontent.com/32430299/49490644-d7d4f300-f88b-11e8-83ea-9e69788ad651.jpg)
+
