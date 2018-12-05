@@ -32,4 +32,29 @@ The form's toolbar has the following buttons:
 
 To add a new enumerator, we click on the add enumerator button (3) ![add button](https://user-images.githubusercontent.com/32430299/49486512-af43fd80-f879-11e8-911a-24cc1d2b720d.jpg) or the Add button in the toolbar.
 
+We provide the details of the enumerator using this form.
+
+![enumerator detail 1](https://user-images.githubusercontent.com/32430299/49486586-fcc06a80-f879-11e8-9e82-00b097d9a10b.jpg)
+
+Provide the following
+1. Name of the enumerator
+2. Date of hiring
+3. Check to make the enumerator active
+
+After saving the new enumerator, you will see his or her name displayed on the list. 
+
+![list enumerators](https://user-images.githubusercontent.com/32430299/49486681-5d4fa780-f87a-11e8-87c0-249578c6aad2.jpg)
+
+Double click on any existing name to edit an enumerator (1). For example, to make someone inactive, just uncheck the active status (2).
+
+![edit enumerator](https://user-images.githubusercontent.com/32430299/49486623-29748200-f87a-11e8-8aee-669e24d78e23.jpg)
+
+You can use the same method to edit the spelling of the enumerator's name and date hire.
+
+The list will be updated after clicking on the OK button.
+
+![updated enumerator](https://user-images.githubusercontent.com/32430299/49486713-8a9c5580-f87a-11e8-9eaa-5a160aa1e724.jpg)
+
+
+
 
