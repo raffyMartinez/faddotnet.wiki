@@ -23,7 +23,25 @@ Here is a step by step guide to installing the mapping component
 
 5. The next screen shows the release notes of the software. It tells what is new with the version that is being installed.
 
-![Mapwindows installer screen 4](https://user-images.githubusercontent.com/32430299/49483853-d5fd3680-f86f-11e8-9fe8-3a128734e298.jpg)
+![Mapwindows installer screen 4](https://user-images.githubusercontent.com/32430299/49483925-12309700-f870-11e8-92bf-cde6ba1be9d4.jpg)
 
-6.
-7.
+6. The next screen asks for the folder where to install the software. Just accept the suggested location. Press on the Next button otherwise press on Browse if you want to change the location where to install the software.
+
+![Mapwindows installer screen 5](https://user-images.githubusercontent.com/32430299/49483853-d5fd3680-
+f86f-11e8-9fe8-3a128734e298.jpg)
+
+7.The next step asks what other components to install. Just leave everything checked
+
+![Mapwindows installer screen 6](https://user-images.githubusercontent.com/32430299/49483979-4b690700-f870-11e8-88ff-2f1a8bfab8fc.jpg)
+
+8. Finally, everything is ready for the actual installation. Press on the Install button to proceed.
+
+![Mapwindows installer screen 7](https://user-images.githubusercontent.com/32430299/49484067-971bb080-f870-11e8-892b-55033b7e5c1a.jpg)
+
+9. Files are now being copied into the install folder.
+
+![Mapwindows installer screen 8](https://user-images.githubusercontent.com/32430299/49484092-b3b7e880-f870-11e8-8a43-60f1223e8f30.jpg)
+
+10. The Finish button appears when everything has been copied to the computer.Press the Finish button to close the installer.
+
+![Mapwindows installer screen 9](https://user-images.githubusercontent.com/32430299/49484107-cb8f6c80-f870-11e8-8fa2-53b4c9b97135.jpg)
