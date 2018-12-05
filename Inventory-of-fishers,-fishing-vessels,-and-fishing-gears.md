@@ -145,3 +145,22 @@ We just type the variation. Then the database will inform us that the variation 
 The first tab in our inventory form is local names of fishing gear.
 
 ![fishing gear inventory form 1](https://user-images.githubusercontent.com/32430299/49489498-3dbe7c00-f886-11e8-9f0b-e8da0be36a35.jpg)
+
+In this page, fill up the gear class (1) and gear variation (2). Select a local name in the drop-down list (3) and add it to the local names list (4) by clicking on the Add button (5). 
+
+To remove a name in the list, click on the Remove button (6).
+
+All fields are required.
+
+#### Adding a new gear local name
+When a local name is not listed in dropdown (3), we just type it and the database will ask us if we want to add a new local name.
+
+![gear local name not found](https://user-images.githubusercontent.com/32430299/49489597-ca693a00-f886-11e8-9884-cf56310dad26.jpg)
+
+When we select Yes, another confirmation step asks us for our response.
+
+![gear local name not found 1](https://user-images.githubusercontent.com/32430299/49489638-000e2300-f887-11e8-91d5-08dee9518679.jpg)
+
+After clicking on the OK button, the new local name is saved to the database and our feedback is the new name added to the list of local names for the gear.
+
+![gear local name not found 2](https://user-images.githubusercontent.com/32430299/49489654-14eab680-f887-11e8-9559-30f29dd89a7d.jpg)
