@@ -174,3 +174,25 @@ Enter zero if no gears are assigned to any vessel instead of leaving the field b
 
 All fields must be answered.
 
+### Season
+![fishing gear inventory form 3](https://user-images.githubusercontent.com/32430299/49489790-8e82a480-f887-11e8-9ed0-bc6b529f497f.jpg)
+
+Enter the months when the gear is operated (11). Enter peak-season months in the list at the right (12). If the gear is used all-year round, check (13) to select all months. Enter number of days the gear is used in a month in (14).
+
+You cannot check on a peak season month unless it has been checked first in months operated.
+
+All fields must be answered.
+
+### CPUE
+![fishing gear inventory form 4](https://user-images.githubusercontent.com/32430299/49489808-ace8a000-f887-11e8-9b2e-373b3380cd20.jpg)
+
+Provide the unit used in CPUE (15). For CPUE range, enter the maximum at (16) and the minimum at (17). For CPUE modes, enter the upper mode at (18) and the lower mode at (19). 
+
+To enter historical CPUE, double click an item in (20). The form for entering historical CPUE will appear.
+
+All numeric fields (16 to 19) must be filled up.
+
+Historical averages are optional.
+
+#### CPUE historical averages
+![historical cpue form](https://user-images.githubusercontent.com/32430299/49489851-df929880-f887-11e8-97f3-a19c448bcb1c.jpg)
