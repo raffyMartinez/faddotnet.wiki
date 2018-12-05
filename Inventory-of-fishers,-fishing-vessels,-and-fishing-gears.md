@@ -81,4 +81,33 @@ You will then be asked to provide more details regarding the new enumerator
 
 After completing all the fields, press on the OK button to save the new enumerator.
 
+## Feedback after saving the new fisher and vessel inventory
 
+When the data is saved, the database will give us a feedback similar to our next example. We will see some non-zero numbers instead of zeros (6). To the left, we see the hierarchy of the data starting from our inventory project (1) then to the province (2), LGU (3), barrio (4) and finally the sitio (5). 
+
+![saved fisher and boat inventory](https://user-images.githubusercontent.com/32430299/49488889-87599780-f883-11e8-8c90-6ee5421e9d22.jpg)
+
+We actually have symbols for the hierarchy, as well as the things that we have inventoried.
+
+![symbology inventory](https://user-images.githubusercontent.com/32430299/49488977-fcc56800-f883-11e8-9128-219b991e1a4f.jpg)
+
+Do you still remember that the sitio is optional? When we leave out the sitio name, the database reminds us of that fact by putting in “Entire barangay” for the sitio as how our next example shows.
+
+![barangay-sitio](https://user-images.githubusercontent.com/32430299/49489031-3bf3b900-f884-11e8-8cf9-a848f98d43f3.jpg)
+
+In this example, we have Barangay Malago in Surigao City (green). It has two sitios, Sitio Sampaguita and Sitio Sombero.
+
+In Barangay Tres Reyes (red) we did not put in a sitio name and the database will indicate that fact by putting a label of “Entire barangay” for the sitio.
+
+## Encoding fishing gear inventory data
+The next step is to encode inventory for fishing gears found in a sitio or barangay.
+
+![menu encode fishing gear inventory](https://user-images.githubusercontent.com/32430299/49489077-6b0a2a80-f884-11e8-89ef-3799547962e0.jpg)
+
+We start by right-clicking on a sitio and from the menu select Add fishing gear inventory. We can also click on this button in the toolbar.
+
+![add gear inventory toolbar](https://user-images.githubusercontent.com/32430299/49489179-c805e080-f884-11e8-86d7-9ab1f9d7c0d8.jpg)
+
+The database form for encoding gear inventory data will now appear.
+
+![fishing gear inventory form 1](https://user-images.githubusercontent.com/32430299/49489209-e7047280-f884-11e8-8483-f832af91d1d6.jpg)
