@@ -1,3 +1,12 @@
+This is the user manual for the Fisheries Assessment Database Version 3 (FAD), a software that helps manage and analyze voluminous data that is usually collected when assessing the fishery of a given area.
+
+When fishery stock assessment is conducted, one quickly realizes that the carefully thought scheme of spreadsheet tables to manage the data is not enough - the need to maintain correct spelling of scientific and local names, correct sample weight against total catch, date of sampling, and other numerous details soon overwhelms even the most conscientious of fishery workers that it soon robs them of the most important thing why they are working in the first place. Needless labor robs them of time to socialize with their worthy peers to talk about fish!
+
+A customized software was developed to reduce labor and minimize avoidable mistakes that comes with the encoding of fisheries stock assessment data. That software was called FAD and was created during the implementation of the USAID funded FISH Project. It was incrementally improved during ECOFISH, another USAID funded development project that came after FISH. Not all shortcomings were addressed and regrettably, some errors were not trapped.
+
+With FAD, a total rewrite of the software was made, and a new user interface was put in place. However, the back-end database running on MS Access still remained the same. FAD will be able to use your previous database encoded using earlier versions of FAD.
+
+
 
 [Installing FAD](https://github.com/raffyMartinez/faddotnet/wiki/Installing-FAD)
 
