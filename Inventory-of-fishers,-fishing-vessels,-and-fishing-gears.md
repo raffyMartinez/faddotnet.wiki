@@ -130,3 +130,13 @@ The kind of fishing gear that we encode are determined by two drop-down lists:
 1. Gear class
 2. Variation
 
+Decide what gear to encode. First we select the gear class listed in (1). Then we select the specific variation in (2).
+
+### Adding a new gear variation
+What will we do if the variation is not listed in dropdown list (2)? For example, fish cage is not found in this list and yet it is relatively commonplace in the Philippines. We will not argue here if fish cage is a fishing gear or not. However we still need to record this type of fishing in our inventory. 
+
+![gear variation not in list](https://user-images.githubusercontent.com/32430299/49489447-ee784b80-f885-11e8-9d97-e5763ae7cf25.jpg)
+
+We just type the variation. Then the database will inform us that the variation we just entered is not in the list. We confirm by clicking on the Yes button.
+
+![gear variation not in list 2](https://user-images.githubusercontent.com/32430299/49489455-0223b200-f886-11e8-84f9-d095f5226ab2.jpg)
