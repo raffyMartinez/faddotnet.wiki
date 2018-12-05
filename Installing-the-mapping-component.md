@@ -27,8 +27,7 @@ Here is a step by step guide to installing the mapping component
 
 6. The next screen asks for the folder where to install the software. Just accept the suggested location. Press on the Next button otherwise press on Browse if you want to change the location where to install the software.
 
-![Mapwindows installer screen 5](https://user-images.githubusercontent.com/32430299/49483853-d5fd3680-
-f86f-11e8-9fe8-3a128734e298.jpg)
+![Mapwindows installer screen 5](https://user-images.githubusercontent.com/32430299/49483853-d5fd3680-f86f-11e8-9fe8-3a128734e298.jpg)
 
 7.The next step asks what other components to install. Just leave everything checked
 
