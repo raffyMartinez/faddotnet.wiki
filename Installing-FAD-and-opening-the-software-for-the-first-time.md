@@ -46,7 +46,7 @@ The second screen shows the default location where the database will be installe
 
 In the Folder field, type the folder where the database will be located. As mentioned earlier, the recommended folder name is c:\FAD. Press on the OK button to proceed.
 
-![Fourth screen of installer](https://user-images.githubusercontent.com/32430299/49483126-fb3c7580-f86c-11e8-84c8-a798a9ee21da.jpg
+![Fourth screen of installer](https://user-images.githubusercontent.com/32430299/49483126-fb3c7580-f86c-11e8-84c8-a798a9ee21da.jpg)
 
 The Folder field is now updated showing the recommended location for installing the database.
 
