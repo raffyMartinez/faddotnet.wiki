@@ -53,9 +53,7 @@ The form for encoding fisher and vessel data at the sitio or barangay appears. I
 
 |Form|Field|
 |---|---|
-|![form encode fisher and boat](https://user-images.githubusercontent.com/32430299/49488546-09e15780-f882-11e8-8584-c2c1c4b0fde7.jpg)|
-
-1. Province - required<br>
+|![form encode fisher and boat](https://user-images.githubusercontent.com/32430299/49488546-09e15780-f882-11e8-8584-c2c1c4b0fde7.jpg)|1. Province - required<br>
 2. Municipality -required<br>
 3. Barangay -required<br>
 4. Sitio – optional and maybe left blank. Do not put “none” or “not applicable” otherwise you will be entering a sitio with a name of none.<br>
