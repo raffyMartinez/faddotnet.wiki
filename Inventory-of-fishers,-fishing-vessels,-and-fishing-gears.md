@@ -164,3 +164,13 @@ When we select Yes, another confirmation step asks us for our response.
 After clicking on the OK button, the new local name is saved to the database and our feedback is the new name added to the list of local names for the gear.
 
 ![gear local name not found 2](https://user-images.githubusercontent.com/32430299/49489654-14eab680-f887-11e8-9559-30f29dd89a7d.jpg)
+
+### Usage count
+![fishing gear inventory form 2](https://user-images.githubusercontent.com/32430299/49489705-48c5dc00-f887-11e8-9d8e-a6163d5c63e3.jpg)
+
+Fill up the number of gears used in commercial vessels (7), in municipal motorized craft (8), non-motorized (9), and those gears that are not assigned to any vessel (10). 
+
+Enter zero if no gears are assigned to any vessel instead of leaving the field blank
+
+All fields must be answered.
+
