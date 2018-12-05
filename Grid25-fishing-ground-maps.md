@@ -27,4 +27,4 @@ The upper left grid, ULG (4), and the lower right grid, LRG (5), define a rectan
 
 For emphasis, the ULG for our example map is 588-A1 and LRG is 589-G25.
 
-When you create a new target area, you will be asked to enter the ULG and LRG of you fishing ground.
+When you create a new target area, you will be asked to enter the ULG and LRG of your fishing ground.
