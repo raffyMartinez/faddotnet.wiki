@@ -13,3 +13,12 @@ When we conduct a fisheries inventory for fishers, vessels, and gears, we are ac
 Another reason why this is considered a project is that fisheries inventory is an activity with a defined location. We do not do it just anywhere. We know where the boundaries are and all activities take place within the boundary.
 
 So the first step is to define where the inventory is taking place. In our software, we create an inventory database inside a target area. Since a target area’s boundary is already defined, the inventory database will just assume the boundary of the target area where it is contained.  
+
+## Creating an inventory database
+To create an inventory database for a target area, we use the right click menu on any target area. In our example below, we right-clicked on Surigao del Norte target area. Then we selected from the menu, Inventory of fishers, gears, and vessels.
+
+![access menu inventory](https://user-images.githubusercontent.com/32430299/49488179-870bcd00-f880-11e8-955f-3945f1a1c36b.jpg)
+
+The window for encoding inventory data will show up.
+
+![new inventory](https://user-images.githubusercontent.com/32430299/49488236-ba4e5c00-f880-11e8-9cd8-186942514065.jpg)
