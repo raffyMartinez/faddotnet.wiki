@@ -57,6 +57,7 @@ Press on the Next button to continue.
 To finally proceed with the installation, press on the Next button. If you want to change some settings, press on the Back button.
 
 ![Sixth screen of installer](https://user-images.githubusercontent.com/32430299/49483188-3f2f7a80-f86d-11e8-85e5-dfbf40794416.jpg)
+
 FAD database software is now being installed.
 
 ![Last screen of installer](https://user-images.githubusercontent.com/32430299/49483228-6128fd00-f86d-11e8-8dba-fd63fbc62c26.jpg)
