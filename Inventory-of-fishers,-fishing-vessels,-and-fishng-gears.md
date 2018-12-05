@@ -39,3 +39,7 @@ We give our inventory project a name (1) and starting date (2). We should give a
 When that is saved, we get a feedback similar to our example below.
 
 ![new inventory details saved](https://user-images.githubusercontent.com/32430299/49488385-66904280-f881-11e8-9101-99568f8e697a.jpg)
+
+We see our newly entered project (1) and the details of the current project (2) and a summary of the data (3). The summary shows all zeros because we haven’t encoded anything yet.
+
+The next steps will now cover encoding inventory data. As designed, the government unit where we do the actual counting in our inventories is the _sitio_. If a _barangay_ is small and _sitios_ are not considered, then the unit is the _barangay_. A _sitio_ or _barangay_ will have fishers and vessels. It will also have many fishing gears. We encode fishers and vessels in one step and encode fishing gears in a separate step.
