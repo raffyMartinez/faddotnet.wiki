@@ -19,10 +19,6 @@ So the first step is to define where the inventory is taking place. In our softw
 ## Creating an inventory database
 To create an inventory database for a target area, we use the right click menu on any target area. In our example below, we right-clicked on Surigao del Norte target area. Then we selected from the menu, Inventory of fishers, gears, and vessels.
 
-### Local names of gear
-The first tab in our inventory form is local names of fishing gear.
-
-![fishing gear inventory form 1](https://user-images.githubusercontent.com/32430299/49489498-3dbe7c00-f886-11e8-9f0b-e8da0be36a35.jpg)
 ![access menu inventory](https://user-images.githubusercontent.com/32430299/49488179-870bcd00-f880-11e8-955f-3945f1a1c36b.jpg)
 
 The window for encoding inventory data will show up.
@@ -144,3 +140,8 @@ What will we do if the variation is not listed in dropdown list (2)? For example
 We just type the variation. Then the database will inform us that the variation we just entered is not in the list. We confirm by clicking on the Yes button.
 
 ![gear variation not in list 2](https://user-images.githubusercontent.com/32430299/49489455-0223b200-f886-11e8-84f9-d095f5226ab2.jpg)
+
+### Local names of gear
+The first tab in our inventory form is local names of fishing gear.
+
+![fishing gear inventory form 1](https://user-images.githubusercontent.com/32430299/49489498-3dbe7c00-f886-11e8-9f0b-e8da0be36a35.jpg)
