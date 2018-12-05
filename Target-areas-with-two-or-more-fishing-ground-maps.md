@@ -1,0 +1,5 @@
+It will be a common situation where you will setup a target area that will have more than one fishing ground maps. One very good reason to have more than one grid map is to avoid putting in one sheet a map of a large fishing ground. This sheet will have many grids such that these grids will be small and hard to read.
+
+As an example, take a look at this map of the Verde Island Passage. In this one sheet are many small grids with many small row and column labels, This map, if printed on commonly available paper sizes (letter, legal, A4) using commonly available printers, will be hard to read and use. Of course you can always print this map on a large sheet of paper (or tarp). But a large map is unwieldy especially on windy days.
+
+![vip](https://user-images.githubusercontent.com/32430299/49496452-f691b480-f8a0-11e8-8ee9-9a912d8cbe5d.jpg)
