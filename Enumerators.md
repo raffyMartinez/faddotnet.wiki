@@ -19,5 +19,17 @@ Otherwise, it would contain a list of the names of the enumerators and when they
 
 ![enumerator list dialog](https://user-images.githubusercontent.com/32430299/49485920-a3573c00-f877-11e8-9419-3f7db237af0c.jpg)
 
+The form's toolbar has the following buttons:
+
+![enumerator toolbar](https://user-images.githubusercontent.com/32430299/49486433-65f3ae00-f879-11e8-99e2-b7cf97e85121.jpg)
+
+|Button|Function|
+|---|---|
+|1. Add button| Button to add a new enumerator|
+|2. Remove button| Button to delete a selected enumerator|
+|3. Export enumerators|Button to export the target area enumerators to a file|
+|4. Import enumerators|Button to import a file containing enumerators into the database|
+
+To add a new enumerator, we click on the add enumerator button (3).![add button](https://user-images.githubusercontent.com/32430299/49486512-af43fd80-f879-11e8-911a-24cc1d2b720d.jpg) or the Add button in the toolbar.
 
 
