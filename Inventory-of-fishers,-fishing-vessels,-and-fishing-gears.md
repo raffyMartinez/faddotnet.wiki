@@ -1,6 +1,6 @@
 The fisher, fishing vessel and fishing gear inventory database is part of the Fisheries Assessment Database (FAD). To be able to encode our inventory data we must have the database with the following requirements.
 
-**Please be reminded that barangay and sition names in this manual are all fictional**
+**Please be reminded that barangay and sitio names in this manual are all fictional**
 
 |Requirement|Reading material|
 |---|---|
@@ -113,3 +113,20 @@ We start by right-clicking on a sitio and from the menu select Add fishing gear 
 The database form for encoding gear inventory data will now appear.
 
 ![fishing gear inventory form 1](https://user-images.githubusercontent.com/32430299/49489209-e7047280-f884-11e8-8483-f832af91d1d6.jpg)
+
+As seen in our example, the window has some tabbed pages.
+* Local name of gear
+* Usage count
+* Seasonality
+* CPUE
+* Catch composition
+* Accessories
+* Expenses
+* Notes
+
+The tabs keep the data organized and easy to understand.
+
+The kind of fishing gear that we encode are determined by two drop-down lists:
+1. Gear class
+2. Variation
+
