@@ -196,3 +196,9 @@ Historical averages are optional.
 
 #### CPUE historical averages
 ![historical cpue form](https://user-images.githubusercontent.com/32430299/49489851-df929880-f887-11e8-97f3-a19c448bcb1c.jpg)
+
+Enter the historical CPUE at (21) and unit at (22). Save the historical data by pressing on the OK button (23)
+
+The database gives feedback by adding the new CPUE historical data to the list.
+
+![historical cpue form feedback save](https://user-images.githubusercontent.com/32430299/49489883-0e107380-f888-11e8-9b90-6b187c8976c2.jpg)
