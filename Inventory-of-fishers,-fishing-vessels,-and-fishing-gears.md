@@ -208,18 +208,18 @@ If CPUE range is not available, leave the box (17) unchecked so that you will be
 
 Likewise, if upper and lower mode are not available, leave the box (18) unchecked so that you can enter mode at (e).
 
-To enter historical CPUE, double click an item in (c). The form for entering historical CPUE will appear.
-
-Historical averages are optional.
-
 #### CPUE historical averages
-![historical cpue form](https://user-images.githubusercontent.com/32430299/49489851-df929880-f887-11e8-97f3-a19c448bcb1c.jpg)
-
-Enter the historical CPUE at (21) and unit at (22). Save the historical data by pressing on the OK button (23).
-
 Historical data can be entered for years as far back as the 1960s.
 
 ![historical decade](https://user-images.githubusercontent.com/32430299/49580749-ae4ec100-f98a-11e8-9799-53dfc63e621e.jpg)
+
+To enter historical CPUE, double click any item on the list of decades. The form for entering historical CPUE will appear with the selected decade.
+
+Historical averages are optional.
+
+![historical cpue form](https://user-images.githubusercontent.com/32430299/49489851-df929880-f887-11e8-97f3-a19c448bcb1c.jpg)
+
+Enter the historical CPUE at (21) and unit at (22). Save the historical data by pressing on the OK button (23).
 
 The database gives feedback by adding the new CPUE historical data to the list.
 
