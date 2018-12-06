@@ -93,9 +93,11 @@ To save the data, click on the Ok button.
 
 ## Feedback after saving the new fisher and vessel inventory
 
-When the data is saved, the database will give us a feedback similar to our next example. We will see some non-zero numbers instead of zeros (6). To the left, we see the hierarchy of the data starting from our inventory project (1) then to the province (2), LGU (3), barrio (4) and finally the sitio (5). 
+When the data is saved, the database will give us a feedback similar to our next example. To the left, we see the hierarchy of the data starting from our inventory project (1) then to the province (2), LGU (3), barrio (4) and finally the sitio (5). 
 
-![saved fisher and boat inventory](https://user-images.githubusercontent.com/32430299/49488889-87599780-f883-11e8-8c90-6ee5421e9d22.jpg)
+At the right side, we see a summary of the data that we just encoded. In (6), we see the numbers for fishers and fishing vessels. In (7), we see the name of the enumerator and the date of inventory. In (8), we see a list of names of respondents who provided the data used in the inventory.
+
+![fisher vessel feedback](https://user-images.githubusercontent.com/32430299/49579564-90339180-f987-11e8-85f6-fd476f5d86f2.jpg)
 
 We actually have symbols for the hierarchy, as well as the things that we have inventoried.
 
