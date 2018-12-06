@@ -186,7 +186,17 @@ All fields must be answered.
 ### CPUE
 ![inventory cpue new](https://user-images.githubusercontent.com/32430299/49560467-7f662a00-f94d-11e8-84c6-b8da64d23f35.jpg)
 
-Provide the unit used in CPUE (15). For CPUE range, enter the maximum at (16) and the minimum at (17). For CPUE modes, enter the upper mode at (18) and the lower mode at (19). 
+Provide the unit used in CPUE (15). 
+
+For units that is not kilo, you can add the equivalent value in kilos of the unit (16).
+
+For CPUE range, enter the maximum at (19) and the minimum at (20). For CPUE modes, enter the upper mode at (a) and the lower mode at (b). 
+
+If CPUE range is not available, leave the checkbox unchecked so that you will be able to enter average CPUE (d).
+
+![avg cpue and mode](https://user-images.githubusercontent.com/32430299/49560671-5b571880-f94e-11e8-8c45-4ec55ba62d69.jpg)
+
+Likewise, if upper and lower mode are not available, leave the box unchecked so that you can enter mode at (e).
 
 To enter historical CPUE, double click an item in (20). The form for entering historical CPUE will appear.
 
