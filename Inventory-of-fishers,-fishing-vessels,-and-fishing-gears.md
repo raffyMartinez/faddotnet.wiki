@@ -53,7 +53,7 @@ Using the right-click menu on our inventory project (1), we select  Add fisher a
 
 The form for encoding fisher and vessel data at the sitio or barangay appears. It will ask from you the following information.
 
-![form encode fisher and boat](https://user-images.githubusercontent.com/32430299/49488546-09e15780-f882-11e8-8584-c2c1c4b0fde7.jpg)
+![barangay fisher vessel inventory form](https://user-images.githubusercontent.com/32430299/49578441-b9065780-f984-11e8-892a-09add599ce6a.jpg)
 
 1. Province - required
 2. Municipality -required
