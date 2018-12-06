@@ -184,7 +184,7 @@ You cannot check on a peak season month unless it has been checked first in mont
 All fields must be answered.
 
 ### CPUE
-![fishing gear inventory form 4](https://user-images.githubusercontent.com/32430299/49489808-ace8a000-f887-11e8-9b2e-373b3380cd20.jpg)
+![inventory cpue new](https://user-images.githubusercontent.com/32430299/49560467-7f662a00-f94d-11e8-84c6-b8da64d23f35.jpg)
 
 Provide the unit used in CPUE (15). For CPUE range, enter the maximum at (16) and the minimum at (17). For CPUE modes, enter the upper mode at (18) and the lower mode at (19). 
 
