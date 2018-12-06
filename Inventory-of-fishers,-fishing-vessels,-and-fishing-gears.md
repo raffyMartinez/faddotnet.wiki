@@ -68,6 +68,12 @@ The form for encoding fisher and vessel data at the sitio or barangay appears. I
 
 If there are no values for a type of vessel, put in zero not a blank. But you cannot put zero for fishers.
 
+The other tab on this form is where you enter the name of the respondents who provided the data used in the inventory.
+
+![barangay fisher vessel inventory form respondents](https://user-images.githubusercontent.com/32430299/49578687-48136f80-f985-11e8-8896-89495e0cec66.jpg)
+
+Add the names of the respondents, one line per name.
+
 To save the data, click on the Ok button.
 
 ## Adding a new enumerator’s name
