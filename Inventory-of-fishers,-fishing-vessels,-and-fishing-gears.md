@@ -215,7 +215,11 @@ Historical averages are optional.
 #### CPUE historical averages
 ![historical cpue form](https://user-images.githubusercontent.com/32430299/49489851-df929880-f887-11e8-97f3-a19c448bcb1c.jpg)
 
-Enter the historical CPUE at (21) and unit at (22). Save the historical data by pressing on the OK button (23)
+Enter the historical CPUE at (21) and unit at (22). Save the historical data by pressing on the OK button (23).
+
+Historical data can be entered for years as far back as the 1960s.
+
+![historical decade](https://user-images.githubusercontent.com/32430299/49580749-ae4ec100-f98a-11e8-9799-53dfc63e621e.jpg)
 
 The database gives feedback by adding the new CPUE historical data to the list.
 
