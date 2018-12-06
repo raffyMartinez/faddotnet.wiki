@@ -192,13 +192,13 @@ For units that is not kilo, you can add the equivalent value in kilos of the uni
 
 For CPUE range, enter the maximum at (19) and the minimum at (20). For CPUE modes, enter the upper mode at (a) and the lower mode at (b). 
 
-If CPUE range is not available, leave the checkbox unchecked so that you will be able to enter average CPUE (d).
+If CPUE range is not available, leave the box (17) unchecked so that you will be able to enter average CPUE (d).
 
 ![avg cpue and mode](https://user-images.githubusercontent.com/32430299/49560671-5b571880-f94e-11e8-8c45-4ec55ba62d69.jpg)
 
-Likewise, if upper and lower mode are not available, leave the box unchecked so that you can enter mode at (e).
+Likewise, if upper and lower mode are not available, leave the box (18) unchecked so that you can enter mode at (e).
 
-To enter historical CPUE, double click an item in (20). The form for entering historical CPUE will appear.
+To enter historical CPUE, double click an item in (c). The form for entering historical CPUE will appear.
 
 Historical averages are optional.
 
