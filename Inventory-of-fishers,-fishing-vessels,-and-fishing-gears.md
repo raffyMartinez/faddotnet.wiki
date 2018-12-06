@@ -81,6 +81,8 @@ You will then be asked to provide more details regarding the new enumerator
 
 After completing all the fields, press on the OK button to save the new enumerator.
 
+### Names of respondents
+
 The other tab on this form is where you enter the name of the respondents who provided the data used in the inventory.
 
 ![barangay fisher vessel inventory form respondents](https://user-images.githubusercontent.com/32430299/49578687-48136f80-f985-11e8-8896-89495e0cec66.jpg)
