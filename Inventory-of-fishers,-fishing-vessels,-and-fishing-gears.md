@@ -200,8 +200,6 @@ Likewise, if upper and lower mode are not available, leave the box unchecked so 
 
 To enter historical CPUE, double click an item in (20). The form for entering historical CPUE will appear.
 
-All numeric fields (16 to 19) must be filled up.
-
 Historical averages are optional.
 
 #### CPUE historical averages
