@@ -85,8 +85,21 @@ This panel contains the target areas where a gear variation/sun variation is bei
 The list of target areas where the gear is used will be the same as our next example. It also has its own menu.
 
 ![gear target area used and menu](https://user-images.githubusercontent.com/32430299/49627020-73df3580-fa17-11e8-8e8c-bf400b286f30.jpg)
+
 |Menu|Description|
 |----|-----------|
 |Add target where used||
 |Delete target area||
 |Map fishing ground||
+
+### Gear local names
+This contains a list of local names of a gear that is being used in a target area.
+
+Our next example shows how the list of gear local names look like. The menu is also shown.
+
+![gear local name and menu](https://user-images.githubusercontent.com/32430299/49627084-c7518380-fa17-11e8-8c18-275f72190e4b.jpg)
+
+|Menu|Description|
+|----|-----------|
+|Add a gear local name||
+|Delete gear local name||
