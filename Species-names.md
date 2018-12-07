@@ -56,6 +56,9 @@ The filter has these parts.
 |7 Notes|Notes|
 
 ### Right-click menus
+
+A shortcut menu pops-up when the species names list is right-clicked.
+
 ![species names right click1](https://user-images.githubusercontent.com/32430299/49639029-e0bcf480-fa44-11e8-8a04-663450a37f33.jpg)
 
 |Menu|Description|
@@ -65,6 +68,8 @@ The filter has these parts.
 |Add new catch name|Adds a new species name to the database|
 |Edit catch name|Edits the species name|
 |Browse on WWW|Povides links to various web pages that will show more information on the selected species names|
+
+Clicking on Browse on WWW menu brings out this sub-menu.
 
 ![species names right click2](https://user-images.githubusercontent.com/32430299/49639028-e0bcf480-fa44-11e8-9f83-c7bf546d96a1.jpg)
 
@@ -76,5 +81,10 @@ The filter has these parts.
 |World Register of Marine Species|This opens the species' page to WORMS|
 |Google image search|Will show images related to the selected species name|
 |Google scholar|Will show links to scholarly articles relared to the selected species name|
+
+### Adding a new species name to the database
+![species add new species](https://user-images.githubusercontent.com/32430299/49639324-a3a53200-fa45-11e8-961a-eb0d5a3cee23.jpg)
+
+Right click on the list. Select the Add new catch name.
 
 
