@@ -306,7 +306,7 @@ CPUE historical trends
 ![inventory table 3](https://user-images.githubusercontent.com/32430299/49490454-1d44f080-f88b-11e8-868a-b968a8b69b11.jpg)
 
 ### Exporting to Excel
-Exporting data is done by clicking on a button in the toolbar.
+Exporting data from an inventory project to Excel is done by clicking on a button in the toolbar.
 
 ![Inventory table view toolbar](https://user-images.githubusercontent.com/32430299/49490548-8b89b300-f88b-11e8-9949-5013ad5497cc.jpg)
 
