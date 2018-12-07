@@ -97,6 +97,12 @@ Provide the genus and the species name. Select the taxa. Click on the Ok button 
 
 Whenever the mapping window is opened and the selected species is part of a sampled fish landing, then FAD will be able to show a map showing the fishing grounds where the species was caught.
 
+How do we find out if a species has been sampled in a fish landing?
+
+![number of records in species list](https://user-images.githubusercontent.com/32430299/49677719-3d5af680-fabb-11e8-963f-78f5f523806e.jpg)
+
+The records column tells us how many times the species has been recorded in the fish landings.
+
 You will not be able to map species distribution unless the map window is open. Click on the map button (encircled) on the toolbar to open the map. Adding layers to the map is discussed on the Add layer section of the manual.
 
 ![map toolbar button](https://user-images.githubusercontent.com/32430299/49677532-41d2df80-faba-11e8-8de6-65e17e03693f.jpg)
@@ -105,3 +111,18 @@ When there is no selected target area, like the example below, the mapping optio
 
 ![species mapping all target areas](https://user-images.githubusercontent.com/32430299/49677552-5f07ae00-faba-11e8-844f-01c9c8bfdc7e.jpg)
 
+When there is a selected target area, FAD gives you the option to map species occurence within the selected target area's fishing grounds, or to all target areas.
+
+![species mapping selected target areas](https://user-images.githubusercontent.com/32430299/49677836-cd00a500-fabb-11e8-8c9b-276a523aa497.jpg)
+
+If you select Aggregate on fishing ground (1), you will be presented with a thematic map that shows dots (or circles) of varying sizes representing frequency of occurrence of the species.
+
+If you select Exclude n=1, then when the species only occurs once in a fishing ground, that occurrence will not be shown on the map. Check a year of sampling (3) to include that year on the map.
+
+Below is an example screenshot of species distribution map aggregated on fishing ground. The bigger dots means that the species is fished more frequently on that location compared to locations with smaller dots.
+
+![species map aggregated](https://user-images.githubusercontent.com/32430299/49677890-1224d700-fabc-11e8-9707-7b33e2115044.jpg)
+
+You can also have a non-aggregated species distribution map. It will look similar to the map above except that the dots are all the same size.
+
+![species map non aggregated](https://user-images.githubusercontent.com/32430299/49677920-3f718500-fabc-11e8-9f2e-194f5d2d371e.jpg)
