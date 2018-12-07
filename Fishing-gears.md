@@ -27,7 +27,7 @@ These are the parts of the gear database window:
 |2 Remove|Removes an item from a list.|
 |3 Edit|Edit an item.|
 |4 Export|Export the fishing gear database to a file. Currently works on XML format.|
-|5 Import|Import a fishing gears from a file (to be implemented).|
+|5 Import|Import a fishing gears from a file.|
 |6 Close|Closes the form.|
 
 ### Gear class dropdown
@@ -48,7 +48,8 @@ Currently, the database categorizes all fishing gears into the following gear cl
 |Seines and dragnets|A net that catches fish by driving/scaring them towards towards a pouch/cod end thus preventing them from escaping|
 |Traps |Various kinds of gears that allows fish to enter freely but prevents them from escaping|
 
-All four lists (items 3 to 6) are interconnected. For example, if you click on a gear variations, the contents of the other 3 lists changes depending on the selected gear variation.
+All four lists (items 3 to 6) are interconnected. For example, if you click on a gear variation, the contents of the other 3 lists changes depending on the selected gear variation.
+
 ### Gear variations 
 This panel contains a list of gear variations that belong to a gear class. The second column, Specs, will have an "x" if the gear's specifications is already in the database.
 
@@ -115,6 +116,31 @@ As mentioned earlier, export and import functions are accessed using the toolbar
 Buttons 4 and 5 are used for exporting and importing data.
 
 ### Exporting data
+
+When the export button is clicked, you will be asked to select what fishing gear data you want exported.
+
+![select data export fishing gear](https://user-images.githubusercontent.com/32430299/49627585-9fafea80-fa1a-11e8-8fe0-6c6e5e3ecd4f.jpg)
+
+Here are the choices, explained.
+
+|Choice|Description|
+|----|-----------|
+|Export gear variations|Exports all gear variations into a file|
+|Export gear local names|Exports all gear local names into a file|
+|Export gear classes|Exports all gear classes into a file|
+|Export gear codes|Exports all gear codes into a file|
+
+#### How to export
+
+After clicking on the export button, select what to export. A dialog will open up asking you where to save the exported data. It also asks you what file format to use.
+
+![export dialog box](https://user-images.githubusercontent.com/32430299/49627763-8eb3a900-fa1b-11e8-9d12-2d35616ed601.jpg)
+
+The best file format to use is XML. Currently, it is also the only working format that will work in exporting fishing gear data.
+
+You will get confirmation after successfully exporting the data.
+
+![export dialog success](https://user-images.githubusercontent.com/32430299/49627829-01bd1f80-fa1c-11e8-9fb1-75a207297ddb.jpg)
 
 ### Importing data
 
