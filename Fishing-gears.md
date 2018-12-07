@@ -130,9 +130,7 @@ Here are the choices, explained.
 |Export gear classes|Exports all gear classes into a file|
 |Export gear codes|Exports all gear codes into a file|
 
-#### How to export
-
-After clicking on the export button, select what to export. A dialog will open up asking you where to save the exported data. It also asks you what file format to use.
+Click on a choice and press the OK button to start exporting the data. A dialog will open up asking you where to save the exported data. It also asks you what file format to use.
 
 ![export dialog box](https://user-images.githubusercontent.com/32430299/49627763-8eb3a900-fa1b-11e8-9d12-2d35616ed601.jpg)
 
@@ -143,4 +141,20 @@ You will get confirmation after successfully exporting the data.
 ![export dialog success](https://user-images.githubusercontent.com/32430299/49627829-01bd1f80-fa1c-11e8-9fb1-75a207297ddb.jpg)
 
 ### Importing data
+Click on Import button (5) to start importing data into FAD.
 
+You will be asked what fishing gear data to import.
+
+![import dialog](https://user-images.githubusercontent.com/32430299/49628074-151cba80-fa1d-11e8-9bee-91214c03f45d.jpg)
+
+You will be asked to locate the file to import. As suggested, the best file format to use is XML.
+
+![import file dialog box](https://user-images.githubusercontent.com/32430299/49628161-7fcdf600-fa1d-11e8-8559-771f71aa50f2.jpg)
+
+After providing the file, the database will process the file. The result of importing data will vary. If the data already exists in FAD, that data will not be imported. Only data in the file to import that is not found in FAD database will be imported.
+
+That is why you will sometimes get this result.
+
+![no data imported result](https://user-images.githubusercontent.com/32430299/49628254-1995a300-fa1e-11e8-860d-0f2b496da120.jpg)
+
+This means that your copy of FAD already contains the data that you imported.
