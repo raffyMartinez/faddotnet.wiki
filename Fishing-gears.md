@@ -66,3 +66,27 @@ The shortcut menu of the panel can be accessed by a right-click of the mouse.
 |Delete gear variation|Deletes a gear variation and this will only work if the gear is not use in other tables in the database.|
 |Gear specs|Opens a window for defining the specifications of a gear.|
 |Map fishing ground|When a map window is open, allows the mapping of the fishing ground/area of operation of a gear.|
+
+### Gear codes
+This contains a list of gear codes which is just another level of categorization that is used to differentiate one gear variation from another. 
+
+This list will look similar to our example below. It also has its own shortcut menu
+
+![gear codes list and menu](https://user-images.githubusercontent.com/32430299/49626948-219e1480-fa17-11e8-80d7-7ac6820dde5a.jpg)
+
+|Menu|Description|
+|----|-----------|
+|Add a gear code|Opens a window allows you to add a new gear code.|
+|Delete gear code|Adds a gear variation to the database.|
+
+### Target areas used (Where used)
+This panel contains the target areas where a gear variation/sun variation is being used.
+
+The list of target areas where the gear is used will be the same as our next example. It also has its own menu.
+
+![gear target area used and menu](https://user-images.githubusercontent.com/32430299/49627020-73df3580-fa17-11e8-8e8c-bf400b286f30.jpg)
+|Menu|Description|
+|----|-----------|
+|Add target where used||
+|Delete target area||
+|Map fishing ground||
