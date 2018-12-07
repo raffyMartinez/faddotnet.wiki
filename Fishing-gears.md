@@ -54,9 +54,11 @@ The shortcut menu of the panel can be accessed by a right-click of the mouse.
 
 ![gear variation panel menu](https://user-images.githubusercontent.com/32430299/49626670-f1a24180-fa15-11e8-8081-0c543350d493.jpg)
 
-Samplings using this gear - Opens a window that lists the samplings that used the gear
-Add a gear variation - Adds a gear variation to the database
-Edit gear variation - Edit the spelling of a gear variation
-Delete gear variation - Deletes a gear variation and this will only work if the gear is not use in other tables in the database
-Gear specs - Opens a window for defining the specifications of a gear
-Map fishing ground - When a map window is open, allows the mapping of the fishing ground/area of operation of a gear.
+|Menu|Description|
+|----|-----------|
+|Samplings using this gear|Opens a window that lists the samplings that used the gear.|
+|Add a gear variation|Adds a gear variation to the database.|
+|Edit gear variation|Edit the spelling of a gear variation.|
+|Delete gear variation|Deletes a gear variation and this will only work if the gear is not use in other tables in the database.|
+|Gear specs|Opens a window for defining the specifications of a gear.|
+|Map fishing ground|When a map window is open, allows the mapping of the fishing ground/area of operation of a gear.|
