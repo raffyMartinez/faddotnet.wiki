@@ -7,9 +7,20 @@ The species names window will appear.
 ![catch names form](https://user-images.githubusercontent.com/32430299/49638263-a5b9c180-fa42-11e8-932c-a2d79ccea7d6.jpg)
 
 The species database window has these parts numbered from 1 to 3.
+
 |Part|Function|
 |----|--------|
 |1. Toolbar|the toolbar is used to quickly access some database functions.|
 !2. Filter|The filter is used to help searching for names in the list.|
 !3. Species names list|Contains a list of species.|
 
+The filter has these parts.
+![species names filter](https://user-images.githubusercontent.com/32430299/49638391-fb8e6980-fa42-11e8-8c8e-f13c6e593ae5.jpg)
+
+|Part|Function|
+|----|--------|
+|1 Search textbox|Type in text that forms part of the species name. After clicking on the Apply button (5), the list will narrow down reflecting what was inputted on the textbox.|
+|2. Taxonomic categories|Check the categories you want displayed. Afterwards, click on the Apply button.|
+|3. Only show species recorded in landings|Check if you want only those species sampled in the landings to be shown on the list|
+|4. Reset|Reset the database filter|
+|5. Apply|Apply choices|
