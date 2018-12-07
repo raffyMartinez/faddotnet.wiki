@@ -41,5 +41,11 @@ Currently, the database categorizes all fishing gears into the following gear cl
 |Jigs|Uses a hook usually with colorful bait and catches fish by hooking to the body instead of the mouth|
 |Lines|Uses hooks to catch fish when the fish swallows the a baited hook|
 |Others|Other types of gear|
-|Seines and dragnets|A net that catches fish by driving/scaring them towards towards a pouch/cod end thus preventingthem from escaping|
-Traps - Various kinds of gears that allows fish to enter freely but prevents them from escaping
+|Seines and dragnets|A net that catches fish by driving/scaring them towards towards a pouch/cod end thus preventing them from escaping|
+|Traps |Various kinds of gears that allows fish to enter freely but prevents them from escaping|
+
+All four lists (items 3 to 6) are interconnected. For example, if you click on a gear variations, the contents of the other 3 lists changes depending on the selected gear variation.
+### Gear variations 
+This panel contains a list of gear variations that belong to a gear class. The second column, Specs, will have an "x" if the gear's specifications is already in the database.
+
+![gear variation panel](https://user-images.githubusercontent.com/32430299/49626602-9ec88a00-fa15-11e8-868e-a0bdf41e93ba.jpg)
