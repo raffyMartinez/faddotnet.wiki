@@ -45,7 +45,7 @@ The filter has these parts.
 
 ![species names list panel](https://user-images.githubusercontent.com/32430299/49638847-642a1600-fa44-11e8-85f8-724aa46c2c0a.jpg)
 
-|Part|Function|
+|Part|Description|
 |----|--------|
 |1 Row|Row number.|
 |2 Genus|Generic part of the species name|
@@ -54,3 +54,27 @@ The filter has these parts.
 |5 In FishBase|If taxon is fish, an "x" means that the species name is found in FishBase|
 |6 Records|Shows the number of sampled landings where the species name was recorded|
 |7 Notes|Notes|
+
+### Right-click menus
+![species names right click1](https://user-images.githubusercontent.com/32430299/49639029-e0bcf480-fa44-11e8-8a04-663450a37f33.jpg)
+
+|Menu|Description|
+|----|--------|
+|View samplings|Opens a form that shows the fish landings where the species is part of the catch|
+|Map species occurence|Maps the distribution of the species|
+|Add new catch name|Adds a new species name to the database|
+|Edit catch name|Edits the species name|
+|Browse on WWW|Povides links to various web pages that will show more information on the selected species names|
+
+![species names right click2](https://user-images.githubusercontent.com/32430299/49639028-e0bcf480-fa44-11e8-9f83-c7bf546d96a1.jpg)
+
+|Menu|Description|
+|----|--------|
+|Wikipaedia|This opens a Wikipaedia page of the species|
+|FishBase|For fish species names, this will open the species' page to FishBase|
+|SeaLifeBase|For non-fish species, this opens the relevant SeaLifeBase page|
+|World Register of Marine Species|This opens the species' page to WORMS|
+|Google image search|Will show images related to the selected species name|
+|Google scholar|Will show links to scholarly articles relared to the selected species name|
+
+
