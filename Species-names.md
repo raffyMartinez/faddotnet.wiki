@@ -35,11 +35,11 @@ The filter has these parts.
 
 |Part|Function|
 |----|--------|
-|1 Search textbox|Type in text that forms part of the species name. After clicking on the Apply button (5), the list will narrow down reflecting what was inputted on the textbox.|
+|1. Search textbox|Type in text that forms part of the species name. After clicking on the Apply button (5), the list will narrow down reflecting what was inputted on the textbox.|
 |2. Taxonomic categories|Check the categories you want displayed. Afterwards, click on the Apply button.|
-|3. Only show species recorded in landings|Check if you want only those species sampled in the landings to be shown on the list|
-|4. Reset|Reset the database filter|
-|5. Apply|Apply choices|
+|3. Only show species recorded in landings|Check if you want only those species sampled in the landings to be shown on the list.|
+|4. Reset|Reset the database filter.|
+|5. Apply|Apply choices.|
 
 ### Species names list
 
@@ -48,11 +48,11 @@ The filter has these parts.
 |Part|Description|
 |----|--------|
 |1 Row|Row number.|
-|2 Genus|Generic part of the species name|
-|3 Species|Specific part of the species name|
-|4 Taxa|Taxonomic category of the species|
-|5 In FishBase|If taxon is fish, an "x" means that the species name is found in FishBase|
-|6 Records|Shows the number of sampled landings where the species name was recorded|
+|2 Genus|Generic part of the species name.|
+|3 Species|Specific part of the species name.|
+|4 Taxa|Taxonomic category of the species.|
+|5 In FishBase|If taxon is fish, an "x" means that the species name is found in FishBase.|
+|6 Records|Shows the number of sampled landings where the species name was recorded.|
 |7 Notes|Notes|
 
 ### Right-click menus
@@ -63,11 +63,11 @@ A shortcut menu pops-up when the species names list is right-clicked.
 
 |Menu|Description|
 |----|--------|
-|View samplings|Opens a form that shows a list of  samplings where the species is part of the catch|
-|Map species occurence|Maps the distribution of the species|
-|Add new catch name|Adds a new species name to the database|
-|Edit catch name|Edits the species name|
-|Browse on WWW|Povides links to various web pages that will show more information on the selected species names|
+|View samplings|Opens a window that shows a list of  samplings where the species is part of the catch.|
+|Map species occurence|Maps the distribution of the species.|
+|Add new catch name|Adds a new species name to the database.|
+|Edit catch name|Edits the species name.|
+|Browse on WWW|Povides links to various web pages that will show more information on the selected species names.|
 
 Clicking on Browse on WWW menu brings out this sub-menu.
 
@@ -75,16 +75,33 @@ Clicking on Browse on WWW menu brings out this sub-menu.
 
 |Menu|Description|
 |----|--------|
-|Wikipaedia|This opens a Wikipaedia page of the species|
-|FishBase|For fish species names, this will open the species' page to FishBase|
-|SeaLifeBase|For non-fish species, this opens the relevant SeaLifeBase page|
-|World Register of Marine Species|This opens the species' page to WORMS|
-|Google image search|Will show images related to the selected species name|
-|Google scholar|Will show links to scholarly articles relared to the selected species name|
+|Wikipaedia|This opens a Wikipaedia page of the species.|
+|FishBase|For fish species names, this will open the FishBase page of the species.|
+|SeaLifeBase|For non-fish species, this opens the relevant SeaLifeBase page.|
+|World Register of Marine Species|This opens the species' page to WORMS.|
+|Google image search|Will show images related to the selected species name.|
+|Google scholar|Will show links to scholarly articles relared to the selected species name.|
 
 ### Adding a new species name to the database
 ![species add new species](https://user-images.githubusercontent.com/32430299/49639324-a3a53200-fa45-11e8-961a-eb0d5a3cee23.jpg)
 
 Right click on the list. Select the Add new catch name.
 
+![species add new species2](https://user-images.githubusercontent.com/32430299/49677465-ebfe3780-fab9-11e8-8471-96f50d715ed6.jpg)
+
+Provide the genus and the species name. Select the taxa. Click on the Ok button to save the new species name.
+
+### Editing a species name
+
+### Mapping species occurence
+
+Whenever the mapping window is opened and the selected species is part of a sampled fish landing, then FAD will be able to show a map showing the fishing grounds where the species was caught.
+
+You will not be able to map species distribution unless the map window is open. Click on the map button (encircled) on the toolbar to open the map. Adding layers to the map is discussed on the Add layer section of the manual.
+
+![map toolbar button](https://user-images.githubusercontent.com/32430299/49677532-41d2df80-faba-11e8-8de6-65e17e03693f.jpg)
+
+When there is no selected target area, like the example below, the mapping options form defaults to "All target areas".
+
+![species mapping all target areas](https://user-images.githubusercontent.com/32430299/49677552-5f07ae00-faba-11e8-844f-01c9c8bfdc7e.jpg)
 
