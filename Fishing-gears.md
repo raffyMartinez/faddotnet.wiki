@@ -103,3 +103,9 @@ Our next example shows how the list of gear local names look like. The menu is a
 |----|-----------|
 |Add a gear local name||
 |Delete gear local name||
+
+## Exporting and importing fishing gear data
+
+Being able to export and import fishing gear data is very useful for maintaining multiple copies of FAD. One copy of the database can serve as source of all fishing gear variations and codes. The data of this master database can be exported into database copies in other computers thus ensuring that spellings and database identifiers are consistent.
+
+
