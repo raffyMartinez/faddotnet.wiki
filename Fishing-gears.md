@@ -1,4 +1,4 @@
-FAD includes a database of fishing gears that are commonly used in fishing operations in the Philippines. The fishing gears database is accessed by clicking the encircled toolbar button shown below.
+FAD includes a database of fishing gears that are commonly used in the Philippines. The fishing gears database is accessed by clicking the encircled toolbar button shown below.
 
 ![gear database button](https://user-images.githubusercontent.com/32430299/49624741-a84df400-fa0d-11e8-892c-3831a1c87831.jpg)
 
