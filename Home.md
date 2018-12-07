@@ -28,4 +28,6 @@ With FAD, a total rewrite of the software was made, and a new user interface was
 
 [Fishing gears](https://github.com/raffyMartinez/faddotnet/wiki/Fishing-gears)
 
+[Species names](https://github.com/raffyMartinez/faddotnet/wiki/Species-names)
+
 [Inventory of fishers, fishing vessels, and fishing gears](https://github.com/raffyMartinez/faddotnet/wiki/Inventory-of-fishers,-fishing-vessels,-and-fishing-gears)
