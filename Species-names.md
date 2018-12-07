@@ -15,6 +15,7 @@ The species database window has these parts numbered from 1 to 3.
 !3. Species names list|Contains a list of species.|
 
 The filter has these parts.
+
 ![species names filter](https://user-images.githubusercontent.com/32430299/49638391-fb8e6980-fa42-11e8-8c8e-f13c6e593ae5.jpg)
 
 |Part|Function|
