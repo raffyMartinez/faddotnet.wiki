@@ -7,7 +7,8 @@ The fishing gear database window looks like our example below.
 ![gear usage form](https://user-images.githubusercontent.com/32430299/49626244-ec43f780-fa13-11e8-9d24-03f6580dde26.jpg)
 
 These are the parts of the gear database window:
-|Button|Description|
+
+|Part|Description|
 |------|-----------|
 |1|Toolbar|
 |2|Dropdown list of gear classes|
@@ -20,12 +21,14 @@ These are the parts of the gear database window:
 
 ![gear database toolbar](https://user-images.githubusercontent.com/32430299/49626432-cec35d80-fa14-11e8-9483-a1c6b0b391f3.jpg)
 
-1. Add - Adds an item to a list. Click on any panel (3 to 6) to add an item.
-2. Remove - Removes an item from a list.
-3. Edit - Edit an item.
-4. Export - Export the fishing gear database to a file. Currently works on XML format.
-5. Import - Import a fishing gears from a file (to be implemented).
-6. Close - Closes the form.
+|Button|Function|
+|------|--------|
+|1 Add|Adds an item to a list. Click on any panel (3 to 6) to add an item.|
+|2 Remove|Removes an item from a list.|
+|3 Edit|Edit an item.|
+|4 Export|Export the fishing gear database to a file. Currently works on XML format.|
+|5 Import|Import a fishing gears from a file (to be implemented).|
+|6 Close|Closes the form.|
 
 ### Gear class dropdown
 
