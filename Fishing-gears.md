@@ -7,13 +7,14 @@ The fishing gear database window looks like our example below.
 ![gear usage form](https://user-images.githubusercontent.com/32430299/49626244-ec43f780-fa13-11e8-9d24-03f6580dde26.jpg)
 
 These are the parts of the gear database window:
-
-1. Toolbar
-2. Dropdown list of gear classes
-3. List of gear variations
-4. List of gear codes
-5. List of target areas where the gear is used
-6. List of local names of the gear
+|Button|Description|
+|------|-----------|
+|1|Toolbar|
+|2|Dropdown list of gear classes|
+|3|List of gear variations|
+|4|List of gear codes|
+|5|List of target areas where the gear is used|
+|6|List of local names of the gear|
 
 ### Toolbar
 
