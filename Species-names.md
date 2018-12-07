@@ -14,6 +14,7 @@ The species database window has these parts numbered from 1 to 3.
 |2. Filter|The filter is used to help searching for names in the list.|
 |3. Species names list|Contains a list of species.|
 
+### Toolbar
 This is the species name toolbar.
 
 ![species name toolbar](https://user-images.githubusercontent.com/32430299/49638702-f7af1700-fa43-11e8-8092-65804556cb1e.jpg)
@@ -27,8 +28,7 @@ This is the species name toolbar.
 |5. Import|Imports to the database species names that are listed in a file|
 |6. Close|Closes the species name window|
 
-
-
+### Filter
 The filter has these parts.
 
 ![species names filter](https://user-images.githubusercontent.com/32430299/49638391-fb8e6980-fa42-11e8-8c8e-f13c6e593ae5.jpg)
@@ -40,3 +40,17 @@ The filter has these parts.
 |3. Only show species recorded in landings|Check if you want only those species sampled in the landings to be shown on the list|
 |4. Reset|Reset the database filter|
 |5. Apply|Apply choices|
+
+### Species names list
+
+![species names list panel](https://user-images.githubusercontent.com/32430299/49638847-642a1600-fa44-11e8-85f8-724aa46c2c0a.jpg)
+
+|Part|Function|
+|----|--------|
+|1 Row|Row number.|
+|2 Genus|Generic part of the species name|
+|3 Species|Specific part of the species name|
+|4 Taxa|Taxonomic category of the species|
+|5 In FishBase|If taxon is fish, an "x" means that the species name is found in FishBase|
+|6 Records|Shows the number of sampled landings where the species name was recorded|
+|7 Notes|Notes|
