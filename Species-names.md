@@ -11,8 +11,23 @@ The species database window has these parts numbered from 1 to 3.
 |Part|Function|
 |----|--------|
 |1. Toolbar|the toolbar is used to quickly access some database functions.|
-!2. Filter|The filter is used to help searching for names in the list.|
-!3. Species names list|Contains a list of species.|
+|2. Filter|The filter is used to help searching for names in the list.|
+|3. Species names list|Contains a list of species.|
+
+This is the species name toolbar.
+
+![species name toolbar](https://user-images.githubusercontent.com/32430299/49638702-f7af1700-fa43-11e8-8092-65804556cb1e.jpg)
+
+|Part|Function|
+|----|--------|
+|1. Add|Adds a new species name to the database|
+|2. Remove|Removes a species name from the database|
+|3. Edit|Edit a species name|
+|4. Export|Export all the species name to a file.|
+|5. Import|Imports to the database species names that are listed in a file|
+|6. Close|Closes the species name window|
+
+
 
 The filter has these parts.
 
