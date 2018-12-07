@@ -24,4 +24,22 @@ These are the parts of the gear database window:
 3. Edit - Edit an item.
 4. Export - Export the fishing gear database to a file. Currently works on XML format.
 5. Import - Import a fishing gears from a file (to be implemented).
-6. Close = Closes the form.
+6. Close - Closes the form.
+
+### Gear class dropdown
+
+The gear class dropdown shows available gear classes in the database. When the selection is changed, the contents in panels 3 to 6 will also change.
+
+![gear class dropdown](https://user-images.githubusercontent.com/32430299/49626487-0e8a4500-fa15-11e8-9944-e19af230bca7.jpg)
+
+Currently, the database categorizes all fishing gears into the following gear classes:
+
+|Gear class|Description|
+|----------|-----------|
+|Gillnets|The net catches fish by entangling their gills and fins|
+|Impounding nets|The net catches fish by surrounding them and preventing them from escaping|
+|Jigs|Uses a hook usually with colorful bait and catches fish by hooking to the body instead of the mouth|
+|Lines|Uses hooks to catch fish when the fish swallows the a baited hook|
+|Others|Other types of gear|
+|Seines and dragnets|A net that catches fish by driving/scaring them towards towards a pouch/cod end thus preventingthem from escaping|
+Traps - Various kinds of gears that allows fish to enter freely but prevents them from escaping
