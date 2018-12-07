@@ -63,7 +63,7 @@ A shortcut menu pops-up when the species names list is right-clicked.
 
 |Menu|Description|
 |----|--------|
-|View samplings|Opens a form that shows the fish landings where the species is part of the catch|
+|View samplings|Opens a form that shows a list of  samplings where the species is part of the catch|
 |Map species occurence|Maps the distribution of the species|
 |Add new catch name|Adds a new species name to the database|
 |Edit catch name|Edits the species name|
