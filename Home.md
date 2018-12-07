@@ -18,6 +18,8 @@ With FAD, a total rewrite of the software was made, and a new user interface was
 
 [Target areas](https://github.com/raffyMartinez/faddotnet/wiki/Target-areas)
 
+[Fishing gears](https://github.com/raffyMartinez/faddotnet/wiki/Fishing-gears)
+
 [Grid25 fishing ground maps](https://github.com/raffyMartinez/faddotnet/wiki/Grid25-fishing-ground-maps)
 
 [Defining extent of target area fishing ground](https://github.com/raffyMartinez/faddotnet/wiki/Defining-extent-of-target-area-fishing-ground)
