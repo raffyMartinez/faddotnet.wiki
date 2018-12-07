@@ -126,3 +126,9 @@ Below is an example screenshot of species distribution map aggregated on fishing
 You can also have a non-aggregated species distribution map. It will look similar to the map above except that the dots are all the same size.
 
 ![species map non aggregated](https://user-images.githubusercontent.com/32430299/49677920-3f718500-fabc-11e8-9f2e-194f5d2d371e.jpg)
+
+A common feature of GIS software is that all things drawn on the map have attributes. As shown above, we clicked on a point and if the attributes window is open, the details of the sampling that represent the point will be selected. In our example, the clicked location on the map has a sampling reference nuber of SDN15-G01-00024, and was landed on Banga landing site. 
+
+To open the attribute window, click on this button on the map toolbar.
+
+![attributes window button](https://user-images.githubusercontent.com/32430299/49678030-e9511180-fabc-11e8-9298-e4a52788b730.jpg)
