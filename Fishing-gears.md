@@ -158,3 +158,7 @@ That is why you will sometimes get this result.
 ![no data imported result](https://user-images.githubusercontent.com/32430299/49628254-1995a300-fa1e-11e8-860d-0f2b496da120.jpg)
 
 This means that your copy of FAD already contains all the data that you imported.
+
+In the next example, only one data item was successfully imported. The most obvious reason is that the rest of the data already exists in FAD and only this item is new.
+
+![import dialog success](https://user-images.githubusercontent.com/32430299/49630109-af81fb80-fa27-11e8-955f-dfff966dc281.jpg)
