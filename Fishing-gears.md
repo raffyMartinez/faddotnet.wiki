@@ -106,6 +106,15 @@ Our next example shows how the list of gear local names look like. The menu is a
 
 ## Exporting and importing fishing gear data
 
-Being able to export and import fishing gear data is very useful for maintaining multiple copies of FAD. One copy of the database can serve as source of all fishing gear variations and codes. The data of this master database can be exported into database copies in other computers thus ensuring that spellings and database identifiers are consistent.
+Being able to export and import fishing gear data is very useful in maintaining multiple copies of FAD. One copy of the database can serve as source of all fishing gear variations and codes. The data from this master database can be exported into an XML file. The XML file, in turn, is used to import the data into copies of FAD installed in other computers. This will greatly help in ensuring that spellings and database identifiers are consistent.
 
+As mentioned earlier, export and import functions are accessed using the toolbar.
+
+![gear database toolbar](https://user-images.githubusercontent.com/32430299/49626432-cec35d80-fa14-11e8-9483-a1c6b0b391f3.jpg)
+
+Buttons 4 and 5 are used for exporting and importing data.
+
+### Exporting data
+
+### Importing data
 
