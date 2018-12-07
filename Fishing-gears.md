@@ -107,7 +107,7 @@ Our next example shows how the list of gear local names look like. The menu is a
 
 ## Exporting and importing fishing gear data
 
-Being able to export and import fishing gear data is very useful in maintaining multiple copies of FAD. One copy of the database can serve as source of all fishing gear variations and codes. The data from this master database can be exported into an XML file. The XML file, in turn, is used to import the data into copies of FAD installed in other computers. This will greatly help in ensuring that spellings and database identifiers are consistent.
+Being able to export and import fishing gear data is very useful in maintaining multiple copies of FAD. One copy of the database can serve as source of all fishing gear variations and codes. The data from this master database can be exported into an XML file. The XML file, in turn, is used to import the data into copies of FAD installed in other computers. This will greatly help in ensuring that spellings and database identifiers are consistent. Importing is also a very fast and safe way of putting data into the database compared to inputting the data manually.
 
 As mentioned earlier, export and import functions are accessed using the toolbar.
 
@@ -130,11 +130,11 @@ Here are the choices, explained.
 |Export gear classes|Exports all gear classes into a file|
 |Export gear codes|Exports all gear codes into a file|
 
-Click on a choice and press the OK button to start exporting the data. A dialog will open up asking you where to save the exported data. It also asks you what file format to use.
+Click on a choice and press the OK button to start exporting the data. A dialog will open up asking you where to save the exported data. It also asks you what file type to use.
 
 ![export dialog box](https://user-images.githubusercontent.com/32430299/49627763-8eb3a900-fa1b-11e8-9d12-2d35616ed601.jpg)
 
-The best file format to use is XML. Currently, it is also the only working format that will work in exporting fishing gear data.
+The best file type is XML. Currently, it is also the only type that will work in exporting fishing gear data.
 
 You will get confirmation after successfully exporting the data.
 
@@ -147,14 +147,14 @@ You will be asked what fishing gear data to import.
 
 ![import dialog](https://user-images.githubusercontent.com/32430299/49628074-151cba80-fa1d-11e8-9bee-91214c03f45d.jpg)
 
-You will be asked to locate the file to import. As suggested, the best file format to use is XML.
+Afterwards, you will be asked to locate the file to import. As suggested, the best file type to use is XML.
 
 ![import file dialog box](https://user-images.githubusercontent.com/32430299/49628161-7fcdf600-fa1d-11e8-8559-771f71aa50f2.jpg)
 
-After providing the file, the database will process the file. The result of importing data will vary. If the data already exists in FAD, that data will not be imported. Only data in the file to import that is not found in FAD database will be imported.
+After providing the file, the database will process the contents of the imported data. The result of importing data will vary. If the data already exists in FAD, then it will not be imported. FAD will only import data if it does not exist in FAD's database.
 
 That is why you will sometimes get this result.
 
 ![no data imported result](https://user-images.githubusercontent.com/32430299/49628254-1995a300-fa1e-11e8-860d-0f2b496da120.jpg)
 
-This means that your copy of FAD already contains the data that you imported.
+This means that your copy of FAD already contains all the data that you imported.
