@@ -77,7 +77,7 @@ This list will look similar to our example below. It also has its own shortcut m
 
 |Menu|Description|
 |----|-----------|
-|Add a gear code|Opens a window allowing you to add a new gear code.|
+|[Add a gear code](https://github.com/raffyMartinez/faddotnet/wiki/Add-a-gear-code)|Opens a window allowing you to add a new gear code.|
 |Delete gear code|Deletes gear variation from the database.|
 
 ### Target areas used (Where used)
