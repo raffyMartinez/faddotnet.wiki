@@ -59,7 +59,7 @@ The filter has these parts.
 
 A shortcut menu pops-up when the species names list is right-clicked.
 
-![species names right click1](https://user-images.githubusercontent.com/32430299/49639029-e0bcf480-fa44-11e8-8a04-663450a37f33.jpg)
+![species names right click1](https://user-images.githubusercontent.com/32430299/49680585-e5c78580-fad0-11e8-950e-f5499e3acae5.jpg)
 
 |Menu|Description|
 |----|--------|
@@ -67,6 +67,7 @@ A shortcut menu pops-up when the species names list is right-clicked.
 |Map species occurence|Maps the distribution of the species.|
 |Add new catch name|Adds a new species name to the database.|
 |Edit catch name|Edits the species name.|
+|Local names|Opens a window showing the local names of the selected species name.|
 |Browse on WWW|Povides links to various web pages that will show more information on the selected species names.|
 
 Clicking on Browse on WWW menu brings out this sub-menu.
