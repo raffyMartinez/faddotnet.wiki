@@ -121,14 +121,18 @@ If you select Exclude n=1, then when the species only occurs once in a fishing g
 
 Below is an example screenshot of species distribution map aggregated on fishing ground. The bigger dots means that the species is fished more frequently on that location compared to locations with smaller dots.
 
-![species map aggregated](https://user-images.githubusercontent.com/32430299/49677890-1224d700-fabc-11e8-9707-7b33e2115044.jpg)
+![species mapping aggregated](https://user-images.githubusercontent.com/32430299/49678419-1acadc80-fabf-11e8-8e29-b0d777e9cc89.jpg)
 
 You can also have a non-aggregated species distribution map. It will look similar to the map above except that the dots are all the same size.
 
-![species map non aggregated](https://user-images.githubusercontent.com/32430299/49677920-3f718500-fabc-11e8-9f2e-194f5d2d371e.jpg)
+![species mapping not aggregated](https://user-images.githubusercontent.com/32430299/49678420-1b637300-fabf-11e8-9289-b6f9e4b1ab23.jpg)
 
-A common feature of GIS software is that all things drawn on the map have attributes. As shown above, we clicked on a point and if the attributes window is open, the details of the sampling that represent the point will be selected. In our example, the clicked location on the map has a sampling reference nuber of SDN15-G01-00024, and was landed on Banga landing site. 
+A common feature of GIS software is that all things drawn on the map have attributes. Using the select tool, click on any dot that represents the fishing ground of a sampled landing. 
 
-To open the attribute window, click on this button on the map toolbar.
+![selected fishing ground](https://user-images.githubusercontent.com/32430299/49678539-e86daf00-fabf-11e8-8e7b-94d267ac78f9.jpg)
 
-![attributes window button](https://user-images.githubusercontent.com/32430299/49678030-e9511180-fabc-11e8-9298-e4a52788b730.jpg)
+Afterwards, open the attribute window by clicking on the Attribute button on the toolbar. The data of the fish landing where the species was caught is displayed.
+
+![selected fishing ground](https://user-images.githubusercontent.com/32430299/49678539-e86daf00-fabf-11e8-8e7b-94d267ac78f9.jpg)
+
+
