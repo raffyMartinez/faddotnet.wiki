@@ -83,3 +83,17 @@ We now see our latest addition to labayan, this time on the Aklanon row.
 The F2 button is the standard windows shortcut for editing text. We use the same technique in our database. However, this shortcut only works if the items on the navigation tree contains local names. 
 
 For example, one English common name in our list is spelled as kurt's coralblenny. Since this fish is named after a person, it should be spelled as Kurt's coralblenny. 
+
+![ln to sp 13](https://user-images.githubusercontent.com/32430299/49691865-b4a98c80-fb86-11e8-932d-450561a6b690.jpg)
+
+We can edit a local/common name in the navigation tree by pressing on the F2 button and provide the correct spelling. 
+
+If we are viewing a list of species names and their corresponding local names, we double click on any row that contains the local name whose spelling we want to change.
+
+![ln to sp 15](https://user-images.githubusercontent.com/32430299/49691868-d6a30f00-fb86-11e8-8596-f62af76e9bdc.jpg)
+
+In this example, we want to change the English common name of Elops hawaiensis which was spelled as hawaiian ladyfish. The correct spelling should be Hawaiian ladyfish. We double click on the row (1), and the form (2) will appear. Double click on the local name whose spelling we want to change (3). We then change the spelling in (4). After closing all forms, our main list is updated as shown in the example below.
+
+![ln to sp 16](https://user-images.githubusercontent.com/32430299/49691873-ea4e7580-fb86-11e8-9156-8ea39a039161.jpg)
+
+
