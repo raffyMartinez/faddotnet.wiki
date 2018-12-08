@@ -93,6 +93,8 @@ Provide the genus and the species name. Select the taxa. Click on the Ok button 
 
 ### Editing a species name
 
+Double click on any species name, or use the Edit catch name menu to edit a species name. Supply the necessary edits then press on the Ok button to save the changes.
+
 ### Mapping species occurence
 
 Whenever the mapping window is opened and the selected species is part of a sampled fish landing, then FAD will be able to show a map showing the fishing grounds where the species was caught.
