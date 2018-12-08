@@ -48,3 +48,17 @@ You can also use button (1) in the toolbar to add a new item.
 A dialect will open asking you to provide the required items.
 
 ![ln to sp 6](https://user-images.githubusercontent.com/32430299/49691790-fa655580-fb84-11e8-84c9-5d5d8dd1eb11.jpg)
+
+Select any local name (1) and then click on the + button (2). The form for encoding the corresponding species name and language will show up. Provide the species name by selecting an item in the species name dropdown (3), and the language (4). Click on the Ok button (5) to save the new record.
+
+Going further in our example, we will add Cheilinus chlorourus as a new species name for the local name labayan in the Bikol language. As seen by the example above, the only species name for labayan in Bikol is Thalassoma lunare.
+
+![ln to sp 7](https://user-images.githubusercontent.com/32430299/49691806-7e1f4200-fb85-11e8-9920-c1eb33a7eaf5.jpg)
+
+We then click on the Ok button and after a successful save, we will see the new item listed in our main window.
+
+![ln to sp 8](https://user-images.githubusercontent.com/32430299/49691815-9f802e00-fb85-11e8-955d-c738383540b5.jpg)
+
+After a successful save, we see the new item in the row for species names for labayan in Bikol (1). In the edit form, the species name field is cleared (2), ready for the next operation. Close the form by clicking on the Cancel button.
+
+Another way of adding a local name - species name pair is to double click on the row where you want the name added. For example, if we want to add an Aklanon usage for labayan, we double click on the Aklanon row (1). A dialog box comes up (2) that shows an empty list of species names of labayan in the Aklanon language. We use the right click menu and click on the Add item (3). 
