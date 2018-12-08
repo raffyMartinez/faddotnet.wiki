@@ -80,7 +80,13 @@ Clicking on Browse on WWW menu brings out this sub-menu.
 |SeaLifeBase|For non-fish species, this opens the relevant SeaLifeBase page.|
 |World Register of Marine Species|This opens the species' page to WORMS.|
 |Google image search|Will show images related to the selected species name.|
-|Google scholar|Will show links to scholarly articles relared to the selected species name.|
+|Google scholar|Will show links to scholarly articles related to the selected species name.|
+
+### View samplings
+
+View samplings will open new window showing all the samplings where the species is part of the catch.
+
+![list samplings of species](https://user-images.githubusercontent.com/32430299/49680258-85831480-facd-11e8-8463-2d15f5ba2f49.jpg)
 
 ### Adding a new species name to the database
 ![species add new species](https://user-images.githubusercontent.com/32430299/49639324-a3a53200-fa45-11e8-961a-eb0d5a3cee23.jpg)
