@@ -28,15 +28,6 @@ With FAD, a total rewrite of the software was made, and a new user interface was
 
 [Fishing gears](https://github.com/raffyMartinez/faddotnet/wiki/Fishing-gears)
 
-|Shortcut menus|Item|Function|
-|---|---|---|
-|Gear variation list|[Samplings using this gear]()||
-||[Add a gear variation]()||
-||[Edit gear variation]()||
-||[Delete gear variation]()||
-||[Gear specs]()||
-||[Map fishing ground]()||
-
 [Species names](https://github.com/raffyMartinez/faddotnet/wiki/Species-names)
 
 [Inventory of fishers, fishing vessels, and fishing gears](https://github.com/raffyMartinez/faddotnet/wiki/Inventory-of-fishers,-fishing-vessels,-and-fishing-gears)
