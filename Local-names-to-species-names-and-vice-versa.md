@@ -6,7 +6,7 @@ The local names to species names database can be accessed using this toolbar but
 ![ln to sp 1](https://user-images.githubusercontent.com/32430299/49691619-9beaa800-fb81-11e8-845a-a614c41b4225.jpg)
 
 ### Species names and local names
-The local names - species names database window will show a navigation tree (1) with a list of species names. When any name is selected (encircled) a corresponding list of local names (2) is shown. The names are grouped by language/dialect.
+Everytime this database is opened, it will show a navigation tree (1) with a list of species names. When any name is selected (encircled) a corresponding list of local names (2) is shown. The names are grouped by language/dialect.
 
 ![ln to sp 2](https://user-images.githubusercontent.com/32430299/49691628-c0df1b00-fb81-11e8-991d-3e2f3eb9b068.jpg)
 
