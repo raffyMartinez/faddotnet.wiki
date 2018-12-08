@@ -66,7 +66,7 @@ The shortcut menu of the panel can be accessed by a right-click of the mouse.
 |[Edit gear variation](https://github.com/raffyMartinez/faddotnet/wiki/Edit-gear-variation)|Edit the spelling of a gear variation.|
 |Delete gear variation|Deletes a gear variation and this will only work if the gear is not use in other tables in the database.|
 |[Gear specs](https://github.com/raffyMartinez/faddotnet/wiki/Gear-specs)|Opens a window for defining the specifications of a gear.|
-|Map fishing ground|When a map window is open, allows the mapping of the fishing ground/area of operation of a gear.|
+|[Map fishing ground](https://github.com/raffyMartinez/faddotnet/wiki/Map-fishing-ground)|When a map window is open, allows the mapping of the fishing ground/area of operation of a gear.|
 
 ### Gear codes
 This contains a list of gear codes which is just another level of categorization that is used to differentiate one gear variation from another. 
