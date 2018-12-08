@@ -27,6 +27,7 @@ With FAD, a total rewrite of the software was made, and a new user interface was
 [Enumerators](https://github.com/raffyMartinez/faddotnet/wiki/Enumerators)
 
 [Fishing gears](https://github.com/raffyMartinez/faddotnet/wiki/Fishing-gears)
+    **Shortcut menu items**
   - [Samplings using this gear]()
   - [Add a gear variation]()
   - [Edit gear variation]()
