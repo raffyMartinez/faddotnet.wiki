@@ -151,6 +151,10 @@ This is a new menu item of the species list shortcut menu.
 
 ![local names of species](https://user-images.githubusercontent.com/32430299/49680363-97b18280-face-11e8-98bb-8fb3efffd0a6.jpg)
 
-When this item is selected, it will open a window that shows the local names of the selected species. The local names are arranged by language or dialect. Most of the fish local names are from [FishBase](https://www.fishbase.de/Country/CountryComNamesSearchList.php?country=608&lang=greek). For invertebrates, local names came from [SeaLifeBase](https://www.sealifebase.ca/Country/CountryChecklist.php?showAll=yes&what=list&trpp=50&c_code=608&csub_code=&cpresence=present&sortby=alpha2&ext_CL=on&vhabitat=commercial)
+When this item is selected, it will open a window that shows the local names of the selected species. The local names are arranged by language or dialect. 
+
+![local names of species1](https://user-images.githubusercontent.com/32430299/49680499-eb709b80-facf-11e8-8ac5-be1867417421.jpg)
+
+Most of the fish local names are from [FishBase](https://www.fishbase.de/Country/CountryComNamesSearchList.php?country=608&lang=greek). For invertebrates, local names came from [SeaLifeBase](https://www.sealifebase.ca/Country/CountryChecklist.php?showAll=yes&what=list&trpp=50&c_code=608&csub_code=&cpresence=present&sortby=alpha2&ext_CL=on&vhabitat=commercial)
 
 
