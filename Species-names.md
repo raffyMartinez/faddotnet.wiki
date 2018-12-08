@@ -133,6 +133,6 @@ A common feature of GIS software is that all things drawn on the map have attrib
 
 Afterwards, open the attribute window by clicking on the Attribute button on the toolbar. The data of the fish landing where the species was caught is displayed.
 
-![selected fishing ground](https://user-images.githubusercontent.com/32430299/49678539-e86daf00-fabf-11e8-8e7b-94d267ac78f9.jpg)
+![attribute selected species](https://user-images.githubusercontent.com/32430299/49678699-2919f800-fac1-11e8-8a48-564266aebaa5.jpg)
 
 
