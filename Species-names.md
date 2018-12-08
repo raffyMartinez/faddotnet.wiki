@@ -135,4 +135,6 @@ Afterwards, open the attribute window by clicking on the Attribute button on the
 
 ![attribute selected species](https://user-images.githubusercontent.com/32430299/49678699-2919f800-fac1-11e8-8a48-564266aebaa5.jpg)
 
+Similarly, clicking on any row in the attribute table will select the corresponding item on the fishing ground map.
+
 
