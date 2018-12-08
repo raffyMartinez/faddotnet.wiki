@@ -96,4 +96,15 @@ In this example, we want to change the English common name of Elops hawaiensis w
 
 ![ln to sp 16](https://user-images.githubusercontent.com/32430299/49691873-ea4e7580-fb86-11e8-9156-8ea39a039161.jpg)
 
+### Deleting a local name - species name pair.
+Double click on a row that contains the local name-species name pair that you want to delete.We will delete our example pairs (labayan in Aklanon) that we encoded previously.
+
+![ln to sp 17](https://user-images.githubusercontent.com/32430299/49691884-326d9800-fb87-11e8-84f1-c73f523af714.jpg)
+
+We double click on a row (1). Then we select the name we want to delete (2), and use the right-click menu and select Delete (3).
+
+Our lists are updated with the selected species name now erased.
+
+![ln to sp 18](https://user-images.githubusercontent.com/32430299/49691891-56c97480-fb87-11e8-8c12-e3b60b96c7da.jpg)
+
 
