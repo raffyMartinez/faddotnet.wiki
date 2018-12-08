@@ -84,24 +84,11 @@ Clicking on Browse on WWW menu brings out this sub-menu.
 
 ### View samplings
 
-View samplings will open new window showing all the samplings where the species is part of the catch.
+View samplings will open a new window showing all the samplings where the species is part of the catch.
 
 ![list samplings of species](https://user-images.githubusercontent.com/32430299/49680258-85831480-facd-11e8-8463-2d15f5ba2f49.jpg)
 
-### Adding a new species name to the database
-![species add new species](https://user-images.githubusercontent.com/32430299/49639324-a3a53200-fa45-11e8-961a-eb0d5a3cee23.jpg)
-
-Right click on the list. Select the Add new catch name.
-
-![species add new species2](https://user-images.githubusercontent.com/32430299/49677465-ebfe3780-fab9-11e8-8471-96f50d715ed6.jpg)
-
-Provide the genus and the species name. Select the taxa. Click on the Ok button to save the new species name.
-
-### Editing a species name
-
-Double click on any species name, or use the Edit catch name menu to edit a species name. Supply the necessary edits then press on the Ok button to save the changes.
-
-### Mapping species occurence
+### Mapping species occurrence
 
 Whenever the mapping window is opened and the selected species is part of a sampled fish landing, then FAD will be able to show a map showing the fishing grounds where the species was caught.
 
@@ -145,4 +132,15 @@ Afterwards, open the attribute window by clicking on the Attribute button on the
 
 Similarly, clicking on any row in the attribute table will select the corresponding item on the fishing ground map.
 
+### Adding a new species name to the database
+![species add new species](https://user-images.githubusercontent.com/32430299/49639324-a3a53200-fa45-11e8-961a-eb0d5a3cee23.jpg)
 
+Right click on the list. Select the Add new catch name.
+
+![species add new species2](https://user-images.githubusercontent.com/32430299/49677465-ebfe3780-fab9-11e8-8471-96f50d715ed6.jpg)
+
+Provide the genus and the species name. Select the taxa. Click on the Ok button to save the new species name.
+
+### Editing a species name
+
+Double click on any species name, or use the Edit catch name menu to edit a species name. Supply the necessary edits then press on the Ok button to save the changes.
