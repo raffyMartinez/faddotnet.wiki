@@ -89,9 +89,9 @@ The list of target areas where the gear is used will be the same as our next exa
 
 |Menu|Description|
 |----|-----------|
-|Add target where used||
-|Delete target area||
-|Map fishing ground||
+|[Add target where used](https://github.com/raffyMartinez/faddotnet/wiki/Add-target-area-where-used)|Adds a target area where the currently selected gear variation is used.|
+|Delete target area|Deletes the selected ited as a target area where the gear variation is used.|
+|Map fishing ground|Maps fishing ground/area of operation of the gear variation.|
 
 ### Gear local names
 This contains a list of local names of a gear that is being used in a target area.
