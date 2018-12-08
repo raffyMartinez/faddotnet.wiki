@@ -17,6 +17,7 @@ With FAD, a total rewrite of the software was made, and a new user interface was
 - [Defining extent of target area fishing ground](https://github.com/raffyMartinez/faddotnet/wiki/Defining-extent-of-target-area-fishing-ground)
 - [Use multiple and smaller grid maps in a target area](https://github.com/raffyMartinez/faddotnet/wiki/Use-multiple-and-smaller-grid-maps-in-a-target-area)
 - [Enumerators](https://github.com/raffyMartinez/faddotnet/wiki/Enumerators)
-- [Fshing gears](https://github.com/raffyMartinez/faddotnet/wiki/Fishing-gears)
+- [Fishing gears](https://github.com/raffyMartinez/faddotnet/wiki/Fishing-gears)
+ - [Samplings using this gear](https://github.com/raffyMartinez/faddotnet/wiki/Samplings-using-this-gear)
 - [Species names](https://github.com/raffyMartinez/faddotnet/wiki/Species-names)
 - [Inventory of fishers, fishing vessels, and fishing gears](https://github.com/raffyMartinez/faddotnet/wiki/Inventory-of-fishers,-fishing-vessels,-and-fishing-gears)
