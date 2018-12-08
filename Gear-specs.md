@@ -4,7 +4,7 @@ The form to manage gear specifications is shown below. The form has 4 parts.
 
 |Part|Description|
 |---|---|
-|Property|the property/attribute that form part of the specification. For nets like gillnets, relevant properties may include mesh size, number of panels, and type of material. For hook and lines, properties may include hook size, number of hooks per gear.|
+|Property|This is the property/attribute that form part of the specification. For nets like gillnets, relevant properties may include mesh size, number of panels, and type of material. For hook and lines, properties may include hook size, number of hooks per gear.|
 |Type|Is used to tell what kind of data the property is, whether it is text, numeric, or boolean (true or false).|
 |Notes|Provides further description that adds further clarity to the property.|
 |Properties|All the properties will be listed in this panel.|
