@@ -28,7 +28,7 @@ With FAD, a total rewrite of the software was made, and a new user interface was
 
 [Fishing gears](https://github.com/raffyMartinez/faddotnet/wiki/Fishing-gears)
 
-  &nbsp;|Shortcut menus|Item|Function|
+|Shortcut menus|Item|Function|
 |---|---|---|
 |Gear variation list|[Samplings using this gear]()||
 ||[Add a gear variation]()||
