@@ -102,8 +102,8 @@ Our next example shows how the list of gear local names looks like. The menu is 
 
 |Menu|Description|
 |----|-----------|
-|Add a gear local name||
-|Delete gear local name||
+|[Add a gear local name](https://github.com/raffyMartinez/faddotnet/wiki/Add-a-gear-local-name)|Adds a gear local name used in the target area|
+|Delete gear local name|Deletes a gear local name used in the target area|
 
 ## Exporting and importing fishing gear data
 
