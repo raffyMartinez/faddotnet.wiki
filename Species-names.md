@@ -149,7 +149,7 @@ Double click on any species name, or use the Edit catch name menu to edit a spec
 
 This is a new menu item of the species list shortcut menu.
 
-![local names of species](https://user-images.githubusercontent.com/32430299/49680363-97b18280-face-11e8-98bb-8fb3efffd0a6.jpg)
+![local names of species](https://user-images.githubusercontent.com/32430299/49680517-41ddda00-fad0-11e8-84c4-2f384c07016f.jpg)
 
 When this item is selected, it will open a window that shows the local names of the selected species. The local names are arranged by language or dialect. 
 
