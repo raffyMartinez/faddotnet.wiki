@@ -62,3 +62,24 @@ We then click on the Ok button and after a successful save, we will see the new 
 After a successful save, we see the new item in the row for species names for labayan in Bikol (1). In the edit form, the species name field is cleared (2), ready for the next operation. Close the form by clicking on the Cancel button.
 
 Another way of adding a local name - species name pair is to double click on the row where you want the name added. For example, if we want to add an Aklanon usage for labayan, we double click on the Aklanon row (1). A dialog box comes up (2) that shows an empty list of species names of labayan in the Aklanon language. We use the right click menu and click on the Add item (3). 
+
+![ln to sp 9](https://user-images.githubusercontent.com/32430299/49691822-fe45a780-fb85-11e8-83fc-850d6f822c5b.jpg)
+
+In the form that appears, select an item on the dropdown.
+
+![ln to sp 10](https://user-images.githubusercontent.com/32430299/49691833-187f8580-fb86-11e8-8679-892609a1f5b1.jpg)
+
+Here we select the wrasse Cheilinus fasciatus. Press on the Ok button to save the selection.
+
+![ln to sp 11](https://user-images.githubusercontent.com/32430299/49691840-29c89200-fb86-11e8-913f-a1aacd4910ff.jpg)
+
+The newly selected species name will now appear on the list. Click on the Ok button to update the main window.
+
+![ln to sp 12](https://user-images.githubusercontent.com/32430299/49691845-48c72400-fb86-11e8-8ce2-f9807ca3976a.jpg)
+
+We now see our latest addition to labayan, this time on the Aklanon row.
+
+### Editing the spelling of a local name
+The F2 button is the standard windows shortcut for editing text. We use the same technique in our database. However, this shortcut only works if the items on the navigation tree contains local names. 
+
+For example, one English common name in our list is spelled as kurt's coralblenny. Since this fish is named after a person, it should be spelled as Kurt's coralblenny. 
