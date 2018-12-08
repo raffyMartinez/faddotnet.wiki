@@ -15,7 +15,7 @@ These are the parts of the gear database window:
 |3|List of gear variations|
 |4|List of gear codes|
 |5|List of target areas where the gear is used|
-|6|List of local names of the gear|
+|6|List of local names of the gear in a target area|
 
 ### Toolbar
 
@@ -26,8 +26,8 @@ These are the parts of the gear database window:
 |1 Add|Adds an item to a list. Click on any panel (3 to 6) to add an item.|
 |2 Remove|Removes an item from a list.|
 |3 Edit|Edit an item.|
-|4 Export|Export the fishing gear database to a file. Currently works on XML format.|
-|5 Import|Import a fishing gears from a file.|
+|4 Export|Export fishing gear data to a file. Currently works on XML format.|
+|5 Import|Import fishing gear data from a file.|
 |6 Close|Closes the form.|
 
 ### Gear class dropdown
@@ -42,10 +42,10 @@ Currently, the database categorizes all fishing gears into the following gear cl
 |----------|-----------|
 |Gillnets|The net catches fish by entangling their gills and fins|
 |Impounding nets|The net catches fish by surrounding them and preventing them from escaping|
-|Jigs|Uses a hook usually with colorful bait and catches fish by hooking to the body instead of the mouth|
-|Lines|Uses hooks to catch fish when the fish swallows the a baited hook|
+|Jigs|Uses a hook usually with colorful bait and catches fish or squids by hooking to the body instead of the mouth|
+|Lines|Uses hooks to catch fish when the fish swallows the baited hook|
 |Others|Other types of gear|
-|Seines and dragnets|A net that catches fish by driving/scaring them towards towards a pouch/cod end thus preventing them from escaping|
+|Seines and dragnets|A net that catches fish by driving/scaring them towards a pouch/cod end thus preventing them from escaping|
 |Traps |Various kinds of gears that allows fish to enter freely but prevents them from escaping|
 
 All four lists (items 3 to 6) are interconnected. For example, if you click on a gear variation, the contents of the other 3 lists changes depending on the selected gear variation.
@@ -77,8 +77,8 @@ This list will look similar to our example below. It also has its own shortcut m
 
 |Menu|Description|
 |----|-----------|
-|Add a gear code|Opens a window allows you to add a new gear code.|
-|Delete gear code|Adds a gear variation to the database.|
+|Add a gear code|Opens a window allowing you to add a new gear code.|
+|Delete gear code|Deletes gear variation from the database.|
 
 ### Target areas used (Where used)
 This panel contains the target areas where a gear variation/sun variation is being used.
@@ -96,7 +96,7 @@ The list of target areas where the gear is used will be the same as our next exa
 ### Gear local names
 This contains a list of local names of a gear that is being used in a target area.
 
-Our next example shows how the list of gear local names look like. The menu is also shown.
+Our next example shows how the list of gear local names looks like. The menu is also shown.
 
 ![gear local name and menu](https://user-images.githubusercontent.com/32430299/49627084-c7518380-fa17-11e8-8c18-275f72190e4b.jpg)
 
