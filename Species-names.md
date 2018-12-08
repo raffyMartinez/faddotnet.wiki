@@ -121,15 +121,15 @@ If you select Exclude n=1, then when the species only occurs once in a fishing g
 
 Below is an example screenshot of species distribution map aggregated on fishing ground. The bigger dots means that the species is fished more frequently on that location compared to locations with smaller dots.
 
-![species mapping aggregated](https://user-images.githubusercontent.com/32430299/49678419-1acadc80-fabf-11e8-8e29-b0d777e9cc89.jpg)
+![species mapping aggregated](https://user-images.githubusercontent.com/32430299/49678668-e35d2f80-fac0-11e8-8499-0ad70120f984.jpg)
 
 You can also have a non-aggregated species distribution map. It will look similar to the map above except that the dots are all the same size.
 
-![species mapping not aggregated](https://user-images.githubusercontent.com/32430299/49678420-1b637300-fabf-11e8-9289-b6f9e4b1ab23.jpg)
+![species mapping not aggregated](https://user-images.githubusercontent.com/32430299/49678669-e3f5c600-fac0-11e8-8026-5204795a0653.jpg)
 
 A common feature of GIS software is that all things drawn on the map have attributes. Using the select tool, click on any dot that represents the fishing ground of a sampled landing. 
 
-![selected fishing ground](https://user-images.githubusercontent.com/32430299/49678539-e86daf00-fabf-11e8-8e7b-94d267ac78f9.jpg)
+![selected fishing ground](https://user-images.githubusercontent.com/32430299/49678670-e3f5c600-fac0-11e8-9ecd-3277a306bc5c.jpg)
 
 Afterwards, open the attribute window by clicking on the Attribute button on the toolbar. The data of the fish landing where the species was caught is displayed.
 
