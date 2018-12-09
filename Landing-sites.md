@@ -58,7 +58,7 @@ The choices that are available include:
 |Delete|Deletes a landing site from the database.|
 
 ### Summary statistics
-Everytime after a new sampling is added to a landing site, the summary statistics gets updated. In the next example, Banban landing site already have 52 fish landings sampled, distributed among 10 types of fishing gears. The numbers beside each gear shows the contribution of the gear to the total.
+Everytime after a new sampling is added to a landing site, the summary statistics gets updated. In the next example, Banban landing site already have 5 fish landings sampled, distributed among 10 types of fishing gears. The numbers beside each gear shows the contribution of the gear to the total.
 
 The bottom rows tells us the months when the landing site was sampled, and how many samples were taken during each month.
 
