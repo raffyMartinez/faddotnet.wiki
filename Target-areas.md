@@ -24,3 +24,11 @@ You will be asked for the details of the new Target Area/AOI.
 
 The most important task that we have to do is to define the extent of the fishing ground of our target area. In order to do this, we use gridded maps of our fishing ground. We can use one or more maps for our fishing ground. It is encouraged to use more than one map in order to avoid squeezing into one map our gridded fishing ground. If we have a large fishing ground and is fitted into one piece of paper, it will always result in a very small grids that is hard to read and easy to commit mistakes.
 
+### Target area properties
+
+The properties of a selected target area is shown on the right. First, we see the target area's name, the code, MBR, and lastly, we see the target area's Grid25 status.
+
+![target area properties](https://user-images.githubusercontent.com/32430299/49696044-0f6ed280-fbdf-11e8-8f96-2722d2dfc07d.jpg)
+
+
+
