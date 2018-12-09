@@ -1,6 +1,6 @@
 Target areas contain one or more landing sites. This relationship is made visually clear when a target area is expanded.
 
-![target area contains landing sites](https://user-images.githubusercontent.com/32430299/49694945-fc073b80-fbcd-11e8-977f-fead7f3ae71c.jpg)
+![target area contains landing sites](https://user-images.githubusercontent.com/32430299/49694989-e0e8fb80-fbce-11e8-89e0-1c7c3a0b7e35.jpg)
 
 When you select or click on a landing site, you will see its properties listed on the right side.
 
