@@ -37,10 +37,10 @@ The grid system status can be one of four values.
 |Grid25 (incomplete)|The grid25 system is not complete|
 |Grid25|All grid25 elements are present|
 
-FAD3 as a fisheries assessment database can only be fully used if the grid system in Grid25. Other grid system makes FAD3 a read-only database, and mapping functions cannot be used.
+FAD3 as a fisheries assessment database can only be fully used if the grid system is Grid25. Other grid system makes FAD3 a read-only database, and mapping functions cannot be used.
 
 ### Summary statistics
-Below the properties are the summary statistics of the target area. Since this is a new target area, statistics such as number of samplings is zero. Year sampling, enumerators, and landing sites are all blank. Fishery inventories likewise is zero.
+Below the properties are the summary statistics of the target area. Since this is a new target area, statistics such as number of samplings is zero. Years sampling, enumerators, and landing sites are all blank. Fishery inventories likewise is zero.
 
 When the target area is populated with sampling data, its summary statistics will be updated, similar to our next example.
 
