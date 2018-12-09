@@ -1,7 +1,5 @@
 Target areas are where a collection of fish landing sites are located. While there is no hard rule what defines a target area, usually it is a contiguous coastline, or a recognized ecosystem which can stretch in size from coves, to bays, to entire islands, or can be as large as biodiversity areas.
 
-In this example, we will use Boracay as an example because there was a recent concern regarding the status of ecosystem health of the island due to the effects of tourism. In our example, we wish to find out what is the status of the fisheries in the island and vicinity and we do this by conducting a fishery stock assessment. A healthy fisheries would not only provide a secure food source for the island's residents, it would also provide excellent income since the price of fish would be relatively higher compared to areas outside Boracay due to the spending power of tourists.
-
 So to create a new target area, we right click on the Database item that is found on the Navigation pane and choose New target area in the menu.
 
 ![new aoi](https://user-images.githubusercontent.com/32430299/49494966-6ea9ab80-f89c-11e8-9b4a-8560afe537a0.jpg)
