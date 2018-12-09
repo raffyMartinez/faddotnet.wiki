@@ -53,6 +53,15 @@ The choices that are available include:
 
 |Menu|Description|
 |---|---|
-|Landing site properties||
-|New sampling||
-|Delete||
+|Landing site properties|Allows editing of a landing site's name, province and municipality, and coordinates.|
+|New sampling|Adds a new fish landing sampling to a landing site.|
+|Delete|Deletes a landing site from the database.|
+
+### Summary statistics
+Everytime after a new sampling is added to a landing site, the summary statistics gets updated. In the next example, Banban landing site already have 52 fish landings sampled, distributed among 10 types of fishing gears. The numbers beside each gear shows the contribution of the gear to the total.
+
+The bottom rows tells us the months when the landing site was sampled, and how many samples were taken during each month.
+
+![landing site summary](https://user-images.githubusercontent.com/32430299/49695344-bef27780-fbd4-11e8-86e1-eaaf1e2f18a6.jpg)
+
+
