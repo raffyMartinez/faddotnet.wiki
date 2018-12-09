@@ -21,7 +21,7 @@ Double click on 4 to enter coordinates. The Enter coordinates dialog, as shown b
 
 ![coordinates dialog](https://user-images.githubusercontent.com/32430299/49693588-fef43300-fbb1-11e8-9d93-f98058bb9c4b.jpg)
 
-Provide longitude at (6) latitude at (7) and then press on the Ok button (8) to return to the landing site form.
+Provide longitude at (6), latitude at (7), and then press on the Ok button (8) to return to the landing site form.
 
 Click on the OK button (5) to save the new landing site to the database.
 
