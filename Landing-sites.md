@@ -43,4 +43,13 @@ A selected landing site will show its properties on the right.
 
 If the landing site is new, like our example above, its summary statistics will show blanks or zeros.
 
-For example
+The right-click menu of a landing site looks like our next example.
+
+![landing site right click menu](https://user-images.githubusercontent.com/32430299/49695192-3c68b880-fbd2-11e8-8238-289a7244ff30.jpg)
+
+Not all choices are available.
+|Menu|Description|
+|---|---|
+|Landing site properties||
+|New sampling||
+|Delete||
