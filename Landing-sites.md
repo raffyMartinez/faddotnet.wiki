@@ -2,8 +2,6 @@ Target areas contain one or more landing sites. This relationship is made visual
 
 ![target area contains landing sites](https://user-images.githubusercontent.com/32430299/49694989-e0e8fb80-fbce-11e8-89e0-1c7c3a0b7e35.jpg)
 
-The properties tells us what province and municipality the landing site is located. It also shows us the coordinates of the landing site.
-
 ### Add a landing site
 
 To add a landing site, we do the following:
@@ -40,10 +38,13 @@ If the inputted coordinates are outside the extent of the fishing grounds of the
 ### Properties of a landing site
 A selected landing site will show its properties on the right.
 
+The properties tells us the landing site's name, the province and municipality it belongs to, and the coordinates of the landing site.
+
 ![landing site property](https://user-images.githubusercontent.com/32430299/49694962-3cff5000-fbce-11e8-9f25-fb0ebbbbbfa4.jpg)
 
 If the landing site is new, like our example above, its summary statistics will show blanks or zeros.
 
+### Shortcut menu
 The right-click menu of a landing site looks like our next example.
 
 ![landing site right click menu](https://user-images.githubusercontent.com/32430299/49695192-3c68b880-fbd2-11e8-8238-289a7244ff30.jpg)
