@@ -2,10 +2,6 @@ Target areas contain one or more landing sites. This relationship is made visual
 
 ![target area contains landing sites](https://user-images.githubusercontent.com/32430299/49694989-e0e8fb80-fbce-11e8-89e0-1c7c3a0b7e35.jpg)
 
-When you select or click on a landing site, you will see its properties listed on the right side.
-
-![landing site property](https://user-images.githubusercontent.com/32430299/49694962-3cff5000-fbce-11e8-9f25-fb0ebbbbbfa4.jpg)
-
 The properties tells us what province and municipality the landing site is located. It also shows us the coordinates of the landing site.
 
 ### Add a landing site
@@ -40,3 +36,11 @@ NOTE:  If the target area's Grid25 system has not been setup then coordinates te
 We then press the Ok button (5) to save the new landing site.
 
 If the inputted coordinates are outside the extent of the fishing grounds of the target area, you will be asked to accept the location of the landing site.
+
+A selected landing site will show its properties on the right.
+
+![landing site property](https://user-images.githubusercontent.com/32430299/49694962-3cff5000-fbce-11e8-9f25-fb0ebbbbbfa4.jpg)
+
+If the landing site is new, like our example above, its summary statistics will show blanks or zeros.
+
+For example
