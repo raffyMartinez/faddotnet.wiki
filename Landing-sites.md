@@ -37,6 +37,7 @@ We then press the Ok button (5) to save the new landing site.
 
 If the inputted coordinates are outside the extent of the fishing grounds of the target area, you will be asked to accept the location of the landing site.
 
+### Properties of a landing site
 A selected landing site will show its properties on the right.
 
 ![landing site property](https://user-images.githubusercontent.com/32430299/49694962-3cff5000-fbce-11e8-9f25-fb0ebbbbbfa4.jpg)
