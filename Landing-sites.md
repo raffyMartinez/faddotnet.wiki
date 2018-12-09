@@ -1,4 +1,14 @@
-Target areas contain one or more landing sites. 
+Target areas contain one or more landing sites. This relationship is made visually clear when a target area is expanded.
+
+![target area contains landing sites](https://user-images.githubusercontent.com/32430299/49694945-fc073b80-fbcd-11e8-977f-fead7f3ae71c.jpg)
+
+When you select or click on a landing site, you will see its properties listed on the right side.
+
+![landing site property](https://user-images.githubusercontent.com/32430299/49694962-3cff5000-fbce-11e8-9f25-fb0ebbbbbfa4.jpg)
+
+The properties tells us what province and municipality the landing site is located. It also shows us the coordinates of the landing site.
+
+### Add a landing site
 
 To add a landing site, we do the following:
 
