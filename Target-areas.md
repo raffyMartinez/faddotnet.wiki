@@ -26,9 +26,20 @@ The most important task that we have to do is to define the extent of the fishin
 
 ### Target area properties
 
-The properties of a selected target area is shown on the right. First, we see the target area's name, the code, MBR, and lastly, we see the target area's Grid25 status.
+The properties of a selected target area is shown on the right. First, we see the target area's name, code, MBR, and lastly, we see the target area's Grid25 status.
 
 ![target area properties](https://user-images.githubusercontent.com/32430299/49696044-0f6ed280-fbdf-11e8-8f96-2722d2dfc07d.jpg)
+
+The grid system status can be one of four values.
+
+|Status|Description|
+|---|---|
+|Not defined|No grid system is defined for the target area|
+|Other grid|An older and incompatible grid system is used by the target area|
+|Grid25 (incomplete)|The grid25 system is not complete|
+|Grid25|All grid25 elements are present|
+
+FAD3 as a fisheries assessment database can only be fully used if the grid system in Grid25. Other grid system makes FAD3 a read-only database, and mapping functions cannot be used.
 
 
 
