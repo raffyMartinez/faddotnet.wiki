@@ -36,7 +36,7 @@ You can make the window wider and this will show more names in each row. But due
 
 ![ln to sp 4](https://user-images.githubusercontent.com/32430299/49691744-d5241780-fb83-11e8-99de-b1278a037460.jpg)
 
-In this example, we selected labayan as the local name (1). To view the complete llist of equivalent species names in Hiligaynon, we double click on that row (2). We will see the complete list in (3). The total number of names in the list is shown in (4).
+In this example, we selected labayan as the local name (1). To view the complete list of equivalent species names in Hiligaynon, we double click on that row (2). We will see the complete list in (3). The total number of names in the list is shown in (4).
 
 ### Adding a new item to the database
 One way of adding a new item (local name, species name, and language/dialect) to the database is to click on the + button on the upper right corner of the window.
