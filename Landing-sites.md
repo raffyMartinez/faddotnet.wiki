@@ -16,10 +16,14 @@ The following are required:
 3. Name of landing site
 
 Coordinates (4) are not required but will be needed for mapping later on. If you have the coordinates of the landing site, you can also provide it here.
-Double click on 4 to enter coordinates. The Enter coordinates dialog, as shown below, will be displayed. Click on the OK button when you are done.
+Double click on 4 to enter coordinates. The Enter coordinates dialog, as shown below, will be displayed. 
+
+Provide longitude at (6) latitude at (7) and then press on the Ok Button (8) to return to the landing site form.
+
+Click on the OK button (5) to save the new landing site to the database.
 NOTE:  If the target area's Grid25 system has not been setup then coordinates text box (4) is disabled.
 
-![coordinates dialog](https://user-images.githubusercontent.com/32430299/49693567-66f64980-fbb1-11e8-9305-024b9c3eb316.jpg)
+![coordinates dialog](https://user-images.githubusercontent.com/32430299/49693588-fef43300-fbb1-11e8-9d93-f98058bb9c4b.jpg)
 
 We then press the Ok button (5) to save the new landing site
 If the inputted coordinates are outside the extent of the fishing grounds of the target area, you will be asked to accept the location of the landing site.
