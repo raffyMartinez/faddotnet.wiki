@@ -47,7 +47,8 @@ The right-click menu of a landing site looks like our next example.
 
 ![landing site right click menu](https://user-images.githubusercontent.com/32430299/49695192-3c68b880-fbd2-11e8-8238-289a7244ff30.jpg)
 
-Not all choices are available.
+The choices that are available include:
+
 |Menu|Description|
 |---|---|
 |Landing site properties||
