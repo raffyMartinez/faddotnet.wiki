@@ -10,7 +10,7 @@ You will be asked for the details of the new Target Area/AOI.
 
 |Part|Description|
 |----|--------|
-|1. Target area name|the name of the target area. This is required|
+|1. Target area name|The name of the target area. This is required|
 |2. Code|Code for the target area. The code is from one to five characters long and is used for reference numbers. Codes are checked for uniqueness and duplicated codes will not be accepted. This is required|
 |3. Grid25 tab|this tab contains the information for the Grid25 fishing ground for the target area. For new fishery stock assessment projects, the use of the Grid25 map is required. You will not be able to enter sampling data if this is not provided.|
 |4. Other grid tab|used to define a fishing grid that other than Grid25. This is the older version of the grid map which is based on one nautical mile sized grids. This is only used for databases encoded using earlier versions of FAD|
