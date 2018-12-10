@@ -209,7 +209,7 @@ If CPUE range is not available, leave the box (17) unchecked so that you will be
 Likewise, if upper and lower mode are not available, leave the box (18) unchecked so that you can enter mode at (e).
 
 #### CPUE historical averages
-Historical data can be entered for years as far back as the 1960s.
+Historical data can be entered for years as far back as the 1930s.
 
 ![historical decade](https://user-images.githubusercontent.com/32430299/49580749-ae4ec100-f98a-11e8-9799-53dfc63e621e.jpg)
 
