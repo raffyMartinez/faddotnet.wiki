@@ -31,7 +31,7 @@ Catch and effort data is collected per fisher coming back to land his catch. Arm
 |Used for finding out size of fish caught|Used to measure weight of catch|Used for recording data|Used for determining  where fish was caught|
 
 ### Adding a new sampling
-The data written in the forms are encoded to the database. New fish landing samplings are added using the right-click menu shown below.
+The data written in the forms are encoded to the database. New fish landing samplings are added by right-clicking any landing site and selecting the New sampling menu as shown below.
 
 ![new sampling](https://user-images.githubusercontent.com/32430299/49927638-57e90180-fef9-11e8-939d-0c665f564e5b.jpg)
 
