@@ -4,7 +4,7 @@ The catch and effort database is where data for fisheries assessment is stored. 
 - How many of each kind of fish were caught
 - How big were the fishes that were caught
 
-The other part of the database is effort, or the activity intended for catching fish.Effort is concerned with the following:
+The other part of the database is effort, or the activity intended for catching fish. Effort is concerned with the following:
 - Where did fishing happen
 - When did fishing happen
 - What kind of fishing vessel was used
