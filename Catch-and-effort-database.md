@@ -8,7 +8,9 @@ The other part of the database is effort, or the activity intended for catching 
 - Where did fishing happen
 - When did fishing happen
 - What kind of fishing vessel was used
+- How big was the fishing vessel used
 - What kind of fishing gear was used
+- What were the specifications of the gear
 - How long did it take to catch the fish
 - How many fishers were catching fish
 - Where was the catch landed
