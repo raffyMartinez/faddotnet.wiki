@@ -1,10 +1,12 @@
 The catch and effort database is where data for fisheries assessment is stored. It consists of catch, which is concerned with the kinds and quantity of fish that was caught/harvested
+
 **Catch is concerned with the following:**
 - What kind of fish were caught
 - What is the total weight of each kind of fish
 - How many of each kind of fish were caught
 
 The other part of the database is effort, or the activity intended for catching fish.
+
 **Effort is concerned with the following:**
 - Where did fishing happen
 - When did fishing happen
