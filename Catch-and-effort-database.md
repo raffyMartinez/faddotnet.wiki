@@ -28,7 +28,7 @@ Catch and effort data is collected per fisher coming back to land his catch. Arm
 |Measuring board|Weighing scale|Forms|Map|
 |---|---|---|---|
 |![measuring board](https://www.njfishandwildlife.com/images/marine/arthourly_apaisscup.jpg)|![weighing scale](https://user-images.githubusercontent.com/32430299/49926222-173bb900-fef6-11e8-95a8-8c1d5678d0b7.jpg)||
-|www.njfishandwildlife.com|media.karousell.com||
+|Used for finding out size of fish caught|Used to measure weight of catch|Used for recording data|Used for determining  where fish was caught|
 
 
 
