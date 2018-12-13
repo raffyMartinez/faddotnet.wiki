@@ -25,8 +25,8 @@ The relationship of target areas, landing sites and gears are visualized using t
 ### Sampling the landed catch
 Catch and effort data is collected per fisher coming back to land his catch. Armed with the following tools, the enumerator visits each boat laden (hopefully) with catch and talks to the operator/fisher regarding his catch.
 
-|Measuring board|Weighing scale|Forms|
-|---|---|---|
+|Measuring board|Weighing scale|Forms|Map|
+|---|---|---|---|
 |![measuring board](https://www.njfishandwildlife.com/images/marine/arthourly_apaisscup.jpg)|![weighing scale](https://user-images.githubusercontent.com/32430299/49926222-173bb900-fef6-11e8-95a8-8c1d5678d0b7.jpg)||
 |www.njfishandwildlife.com|media.karousell.com||
 
