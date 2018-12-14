@@ -90,7 +90,7 @@ Since FAD does not know what gears are used in a target area, the gear variation
 
 To tell FAD what gears are operated in the target area, we click on the gear usage button (8). This will open the fishing gears database. From there we select a gear variation and specify the target area where the gear is used.
 
-### Inputting gear specifications
+#### Inputting gear specifications
 Again, FAD does not know the characteristics or specifications of fishing gears. The first time the specifications of a gear variation is inputted into the database, FAD will display this message. 
 
 We have to tell FAD what gear characteristics/specifications need to be inputted to the database. We do this by clicking on the Ok button. We then input the spec, the datatype of the spec, and notes/description of the spec. The window allows us to input more than one specification per gear type.
