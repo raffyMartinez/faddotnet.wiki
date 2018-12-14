@@ -50,7 +50,7 @@ This form has the following parts.
 |5|Enumerator who did the sampling|Yes|
 |6|Opens a window that will show enumerator's detail as well as other landings sampled by enumerator|
 |7|Select gear class used for catching fish|Yes|
-|8|Opens a window for selecting what gears are used in a target area|
+|8|Opens a window for specifying gears used in target area|
 |9|Select gear variation used in the fishing operation|Yes|
 |10|Displays gear specifications|
 |11|Opens a window for inputting gear specifications|
@@ -77,6 +77,8 @@ This form has the following parts.
 |32|Cancel and closes the window|
 |33|Saves the sampling data|
 
+### Not all data are required
+Surprisingly, important data such as fishing ground and duration of fishing (date and time set, date and time hauled) are not required. The reason is that not all fishing trips are successful. Some will be cancelled for various reasons like weather, mechanical breakdown, etc. Since cancelled trips are also recorded in FAD, then in this kind of situation, it will be impossible to know the fishing ground and other data.
 
 
 
