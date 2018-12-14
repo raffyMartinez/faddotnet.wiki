@@ -1,10 +1,10 @@
-The catch and effort database is where data for fisheries assessment is stored. It consists of catch, which is concerned with the kinds and quantity of fish that was caught/harvested. Catch is concerned with the following:
+The catch and effort database is where data for fisheries assessment is stored. It consists of catch, which is concerned with the kinds and quantity of fish that was caught/harvested.
 - What kind of fish were caught
 - What is the total weight of each kind of fish
 - How many of each kind of fish were caught
 - How big were the fishes that were caught
 
-The other part of the database is effort, or the activity intended for catching fish. Effort is concerned with the following:
+The other part of the database is effort, or the activity of catching fish. Effort is concerned with the following:
 - Where did fishing happen
 - When did fishing happen
 - What kind of fishing vessel was used
@@ -37,7 +37,47 @@ The data written in the forms are encoded to the database. New fish landing samp
 
 The window for encoding sampling data will open.
 
-![sampling form](https://user-images.githubusercontent.com/32430299/49927703-8830a000-fef9-11e8-8c9e-2a6a8be12e1d.jpg)
+![sampling form](https://user-images.githubusercontent.com/32430299/49980066-d6db4a00-ff8c-11e8-88d7-e59a250fa338.jpg)
+
+This form has the following parts.
+
+|Part|Function|Required|
+|---|---|---|
+|1|Select target area dropdown|Yes|
+|2|Select landing site|Yes|
+|3|Sampling date (month-day-year)|Yes|
+|4|sampling time (24 Hour format)|Yes|
+|5|Enumerator who did the sampling|Yes|
+|6|Opens a window that will show enumerator's detail as well as other landings sampled by enumerator|
+|7|Select gear class used for catching fish|Yes|
+|8|Opens a window for selecting what gears are used in a target area|
+|9|Select gear variation used in the fishing operation|Yes|
+|10|Displays gear specifications|
+|11|Opens a window for inputting gear specifications|
+|12|Displays sampling reference number|Yes|
+|13|Opens a window for generating a reference number|
+|14|Weight of all fish caught|Yes|
+|15|Weight of the sample (a sample is necessary if fish catch is large|No|
+|16|Check if live food fish is part of the landing|No|
+|17|Fishing ground derived from grid map|No|
+|18|Opens a window for inputting fishing ground|
+|19|Additional fishing ground (if fishing ground covers more than one grid)|No|
+|20|Date gear was set|No|
+|21|Time gear was set|No|
+|22|Date gear was hauled|No|
+|23|Time gear was hauled|No|
+|24|Number of times gear was hauled|No|
+|25|Number of fishers|No|
+|26|Select type of vessel used||
+|27|Engine used||
+|28|Engine horsepower||
+|29|Dimension of fishing vessel|
+|30|Opens a window for inputting vessel dimension|
+|31|Notes|
+|32|Cancel and closes the window|
+|33|Saves the sampling data|
+
+
 
 
 
