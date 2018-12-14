@@ -77,9 +77,6 @@ This form has the following parts.
 |32|Cancel and closes the window|
 |33|Saves the sampling data|
 
-### Not all data are required
-Surprisingly, important data such as fishing ground and duration of fishing (date and time set, date and time hauled) are not required. The reason is that not all fishing trips are successful. Some will be cancelled for various reasons like weather, mechanical breakdown, etc. Since cancelled trips are also recorded in FAD, then in this kind of situation, it will be impossible to know the fishing ground and other data.
-
 ### Encoding data for the first time
 There are some things to know the first few times fish landing data is encoded into the database. One is that FAD does not know what fishing gears are operated in the target area. Another thing is that FAD does not know the specs/characteristics of the fishing gears that are used. These information will be supplied by you.
 
@@ -97,6 +94,8 @@ We have to tell FAD what gear characteristics/specifications need to be inputted
 
 The window for 
 
+### Not all data are required
+Surprisingly, important data such as fishing ground and duration of fishing (date and time set, date and time hauled) are not required. The reason is that not all fishing trips are successful. Some will be cancelled for various reasons like weather, mechanical breakdown, etc. Since cancelled trips are also recorded in FAD, then in this kind of situation, it will be impossible to know the fishing ground and other data. In other words, you can save the data for unsuccessful fishing trips provided that all required data are inputted.
 
-
-
+### Incomplete data cannot be saved
+Data from a successful fishing trip must be completely inputted. This simply means that aside from inputting all required data, fishing ground and soak time, i.e. dates and times of setting and hauling the gear, must be provided. The data will not save if fishing ground and soak time are not complete.
