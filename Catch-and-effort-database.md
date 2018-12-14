@@ -80,12 +80,15 @@ This form has the following parts.
 ### Not all data are required
 Surprisingly, important data such as fishing ground and duration of fishing (date and time set, date and time hauled) are not required. The reason is that not all fishing trips are successful. Some will be cancelled for various reasons like weather, mechanical breakdown, etc. Since cancelled trips are also recorded in FAD, then in this kind of situation, it will be impossible to know the fishing ground and other data.
 
-### Specifying gears used in target area
-FAD does not know what gears are used in a target area. That is why the gear variation dropdown shows an empty list when encoding fish landing the first few times.
+### Encoding data for the first time
+There are some things to know the first few times fish landing data is encoded into the database. One is that FAD does not know what fishing gears are operated in the target area. Another thing is that FAD does not know the specs/characteristics of the fishing gears that are used. These information will be supplied by you.
+
+#### Specifying gears used in target area
+Since FAD does not know what gears are used in a target area, the gear variation dropdown will show an empty list when encoding fish landing the first few times.
 
 ![empty gear variation dropdown](https://user-images.githubusercontent.com/32430299/49983505-1d857000-ff9e-11e8-9801-631eb1b391e0.jpg)
 
-We have to tell FAD what gears are operated in the target area. We do this by clicking on the gear usage button (8). From there we select the gear variation that is used in the target area and specify the target area where the gear is used.
+To tell FAD what gears are operated in the target area, we click on the gear usage button (8). This will open the fishing gears database. From there we select a gear variation and specify the target area where the gear is used.
 
 ### Inputting gear specifications
 Again, FAD does not know the characteristics or specifications of fishing gears. The first time the specifications of a gear variation is inputted into the database, FAD will display this message. 
