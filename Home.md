@@ -12,6 +12,7 @@ With FAD, a total rewrite of the software was made, and a new user interface was
 - [Installing MapWinGIS mapping component](https://github.com/raffyMartinez/faddotnet/wiki/Installing-the-mapping-component)
 - [The installation folder](https://github.com/raffyMartinez/faddotnet/wiki/The-installation-folder)
 - [Opening FAD for the first time](https://github.com/raffyMartinez/faddotnet/wiki/Opening-FAD-for-the-first-time)
+- [How to find out the version of FAD that is installed](https://github.com/raffyMartinez/faddotnet/wiki/How-to-find-out-what-version-of-FAD-is-installed)
 - [Target areas](https://github.com/raffyMartinez/faddotnet/wiki/Target-areas)
 - [Landing sites](https://github.com/raffyMartinez/faddotnet/wiki/Landing-sites)
 - [Grid25 fishing ground maps](https://github.com/raffyMartinez/faddotnet/wiki/Grid25-fishing-ground-maps)
