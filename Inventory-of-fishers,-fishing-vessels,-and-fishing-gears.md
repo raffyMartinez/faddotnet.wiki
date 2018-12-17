@@ -211,7 +211,7 @@ Likewise, if upper and lower mode are not available, leave the box (18) unchecke
 #### CPUE historical averages
 There are two ways to record historical data for CPUE:
  - by decade
- - by year
+ - by specifying a year
 
 **Note:** You cannot mix decadal historical CPUE and year-specific history. In other words, your CPUE history list must be all by decades, if not, it should be all by specific years.
 
@@ -230,8 +230,8 @@ The database gives feedback by adding the new CPUE historical data to the list.
 
 ![historical cpue form feedback save](https://user-images.githubusercontent.com/32430299/50061684-8575c980-01dd-11e9-8bc9-478c770ea08f.jpg)
 
-#### Historical CPUE by year
-When you want to enter a previous year's CPUE, then uncheck By decade (encircled).
+#### Year-specific CPUE history
+When you want to enter a specific year's CPUE, then uncheck By decade (encircled).
 
 ![cpue by year 1](https://user-images.githubusercontent.com/32430299/50061791-2c5a6580-01de-11e9-959a-b896e97992c3.jpg)
 
