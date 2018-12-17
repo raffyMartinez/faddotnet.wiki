@@ -226,14 +226,14 @@ Enter the historical CPUE at (21) and unit at (22). Save the historical data by 
 
 The database gives feedback by adding the new CPUE historical data to the list.
 
-![historical cpue form feedback save](https://user-images.githubusercontent.com/32430299/50061650-40519780-01dd-11e9-966c-bf2e64eb9c95.jpg)
+![historical cpue form feedback save](https://user-images.githubusercontent.com/32430299/50061684-8575c980-01dd-11e9-8bc9-478c770ea08f.jpg)
 
 #### Historical CPUE by year
-When you want to enter a previous year's CPUE, then uncheck By decade (d), which can be seen in our example above.
-
-You will be presented initially with an empty list.
+When you want to enter a previous year's CPUE, then uncheck By decade , which can be seen in our example below.
 
 ![cpue by year 1](https://user-images.githubusercontent.com/32430299/50061346-66c20380-01da-11e9-8cd4-2591d78a6f68.jpg)
+
+You will be presented initially with an empty list.
 
 Double click on this list or click on the Add button to enter a new historical CPUE record.
 
