@@ -237,6 +237,10 @@ You will be presented initially with an empty list.
 
 Double click on this list or click on the Add button to enter a new historical CPUE record.
 
+![encode historical cpue by year](https://user-images.githubusercontent.com/32430299/50061951-17320680-01df-11e9-99ba-c9cde14b3327.jpg)
+
+Input the year at (24), the average CPUE for that year at (25), the unit at (26), and notes, if any, at (27). TO save the data, click on the Ok button (28).
+
 ### Catch composition
 ![fishing gear inventory form 5](https://user-images.githubusercontent.com/32430299/49489921-3b5d2180-f888-11e8-9e02-8f0e6f603b37.jpg)
 
