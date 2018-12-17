@@ -243,6 +243,14 @@ Double click on this list or click on the Add button to enter a new historical C
 
 Input the year at (i), the average CPUE for that year at (j), the unit at (k), and notes, if any, at (l). To save the data, click on the Ok button (m).
 
+#### Switching from decadal to year-specific CPUE history
+
+It was already mentioned earlier that it is not allowed to mix decadal and year-specific CPUE history in the list. In fact, the software enforces this by disabling the By decade check (encircled) i.e. the checkbox cannot be unchecked.
+
+![disabled bydecade check](https://user-images.githubusercontent.com/32430299/50068030-e4980600-01fe-11e9-96e6-418555b5d913.jpg)
+
+So if you change your mind and want to enter year-specific CPUE history, remove all items in the list. Once the list is empty, the checkbox is enabled and you can now switch to year-specific CPUE history.
+
 ### Catch composition
 ![fishing gear inventory form 5](https://user-images.githubusercontent.com/32430299/49489921-3b5d2180-f888-11e8-9e02-8f0e6f603b37.jpg)
 
