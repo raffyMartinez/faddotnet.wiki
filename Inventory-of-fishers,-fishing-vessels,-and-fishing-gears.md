@@ -231,7 +231,7 @@ The database gives feedback by adding the new CPUE historical data to the list.
 #### Historical CPUE by year
 When you want to enter a previous year's CPUE, then uncheck By decade , which can be seen in our example below.
 
-![cpue by year 1](https://user-images.githubusercontent.com/32430299/50061346-66c20380-01da-11e9-8cd4-2591d78a6f68.jpg)
+![cpue by year 1](https://user-images.githubusercontent.com/32430299/50061752-eb625100-01dd-11e9-9527-8a36bc4e6cd0.jpg)
 
 You will be presented initially with an empty list.
 
