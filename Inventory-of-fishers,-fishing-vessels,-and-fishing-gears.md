@@ -213,6 +213,8 @@ There are two ways to record historical data for CPUE:
  - by decade
  - by year
 
+**Note:** You cannot mix decadal historical CPUE and year-specific history. In other words, your CPUE history list must be all by decades, if not, it should be all by specific years.
+
 #### Decadal CPUE history
 Historical data can be entered for years as far back as the 1930s.
 
