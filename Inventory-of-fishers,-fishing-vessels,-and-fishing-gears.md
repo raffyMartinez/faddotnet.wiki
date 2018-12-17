@@ -245,7 +245,7 @@ Input the year at (i), the average CPUE for that year at (j), the unit at (k), a
 
 #### Switching from decadal to year-specific CPUE history
 
-It was already mentioned earlier that it is not allowed to mix decadal and year-specific CPUE history in the list. In fact, the software enforces this by disabling the By decade check (encircled) i.e. the checkbox cannot be unchecked.
+It was already mentioned earlier that it is not allowed to mix decadal and year-specific CPUE history in the list. In fact, if the history list is not empty, the software enforces this by disabling the By decade check (encircled) i.e. the checkbox cannot be unchecked.
 
 ![disabled bydecade check](https://user-images.githubusercontent.com/32430299/50068030-e4980600-01fe-11e9-96e6-418555b5d913.jpg)
 
