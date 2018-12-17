@@ -213,7 +213,7 @@ There are two ways to record historical data for CPUE:
  - by decade
  - by year
 
-##### Decadal CPUE history
+#### Decadal CPUE history
 Historical data can be entered for years as far back as the 1930s.
 
 ![historical decade](https://user-images.githubusercontent.com/32430299/49580749-ae4ec100-f98a-11e8-9799-53dfc63e621e.jpg)
@@ -228,7 +228,7 @@ The database gives feedback by adding the new CPUE historical data to the list.
 
 ![historical cpue form feedback save](https://user-images.githubusercontent.com/32430299/49489883-0e107380-f888-11e8-9b90-6b187c8976c2.jpg)
 
-##### Historical CPUE by year
+#### Historical CPUE by year
 When you want to enter a previous year's CPUE, then uncheck By decade (d).
 
 You will be presented initially with an empty list.
