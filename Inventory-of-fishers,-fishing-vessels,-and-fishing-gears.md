@@ -194,7 +194,7 @@ You cannot check on a peak season month unless it has been checked first in mont
 All fields must be answered.
 
 ### CPUE
-![inventory cpue new](https://user-images.githubusercontent.com/32430299/49560467-7f662a00-f94d-11e8-84c6-b8da64d23f35.jpg)
+![cpue inventory](https://user-images.githubusercontent.com/32430299/50061092-3dec3f00-01d7-11e9-9406-98db292667ac.jpg)
 
 Provide the unit used in CPUE (15). 
 
@@ -202,20 +202,23 @@ For units that is not kilo, you can add the equivalent value in kilos of the uni
 
 For CPUE range, enter the maximum at (19) and the minimum at (20). For CPUE modes, enter the upper mode at (a) and the lower mode at (b). 
 
-If CPUE range is not available, leave the box (17) unchecked so that you will be able to enter average CPUE (d).
+If CPUE range is not available, leave the box (17) unchecked so that you will be able to enter average CPUE (g).
 
-![avg cpue and mode](https://user-images.githubusercontent.com/32430299/49560671-5b571880-f94e-11e8-8c45-4ec55ba62d69.jpg)
+![avg cpue and mode](https://user-images.githubusercontent.com/32430299/50061189-501aad00-01d8-11e9-9e99-e062e2328d56.jpg)
 
-Likewise, if upper and lower mode are not available, leave the box (18) unchecked so that you can enter mode at (e).
+Likewise, if upper and lower mode are not available, leave the box (18) unchecked so that you can enter mode at (h).
 
 #### CPUE historical averages
+There are two ways to record historical data for CPUE:
+ - by decade
+ - by year
+
+##### Decadal CPUE history
 Historical data can be entered for years as far back as the 1930s.
 
 ![historical decade](https://user-images.githubusercontent.com/32430299/49580749-ae4ec100-f98a-11e8-9799-53dfc63e621e.jpg)
 
-To enter historical CPUE, double click any item on the list of decades. The form for entering historical CPUE will appear with the selected decade.
-
-Historical averages are optional.
+To enter historical CPUE, double click any item on the list of decades. The form for entering historical CPUE will appear with the selected decade. You can also select a decade and press the Add button (e).
 
 ![historical cpue form](https://user-images.githubusercontent.com/32430299/49489851-df929880-f887-11e8-97f3-a19c448bcb1c.jpg)
 
@@ -224,6 +227,15 @@ Enter the historical CPUE at (21) and unit at (22). Save the historical data by 
 The database gives feedback by adding the new CPUE historical data to the list.
 
 ![historical cpue form feedback save](https://user-images.githubusercontent.com/32430299/49489883-0e107380-f888-11e8-9b90-6b187c8976c2.jpg)
+
+##### Historical CPUE by year
+When you want to enter a previous year's CPUE, then uncheck By decade (d).
+
+You will be presented initially with an empty list.
+
+![cpue by year 1](https://user-images.githubusercontent.com/32430299/50061346-66c20380-01da-11e9-8cd4-2591d78a6f68.jpg)
+
+Double click on this list or click on the Add button to enter a new historical CPUE record.
 
 ### Catch composition
 ![fishing gear inventory form 5](https://user-images.githubusercontent.com/32430299/49489921-3b5d2180-f888-11e8-9e02-8f0e6f603b37.jpg)
