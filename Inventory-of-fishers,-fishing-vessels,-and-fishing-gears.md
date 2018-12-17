@@ -216,9 +216,9 @@ There are two ways to record historical data for CPUE:
 #### Decadal CPUE history
 Historical data can be entered for years as far back as the 1930s.
 
-![historical decade](https://user-images.githubusercontent.com/32430299/49580749-ae4ec100-f98a-11e8-9799-53dfc63e621e.jpg)
+![historical decade](https://user-images.githubusercontent.com/32430299/50061430-4fcfe100-01db-11e9-9851-0a37ba86f7ed.jpg)
 
-To enter historical CPUE, double click any item on the list of decades. The form for entering historical CPUE will appear with the selected decade. You can also select a decade and press the Add button (e).
+To enter historical CPUE, double click any item on the list of decades. The form for entering historical CPUE will appear with the selected decade. You can also select a decade and press the Add button (encircled).
 
 ![historical cpue form](https://user-images.githubusercontent.com/32430299/49489851-df929880-f887-11e8-97f3-a19c448bcb1c.jpg)
 
