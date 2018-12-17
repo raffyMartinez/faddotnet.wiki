@@ -218,7 +218,7 @@ Historical data can be entered for years as far back as the 1930s.
 
 ![historical decade](https://user-images.githubusercontent.com/32430299/50061430-4fcfe100-01db-11e9-9851-0a37ba86f7ed.jpg)
 
-To enter historical CPUE, double click any item on the list of decades. The form for entering historical CPUE will appear with the selected decade. You can also select a decade and press the Add button (encircled).
+To enter historical CPUE, double click any item on the list of decades. You can also select a decade and press the Add button (encircled). The form for entering historical CPUE will appear with the selected decade. 
 
 ![historical cpue form](https://user-images.githubusercontent.com/32430299/49489851-df929880-f887-11e8-97f3-a19c448bcb1c.jpg)
 
