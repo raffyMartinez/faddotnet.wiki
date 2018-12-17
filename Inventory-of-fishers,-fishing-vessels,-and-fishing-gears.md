@@ -239,7 +239,7 @@ Double click on this list or click on the Add button to enter a new historical C
 
 ![encode historical cpue by year](https://user-images.githubusercontent.com/32430299/50062044-b35c0d80-01df-11e9-8f80-436c5050044e.jpg)
 
-Input the year at (i), the average CPUE for that year at (j), the unit at (k), and notes, if any, at (l). TO save the data, click on the Ok button (m).
+Input the year at (i), the average CPUE for that year at (j), the unit at (k), and notes, if any, at (l). To save the data, click on the Ok button (m).
 
 ### Catch composition
 ![fishing gear inventory form 5](https://user-images.githubusercontent.com/32430299/49489921-3b5d2180-f888-11e8-9e02-8f0e6f603b37.jpg)
