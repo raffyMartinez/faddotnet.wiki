@@ -175,6 +175,13 @@ After clicking on the OK button, the new local name is saved to the database and
 
 ![gear local name not found 2](https://user-images.githubusercontent.com/32430299/49489654-14eab680-f887-11e8-9559-30f29dd89a7d.jpg)
 
+#### Adding a gear variation and subvariation
+The rapid innovation of municipal fishing gears is a response to the need to be more efficient in catching fish. For a gear variation such as the drift gill net, there exists multiple sub-variations. To the local fishers, these sub-variations are distinct gears, and they have their own local names in a manner similar to how a carpenter recognizes numerous kinds of saws and each type of saw has its own name.
+
+To be able to add the same gear variation in the inventory, the local names, which represent  a gear subvariation, must be different from what has been encoded previously. The software will not accept duplicate gear variation and gear local name combination. When such happens, you will get this message:
+
+![duplicate variation and local name error](https://user-images.githubusercontent.com/32430299/50209463-c5d87180-03ae-11e9-9510-5bf883a6b63b.jpg)
+
 ### Usage count
 ![fishing gear inventory form 2](https://user-images.githubusercontent.com/32430299/49489705-48c5dc00-f887-11e8-9d8e-a6163d5c63e3.jpg)
 
