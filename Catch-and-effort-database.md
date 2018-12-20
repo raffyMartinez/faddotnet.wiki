@@ -92,7 +92,7 @@ Again, FAD does not know the characteristics or specifications of fishing gears.
 
 We have to tell FAD what gear characteristics/specifications need to be inputted to the database. We do this by clicking on the Ok button. We then input the spec, the datatype of the spec, and notes/description of the spec. The window allows us to input more than one specification per gear type.
 
-Click on this link on how gear specifications are encoded. [Gear specifications](https://github.com/raffyMartinez/faddotnet/wiki/Gear-specs)
+Click on the link on how [gear specifications](https://github.com/raffyMartinez/faddotnet/wiki/Gear-specs) are encoded.
 
 ### Not all data are required
 Surprisingly, important data such as fishing ground and duration of fishing (date and time set, date and time hauled) are not required. The reason is that not all fishing trips are successful. Some will be cancelled for various reasons like weather, mechanical breakdown, etc. Since cancelled trips are also recorded in FAD, then in this kind of situation, it will be impossible to know the fishing ground and other data. In other words, you can save the data for unsuccessful fishing trips provided that all required data are inputted.
