@@ -106,3 +106,8 @@ As mentioned earlier, catch and effort may require knowing how large individual 
 ![many fish](https://user-images.githubusercontent.com/32430299/50271560-0cda6b80-0470-11e9-9d21-81a6007f7141.jpg)
 
 Subsampling is the only way of managing our time and effort when dealing with numerous fish in the landed catch. 
+
+To subsample means getting random pieces of the catch with the aim of getting a pile of fish that you can work on.
+
+### Catch composition
+Catch composition involves the identification of the various fish comprising the catch, the combined weight of each species, and how many individuals there are in each species. FAD allows identification using scientific names and common/local names.
