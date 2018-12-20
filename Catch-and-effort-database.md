@@ -101,6 +101,8 @@ Surprisingly, important data such as fishing ground and duration of fishing (dat
 Data from a successful fishing trip must be completely inputted. This simply means that aside from inputting all required data, fishing ground and soak time, i.e. dates and times of setting and hauling the gear, must be provided. The data will not save if fishing ground and soak time are not complete.
 
 ### The subsample
-As mentioned earlier, catch and effort requires knowing how large individual fish are. More advanced monitoring may call for knowing how large and how much each individual fish weigh. What does this really mean in terms of doability? If it is required to measure and weigh individual fishes from the landed catch, then what do we do if there thousands of fish in the catch? Just grin and bear it?
+As mentioned earlier, catch and effort may require knowing how large individual fish are. More advanced monitoring may call for finding out how large and how much each individual fish weigh. What does this really mean in terms of doability? If it is required to measure and weigh individual fishes from the landed catch, then what do we do if there thousands of fish in the catch? Just grin and bear it?
 
 ![many fish](https://user-images.githubusercontent.com/32430299/50271560-0cda6b80-0470-11e9-9d21-81a6007f7141.jpg)
+
+Subsampling is the only way of managing our time and effort when dealing with numerous fish in the landed catch. 
