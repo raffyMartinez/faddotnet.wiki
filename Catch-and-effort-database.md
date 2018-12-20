@@ -1,4 +1,4 @@
-The catch and effort database is where data for fisheries assessment is stored. It consists of catch, which is concerned with the kinds and quantity of fish that was caught/harvested.
+The catch and effort database is responsible for storing fisheries assessment data. It consists of catch, which is concerned with the kinds and quantity of fish that was caught/harvested.
 - What kind of fish were caught
 - What is the total weight of each kind of fish
 - How many of each kind of fish were caught
@@ -16,7 +16,7 @@ The other part of the database is effort, or the activity of catching fish. Effo
 - Where was the catch landed
 - When was the catch landed
 
- The extent of the fishing activity that we are interested in is defined by the target area. Target areas contain one or more landing sites. All catch and effort data are collected in landing sites and is categorized by the kind of fishing gear used in getting the fish. 
+ The extent of the fishing activity that we are interested in is defined by the target area. Target areas contain one or more landing sites. All catch and effort data are collected in landing sites and is categorized by the kind of fishing gear used in getting the fish. It is in landing sites where enumerators interview fishers and sample the landed catch.
 
 The relationship of target areas, landing sites and gears are visualized using the navigation tree.
 
@@ -92,7 +92,7 @@ Again, FAD does not know the characteristics or specifications of fishing gears.
 
 We have to tell FAD what gear characteristics/specifications need to be inputted to the database. We do this by clicking on the Ok button. We then input the spec, the datatype of the spec, and notes/description of the spec. The window allows us to input more than one specification per gear type.
 
-The window for 
+Click on this link on how gear specifications are encoded. [Gear specifications](https://github.com/raffyMartinez/faddotnet/wiki/Gear-specs)
 
 ### Not all data are required
 Surprisingly, important data such as fishing ground and duration of fishing (date and time set, date and time hauled) are not required. The reason is that not all fishing trips are successful. Some will be cancelled for various reasons like weather, mechanical breakdown, etc. Since cancelled trips are also recorded in FAD, then in this kind of situation, it will be impossible to know the fishing ground and other data. In other words, you can save the data for unsuccessful fishing trips provided that all required data are inputted.
