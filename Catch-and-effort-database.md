@@ -56,8 +56,8 @@ This form has the following parts.
 |11|Opens a window for inputting gear specifications|
 |12|Displays sampling reference number|Yes|
 |13|Opens a window for generating a reference number|
-|14|Weight of all fish caught|Yes|
-|15|Weight of the sample (a sample is necessary if fish catch is large|No|
+|14|Weight of fish catch|Yes|
+|15|Weight of the sample|No|
 |16|Check if live food fish is part of the landing|No|
 |17|Fishing ground derived from grid map|No|
 |18|Opens a window for inputting fishing ground|
@@ -99,3 +99,8 @@ Surprisingly, important data such as fishing ground and duration of fishing (dat
 
 ### Incomplete data cannot be saved
 Data from a successful fishing trip must be completely inputted. This simply means that aside from inputting all required data, fishing ground and soak time, i.e. dates and times of setting and hauling the gear, must be provided. The data will not save if fishing ground and soak time are not complete.
+
+### The subsample
+As mentioned earlier, catch and effort requires knowing how large individual fish are. More advanced monitoring may call for knowing how large and how much each individual fish weigh. What does this really mean in terms of doability? If it is required to measure and weigh individual fishes from the landed catch, then what do we do if there thousands of fish in the catch? Just grin and bear it?
+
+![many fish](https://user-images.githubusercontent.com/32430299/50271560-0cda6b80-0470-11e9-9d21-81a6007f7141.jpg)
