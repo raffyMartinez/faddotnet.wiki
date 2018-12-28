@@ -1,4 +1,4 @@
-The fisher, fishing vessel and fishing gear inventory database is that part of the Fisheries Assessment Database (FAD) were we get a reliable estimate of the size of the harvesting/extracting potential of the fishing communities in the target area . To be able to encode our inventory data we must have the database with the following requirements.
+The fisher, fishing vessel and fishing gear inventory database is part of the Fisheries Assessment Database (FAD) an and is used to get a reliable estimate of the size of the harvesting/extracting potential of the fishing communities in the target area . To be able to encode our inventory data we must have the database with the following requirements.
 
 **Please be reminded that barangay and sitio names in this manual are all fictional**
 
