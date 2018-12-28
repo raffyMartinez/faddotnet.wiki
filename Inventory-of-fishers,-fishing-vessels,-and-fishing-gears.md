@@ -267,7 +267,7 @@ Click on (26) if you want the local name to appear on non-dominant catch.
 
 Enter the percentage of dominance (i.e greater than 50%) at (27). 
 
-Composition of dominant catch (25) as well as percentage of dominant catch (27) are required.
+Composition of dominant catch (25) is required. Percentage of dominance can be left blank. If answered, it will only accept whole numbers from one to 100.
 
 ### Accessories
 ![fishing gear inventory form 7](https://user-images.githubusercontent.com/32430299/49489952-647db200-f888-11e8-91b5-1d633d0ee00c.jpg)
