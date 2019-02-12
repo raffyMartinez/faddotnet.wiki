@@ -2,3 +2,11 @@ This new function makes it possible to create multiple Grid25 fishing ground map
 
 ![update grid25form](https://user-images.githubusercontent.com/32430299/52626193-9bf28580-2eed-11e9-8ba6-83b1368370a9.jpg)
 
+The new features are found in the Create Grid25 map form.
+1. Define a new layout template - Pressing this button will open a form that will guide you in creating a grid layout template.
+2. Retrieve existing layout template file - Pressing this button allows you to open a layout file.
+
+####Defining a new grid layout template
+1. Select the major grids where the grid25 map will be located.
+2. Press button 1 and make a selection making sure that the selected major grid is part of the selection.
+
