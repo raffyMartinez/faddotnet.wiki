@@ -6,7 +6,7 @@ The new features are found in the Create Grid25 map form.
 1. Define a new layout template - Pressing this button will open a form that will guide you in creating a grid layout template.
 2. Retrieve existing layout template file - Pressing this button allows you to open a layout file.
 
-####Defining a new grid layout template
+#### Defining a new grid layout template
 1. Select the major grids where the grid25 map will be located.
 2. Press button 1 and make a selection making sure that the selected major grid is part of the selection.
 
