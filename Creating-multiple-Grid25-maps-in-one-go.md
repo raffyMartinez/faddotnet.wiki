@@ -62,4 +62,8 @@ What will happen next is that FAD3 will make four Grid25 maps. Each map's title 
 
 Open the third tab of the layout grid form to see the results of what we just did.
 
-![results of layout grid](https://user-images.githubusercontent.com/32430299/52698809-42528f80-2faf-11e9-8821-aa04359a5e62.jpg)
+![results of layout grid](https://user-images.githubusercontent.com/32430299/52699307-6bbfeb00-2fb0-11e9-93ed-77c48960d9ec.jpg)
+
+Just click on the checkbox to view the other maps that we made. We can only view one map at a time. At the bottom of the form is a checkbox for automatically expanding the map make it fill up the map form. 
+
+9. To save the layout template, click on the Save template button (encircled).
