@@ -53,4 +53,4 @@ Type in the name of the fishing ground.\
 Specify the folder where to save the Grid25 maps by pressing on the encircled button and selecting the folder\
 Click on the save button when done
 
-![input fishing ground](https://user-images.githubusercontent.com/32430299/52697376-4b8e2d00-2fac-11e9-96eb-46a51676542f.jpg)
+![input fishing ground](https://user-images.githubusercontent.com/32430299/52697689-eedf4200-2fac-11e9-8123-0b0d024a6812.jpg)
