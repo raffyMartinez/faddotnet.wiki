@@ -32,7 +32,7 @@ Rows - sets how many grid rows the layout template will have\
 Columns - sets how many grid columns the template will have\
 Overlap - sets amount of overlap between adjacent grids
 
-4. Create a selection making sure that it includes part or all of the selected major grids.
+4. Create a selection (yellow) making sure that it includes part or all of the selected major grids (pink).
 
 ![defining layout template](https://user-images.githubusercontent.com/32430299/52695397-601bf680-2fa7-11e9-95a9-78c9b9548f26.jpg)
 
