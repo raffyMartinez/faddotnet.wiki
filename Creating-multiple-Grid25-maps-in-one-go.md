@@ -13,12 +13,21 @@ The new features are found in the Create Grid25 map form.
 
 ![selecting major grid](https://user-images.githubusercontent.com/32430299/52695398-601bf680-2fa7-11e9-8fa7-8991ccd7324d.jpg)
 
-2. Press button 1 to open the layout helper form.
+2. Press button 1 to open the layout grids form.
 3. Format your layout using the form.
 
 ![layout helper form 1](https://user-images.githubusercontent.com/32430299/52694755-b25c1800-2fa5-11e9-8fb6-c0db2cffb2a7.jpg)
 
-The following fields will affect the layout as discussed next\
+This form contains three tabs:
+* Layout
+* Grid and save
+* Results 
+
+![layout helper tabs](https://user-images.githubusercontent.com/32430299/52696378-d7eb2080-2fa9-11e9-8641-3a594f3a203c.jpg)
+
+The first tab contains the following fields which will affect the layout as discussed below\
+Page width - not implemented\
+Page height - not implemented\
 Rows - sets how many grid rows the layout template will have\
 Columns - sets how many grid columns the template will have\
 Overlap - sets amount of overlap between adjacent grids
@@ -30,3 +39,13 @@ Overlap - sets amount of overlap between adjacent grids
 5. The layout template grid (in blue) will be created. 
 
 ![layout template created](https://user-images.githubusercontent.com/32430299/52695726-38795e00-2fa8-11e9-9cf7-2e78ee223a40.jpg)
+
+6. Provide panel titles by opening the attribute form. To open the attribute form, click on this button found on the map form.
+
+![attributes button](https://user-images.githubusercontent.com/32430299/52696840-00274f00-2fab-11e9-9c9e-04bbcb3e5200.jpg)
+
+Input titles as shown in the next example
+
+![inputting panel titles](https://user-images.githubusercontent.com/32430299/52697000-67450380-2fab-11e9-9853-a48b9ccbd97f.jpg)
+
+
