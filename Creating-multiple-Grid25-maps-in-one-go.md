@@ -36,21 +36,29 @@ Overlap - sets amount of overlap between adjacent grids
 
 ![defining layout template](https://user-images.githubusercontent.com/32430299/52695397-601bf680-2fa7-11e9-95a9-78c9b9548f26.jpg)
 
-5. The layout template grid (in blue) will be created. 
+5. The layout template grid (in blue) will be created. As seen in our example, the layout template contains two rows and two columns as specified.
 
 ![layout template created](https://user-images.githubusercontent.com/32430299/52695726-38795e00-2fa8-11e9-9cf7-2e78ee223a40.jpg)
 
-6. Provide panel titles by opening the attribute form. To open the attribute form, click on this button found on the map form.
+6. Provide panel titles by opening the attribute form. To open the attribute form, click on this button found on the map form. Earlier, we specified that our template will contain two rows and two columns. Therefore, the attribute table will have four rows. 
 
 ![attributes button](https://user-images.githubusercontent.com/32430299/52696840-00274f00-2fab-11e9-9c9e-04bbcb3e5200.jpg)
 
-Input titles as shown in the next example
+Input titles as shown in the next example. Make sure to fill up all title fields.
 
 ![inputting panel titles](https://user-images.githubusercontent.com/32430299/52697000-67450380-2fab-11e9-9853-a48b9ccbd97f.jpg)
 
 7. Open the second tab of the layout grid form.\
 Type in the name of the fishing ground.\
 Specify the folder where to save the Grid25 maps by pressing on the encircled button and selecting the folder\
-Click on the save button when done
+Click on the save button when done. What will happen next is that FAD3 will make four Grid25 maps. Each map's title will be taken from the attribute table.
 
 ![input fishing ground](https://user-images.githubusercontent.com/32430299/52697689-eedf4200-2fac-11e9-8123-0b0d024a6812.jpg)
+
+8. When the save operation is successful, the last Grid25 map created will be displayed on the map.
+
+![last panel created](https://user-images.githubusercontent.com/32430299/52698684-fb649a00-2fae-11e9-9258-cc51ac9a60c3.jpg)
+
+Open the third tab of the layout grid form to see the results of what we just did.
+
+![results of layout grid](https://user-images.githubusercontent.com/32430299/52698809-42528f80-2faf-11e9-8821-aa04359a5e62.jpg)
