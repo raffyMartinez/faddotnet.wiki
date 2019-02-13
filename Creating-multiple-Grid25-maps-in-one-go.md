@@ -1,10 +1,12 @@
 This new function makes it possible to create multiple Grid25 fishing ground maps in one operation. The idea is to use a template shapefile consisting of polygonal grids where each grid cell serves as the boundary of a Grid25 map. Each grid cell has a title field which will become the title of the grid map within the grid's boundary.
 
+
 ![update grid25form](https://user-images.githubusercontent.com/32430299/52626193-9bf28580-2eed-11e9-8ba6-83b1368370a9.jpg)
 
 The new features are found in the Create Grid25 map form.
 1. Define a new layout template - Pressing this button will open a form that will guide you in creating a grid layout template.
 2. Retrieve existing layout template file - Pressing this button allows you to open a layout file.
+
 
 #### Defining a new grid layout template
 1. Select the major grids where the grid25 map will be located.
