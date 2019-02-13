@@ -48,7 +48,7 @@ Input titles as shown in the next example
 
 ![inputting panel titles](https://user-images.githubusercontent.com/32430299/52697000-67450380-2fab-11e9-9853-a48b9ccbd97f.jpg)
 
-7. Open the second tab of the layout grid form.\ 
+7. Open the second tab of the layout grid form.\
 Type in the name of the fishing ground.\
 Specify the folder where to save the Grid25 maps by pressing on the encircled button and selecting the folder\
 Click on the save button when done
