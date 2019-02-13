@@ -40,11 +40,11 @@ Overlap - sets amount of overlap between adjacent grids
 
 ![layout template created](https://user-images.githubusercontent.com/32430299/52695726-38795e00-2fa8-11e9-9cf7-2e78ee223a40.jpg)
 
-6. Provide panel titles by opening the attribute form. To open the attribute form, click on this button found on the map form. Earlier, we specified that our template will contain two rows and two columns. Therefore, the attribute table will have four rows. 
+6. Provide panel titles by opening the attribute form. To open the attribute form, click on this button found on the map form. 
 
 ![attributes button](https://user-images.githubusercontent.com/32430299/52696840-00274f00-2fab-11e9-9c9e-04bbcb3e5200.jpg)
 
-Input titles as shown in the next example. Make sure to fill up all title fields.
+The attribute table will show up. Earlier, we specified that our template will contain two rows and two columns. Therefore, the attribute table will have four rows. Input titles as shown in the next example. Make sure to fill up all title fields.
 
 ![inputting panel titles](https://user-images.githubusercontent.com/32430299/52697000-67450380-2fab-11e9-9853-a48b9ccbd97f.jpg)
 
