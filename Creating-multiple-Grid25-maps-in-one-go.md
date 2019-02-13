@@ -15,7 +15,7 @@ The new features are found in the Create Grid25 map form.
 
 ![layout helper form 1](https://user-images.githubusercontent.com/32430299/52694755-b25c1800-2fa5-11e9-8fb6-c0db2cffb2a7.jpg)
 
-The following fields will affect the layout as discussed next.</br>
-Rows - sets how many grid rows the layout template will have</br>
-Columns - sets how many grid columns the template will have</br>
-Overlap - sets amount of overlap between adjacent grids</br>
+The following fields will affect the layout as discussed next\
+Rows - sets how many grid rows the layout template will have\
+Columns - sets how many grid columns the template will have\
+Overlap - sets amount of overlap between adjacent grids\
