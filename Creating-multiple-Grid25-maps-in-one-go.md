@@ -13,7 +13,7 @@ The new features are found in the Create Grid25 map form.
 
 ![selecting major grid](https://user-images.githubusercontent.com/32430299/52695398-601bf680-2fa7-11e9-8fa7-8991ccd7324d.jpg)
 
-2. Press button 1 and make a selection making sure that the selected major grid is part of the selection.
+2. Press button 1 to open the layout helper form.
 3. Format your layout using the form.
 
 ![layout helper form 1](https://user-images.githubusercontent.com/32430299/52694755-b25c1800-2fa5-11e9-8fb6-c0db2cffb2a7.jpg)
@@ -26,3 +26,7 @@ Overlap - sets amount of overlap between adjacent grids
 4. Create a selection making sure that it includes part or all of the selected major grids.
 
 ![defining layout template](https://user-images.githubusercontent.com/32430299/52695397-601bf680-2fa7-11e9-95a9-78c9b9548f26.jpg)
+
+5. The layout template grid (in blue) will be created. 
+
+![layout template created](https://user-images.githubusercontent.com/32430299/52695614-f819e000-2fa7-11e9-810d-52b1aa39c39b.jpg)
