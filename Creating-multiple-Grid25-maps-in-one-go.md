@@ -51,7 +51,8 @@ The attribute table will show up. Earlier, we specified that our template will c
 7. Open the second tab of the layout grid form.\
 Type in the name of the fishing ground.\
 Specify the folder where to save the Grid25 maps by pressing on the encircled button and selecting the folder\
-Click on the save button when done. What will happen next is that FAD3 will make four Grid25 maps. Each map's title will be taken from the attribute table.
+Click on the save button when done.\
+What will happen next is that FAD3 will make four Grid25 maps. Each map's title will be taken from the attribute table.
 
 ![input fishing ground](https://user-images.githubusercontent.com/32430299/52697689-eedf4200-2fac-11e9-8123-0b0d024a6812.jpg)
 
