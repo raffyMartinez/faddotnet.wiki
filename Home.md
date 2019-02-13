@@ -17,6 +17,7 @@ With FAD, a total rewrite of the software was made, and a new user interface was
 - [Target areas](https://github.com/raffyMartinez/faddotnet/wiki/Target-areas)
 - [Landing sites](https://github.com/raffyMartinez/faddotnet/wiki/Landing-sites)
 - [Grid25 fishing ground maps](https://github.com/raffyMartinez/faddotnet/wiki/Grid25-fishing-ground-maps)
+- [Creating multiple Grid25 maps](https://github.com/raffyMartinez/faddotnet/wiki/Creating-multiple-Grid25-maps-in-one-go)
 - [Defining extent of target area fishing ground](https://github.com/raffyMartinez/faddotnet/wiki/Defining-extent-of-target-area-fishing-ground)
 - [Use multiple and smaller grid maps in a target area](https://github.com/raffyMartinez/faddotnet/wiki/Use-multiple-and-smaller-grid-maps-in-a-target-area)
 - [Enumerators](https://github.com/raffyMartinez/faddotnet/wiki/Enumerators)
