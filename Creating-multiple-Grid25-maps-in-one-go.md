@@ -29,4 +29,4 @@ Overlap - sets amount of overlap between adjacent grids
 
 5. The layout template grid (in blue) will be created. 
 
-![layout template created](https://user-images.githubusercontent.com/32430299/52695614-f819e000-2fa7-11e9-810d-52b1aa39c39b.jpg)
+![layout template created](https://user-images.githubusercontent.com/32430299/52695726-38795e00-2fa8-11e9-9cf7-2e78ee223a40.jpg)
