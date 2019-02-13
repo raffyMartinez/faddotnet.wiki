@@ -67,3 +67,5 @@ Open the third tab of the layout grid form to see the results of what we just di
 Just click on the checkbox to view the other maps that we made. We can only view one map at a time. At the bottom of the form is a checkbox for automatically expanding the map make it fill up the map form. 
 
 9. To save the layout template, click on the Save template button (encircled).
+
+#### Opening an existing layout template
