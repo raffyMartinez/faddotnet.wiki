@@ -11,4 +11,9 @@ The new features are found in the Create Grid25 map form.
 #### Defining a new grid layout template
 1. Select the major grids where the grid25 map will be located.
 2. Press button 1 and make a selection making sure that the selected major grid is part of the selection.
-
+3. Format your layout using the form.
+![layout helper form 1](https://user-images.githubusercontent.com/32430299/52694755-b25c1800-2fa5-11e9-8fb6-c0db2cffb2a7.jpg)
+The following fields will affect the layout as discussed next.
+Rows - sets how many grid rows the layout template will have
+Columns - sets how many grid columns the template will have
+Overlap - sets amount of overlap between adjacent grids
