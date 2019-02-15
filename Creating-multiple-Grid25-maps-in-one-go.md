@@ -81,4 +81,6 @@ Click on the encircled button to open the layout grid form.
 
 3. The individual Grid25 maps will be opened. Select the Results tab of the form to see a list of Grid25 maps that is loaded. Click on any checkbox to make a map visible.
 
+![results list layout](https://user-images.githubusercontent.com/32430299/52831613-34685000-3110-11e9-8bef-756a742f11d4.jpg)
 
+#### Creating new grid maps based on an existing template
