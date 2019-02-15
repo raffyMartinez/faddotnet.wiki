@@ -8,7 +8,7 @@ The new features are found in the Create Grid25 map form.
 2. Retrieve existing layout template file - Pressing this button allows you to open a layout file.
 
 
-#### Defining a new grid layout template
+#### Defining a new grid layout template and creating multiple grid maps
 1. Select the major grids where the grid25 map will be located.
 
 ![selecting major grid](https://user-images.githubusercontent.com/32430299/52695398-601bf680-2fa7-11e9-8fa7-8991ccd7324d.jpg)
@@ -79,8 +79,9 @@ Just click on the checkbox to view the other maps that we made. We can only view
 
 Click on the encircled button to open the layout grid form.
 
-3. The individual Grid25 maps will be opened. Select the Results tab of the form to see a list of Grid25 maps that is loaded. Click on any checkbox to make a map visible.
+3. The individual Grid25 maps saved in your computer's hard drive will be opened. Select the Results tab of the form to see a list of Grid25 maps that is loaded. Click on any checkbox to make a map visible.
 
 ![results list layout](https://user-images.githubusercontent.com/32430299/52831613-34685000-3110-11e9-8bef-756a742f11d4.jpg)
 
 #### Creating new grid maps based on an existing template
+If you have a copy of a Grid25 template file then you can easily make grid maps using a shorter process compared to the steps outlined in ![Defining a new grid layout template and creating multiple grid maps]().
