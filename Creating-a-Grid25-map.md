@@ -22,3 +22,19 @@ The way it looks now, the map is of little use. We need to add layers to the map
 
 ![add layer button](https://user-images.githubusercontent.com/32430299/52854082-5d143800-3158-11e9-98ff-29ecb85ed664.jpg)
 
+Locate the layer you want to add. The layer that contains a map of the Philippines is found in the installation folder of the software. If you followed what was suggested during when installing the software, the install folder is in C:\FAD. Open the layer for the Philippines which is the file c:\FAD\Data\Ph\phil_250.shp
+
+Our map window should now look like this.
+
+![map window with philippines](https://user-images.githubusercontent.com/32430299/52854555-b6c93200-3159-11e9-9c0b-5e7b7b360821.jpg)
+
+The next step is change the appearance of our Philippines layer and move it's position so that it becomes the layer at the bottom.
+
+We click on the layers button on the toolbar.
+
+![layers button](https://user-images.githubusercontent.com/32430299/52854685-27704e80-315a-11e9-970b-49221de72400.jpg)
+
+The layers dialog will open.
+
+
+
