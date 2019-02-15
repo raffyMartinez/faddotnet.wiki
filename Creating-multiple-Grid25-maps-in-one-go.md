@@ -9,12 +9,19 @@ The new features are found in the Create Grid25 map form.
 
 
 #### Defining a new grid layout template and creating multiple grid maps
-1. Select the major grids where the grid25 map will be located.
+1. Open the Grid25 map window using this menu item.
+
+![grid25 map menu](https://user-images.githubusercontent.com/32430299/52847179-757b5700-3146-11e9-9e33-0eee64117abf.jpg)
+
+As already mentioned, if you want to make grid maps for Western Philippines (i.e. Palawan), use the 50N option. Otherwise select 51N for the rest of the Philippines.
+
+2. Select the major grids where the grid25 map will be located.
 
 ![selecting major grid](https://user-images.githubusercontent.com/32430299/52695398-601bf680-2fa7-11e9-8fa7-8991ccd7324d.jpg)
 
-2. Press button 1 to open the layout grids form.
-3. Format your layout using the form.
+3. Press button 1 to open the layout grids form.
+
+4. Format your layout using the form.
 
 ![layout helper form 1](https://user-images.githubusercontent.com/32430299/52694755-b25c1800-2fa5-11e9-8fb6-c0db2cffb2a7.jpg)
 
@@ -32,15 +39,15 @@ Rows - sets how many grid rows the layout template will have\
 Columns - sets how many grid columns the template will have\
 Overlap - sets amount of overlap between adjacent grids
 
-4. Create a selection (yellow) making sure that it includes part or all of the selected major grids (pink).
+5. Create a selection (yellow) making sure that it includes part or all of the selected major grids (pink).
 
 ![defining layout template](https://user-images.githubusercontent.com/32430299/52695397-601bf680-2fa7-11e9-95a9-78c9b9548f26.jpg)
 
-5. The layout template grid (in blue) will be created. As seen in our example, the layout template contains two rows and two columns as specified.
+6. The layout template grid (in blue) will be created. As seen in our example, the layout template contains two rows and two columns as specified.
 
 ![layout template created](https://user-images.githubusercontent.com/32430299/52695726-38795e00-2fa8-11e9-9cf7-2e78ee223a40.jpg)
 
-6. Provide panel titles by opening the attribute form. To open the attribute form, click on this button found on the map form. 
+7. Provide panel titles by opening the attribute form. To open the attribute form, click on this button found on the map form. 
 
 ![attributes button](https://user-images.githubusercontent.com/32430299/52696840-00274f00-2fab-11e9-9c9e-04bbcb3e5200.jpg)
 
@@ -48,7 +55,7 @@ The attribute table will show up. Earlier, we specified that our template will c
 
 ![inputting panel titles](https://user-images.githubusercontent.com/32430299/52697000-67450380-2fab-11e9-9853-a48b9ccbd97f.jpg)
 
-7. Open the second tab of the layout grid form.\
+8. Open the second tab of the layout grid form.\
 Type in the name of the fishing ground.\
 Specify the folder where to save the Grid25 maps by pressing on the encircled button and selecting the folder\
 Click on the save button when done.\
@@ -56,7 +63,7 @@ What will happen next is that FAD3 will make four Grid25 maps. Each map's title 
 
 ![input fishing ground](https://user-images.githubusercontent.com/32430299/52697689-eedf4200-2fac-11e9-8123-0b0d024a6812.jpg)
 
-8. When the save operation is successful, the last Grid25 map created will be displayed on the map.
+9. When the save operation is successful, the last Grid25 map created will be displayed on the map.
 
 ![last panel created](https://user-images.githubusercontent.com/32430299/52698684-fb649a00-2fae-11e9-9258-cc51ac9a60c3.jpg)
 
@@ -66,7 +73,7 @@ Open the third tab of the layout grid form to see the results of what we just di
 
 Just click on the checkbox to view the other maps that we made. We can only view one map at a time. At the bottom of the form is a checkbox for automatically expanding the map make it fill up the map form. 
 
-9. To save the layout template, click on the Save template button (encircled).
+10. To save the layout template, click on the Save template button (encircled).
 
 #### Opening an existing layout template and saved grid maps
 1. Click on encircled button of the form. Locate the template file that you want to use. 
