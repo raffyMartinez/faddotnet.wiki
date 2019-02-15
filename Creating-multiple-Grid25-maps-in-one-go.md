@@ -69,3 +69,16 @@ Just click on the checkbox to view the other maps that we made. We can only view
 9. To save the layout template, click on the Save template button (encircled).
 
 #### Opening an existing layout template
+1. Click on button 2 of the form. Locate the template file that you want to use. 
+
+![template layout file open dialog](https://user-images.githubusercontent.com/32430299/52831048-0da91a00-310e-11e9-8994-98242d451e28.jpg)
+
+2. The selected layout file will be displayed on the map window.
+
+![template open in window](https://user-images.githubusercontent.com/32430299/52831162-958f2400-310e-11e9-8b23-e96ef04c6477.jpg)
+
+Click on the encircled button to open the layout grid form.
+
+3. 
+
+
