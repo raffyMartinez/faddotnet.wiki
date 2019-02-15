@@ -76,6 +76,8 @@ Just click on the checkbox to view the other maps that we made. We can only view
 10. To save the layout template, click on the Save template button (encircled).
 
 #### Opening an existing layout template and saved grid maps
+This option applies if you have both the layout template files and Grid25 maps saved in your computer. What will happen here is that FAD3 will load the template file and all the Grid25 maps that correspond to the template.
+
 1. Click on encircled button of the form. Locate the template file that you want to use. 
 
 ![template layout file open dialog](https://user-images.githubusercontent.com/32430299/52831048-0da91a00-310e-11e9-8994-98242d451e28.jpg)
@@ -91,7 +93,9 @@ Click on the encircled button to open the layout grid form.
 ![results list layout](https://user-images.githubusercontent.com/32430299/52831613-34685000-3110-11e9-8bef-756a742f11d4.jpg)
 
 #### Creating new grid maps based on an existing template
-If you have a copy of a Grid25 template file then you can easily make grid maps using a shorter process compared to the steps outlined in [Defining a new grid layout template and creating multiple grid maps](https://github.com/raffyMartinez/faddotnet/wiki/Creating-multiple-Grid25-maps-in-one-go#defining-a-new-grid-layout-template-and-creating-multiple-grid-maps).
+This option is used when you have a copy of the template file but you have no Grid25 maps. Use this option when you want to create Grid25 maps based on the template that you have.
+
+Using this option, you can easily make grid maps using a shorter process compared to the steps outlined in [Defining a new grid layout template and creating multiple grid maps](https://github.com/raffyMartinez/faddotnet/wiki/Creating-multiple-Grid25-maps-in-one-go#defining-a-new-grid-layout-template-and-creating-multiple-grid-maps).
 
 1. Follow steps 1 and 2 as outlined [here](https://github.com/raffyMartinez/faddotnet/wiki/Creating-multiple-Grid25-maps-in-one-go#opening-an-existing-layout-template-and-saved-grid-maps). When you click on the Results tab, you will see that it is empty.
 
