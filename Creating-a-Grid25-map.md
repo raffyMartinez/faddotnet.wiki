@@ -12,3 +12,13 @@ A Grid25 map is created inside a map window. Open the map window using the menu 
 
 ![menu to open Grid25 map window](https://user-images.githubusercontent.com/32430299/52847179-757b5700-3146-11e9-9e33-0eee64117abf.jpg)
 
+Use the first choice (zone 50) for making grid maps that fall mainly in Palawan. For making grid maps for most of the Philippines, use the second choice (zone 51).
+
+The map window will open, showing a red-lined grid labelled with numbers. These numbers are called major grid numbers.
+
+![grid25 map window](https://user-images.githubusercontent.com/32430299/52853831-b334ab80-3157-11e9-9c34-f401474b7a63.jpg)
+
+The way it looks now, the map is of little use. We need to add layers to the map to make it usable. The most obvious layer to add is a map of the Philippines. To do add a layer, click on the Add layer button on the toolbar.
+
+![add layer button](https://user-images.githubusercontent.com/32430299/52854082-5d143800-3158-11e9-98ff-29ecb85ed664.jpg)
+
