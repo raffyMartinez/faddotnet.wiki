@@ -106,7 +106,7 @@ As mentioned earlier, the results tab will be empty. To construct all four grid 
 
 ![rebuild all grid maps](https://user-images.githubusercontent.com/32430299/52834120-223fdf00-311b-11e9-9728-479772b3be1e.jpg).
 
-The software will build all the maps and the results will is now filled up.
+The software will build all the maps and the results is now filled up.
 
 ![grid25 map after rebuild](https://user-images.githubusercontent.com/32430299/52834195-84004900-311b-11e9-92d4-1586d882334c.jpg)
 
