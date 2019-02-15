@@ -84,4 +84,4 @@ Click on the encircled button to open the layout grid form.
 ![results list layout](https://user-images.githubusercontent.com/32430299/52831613-34685000-3110-11e9-8bef-756a742f11d4.jpg)
 
 #### Creating new grid maps based on an existing template
-If you have a copy of a Grid25 template file then you can easily make grid maps using a shorter process compared to the steps outlined in ![Defining a new grid layout template and creating multiple grid maps]().
+If you have a copy of a Grid25 template file then you can easily make grid maps using a shorter process compared to the steps outlined in ![Defining a new grid layout template and creating multiple grid maps](https://github.com/raffyMartinez/faddotnet/wiki/Creating-multiple-Grid25-maps-in-one-go#defining-a-new-grid-layout-template-and-creating-multiple-grid-maps).
