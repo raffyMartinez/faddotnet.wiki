@@ -86,4 +86,18 @@ Click on the encircled button to open the layout grid form.
 #### Creating new grid maps based on an existing template
 If you have a copy of a Grid25 template file then you can easily make grid maps using a shorter process compared to the steps outlined in [Defining a new grid layout template and creating multiple grid maps](https://github.com/raffyMartinez/faddotnet/wiki/Creating-multiple-Grid25-maps-in-one-go#defining-a-new-grid-layout-template-and-creating-multiple-grid-maps).
 
-1. Follow steps 1 and 2 as outlined here. When you click on the Results tab, you will see that it is empty.
+1. Follow steps 1 and 2 as outlined [here](https://github.com/raffyMartinez/faddotnet/wiki/Creating-multiple-Grid25-maps-in-one-go#opening-an-existing-layout-template-and-saved-grid-maps). When you click on the Results tab, you will see that it is empty.
+
+For example, someone gave you the template for Visayan Sea. When is is displayed on the map it will look like this.
+![template open in window](https://user-images.githubusercontent.com/32430299/52831162-958f2400-310e-11e9-8b23-e96ef04c6477.jpg)
+
+As mentioned earlier, the results tab will be empty. To construct all four grid maps, right click on the list and select on Rebuild all Grid25 map on the shortcut menu.
+
+![rebuild all grid maps](https://user-images.githubusercontent.com/32430299/52834120-223fdf00-311b-11e9-9728-479772b3be1e.jpg).
+
+The software will build all the maps and the results will is now filled up.
+
+![grid25 map after rebuild](https://user-images.githubusercontent.com/32430299/52834195-84004900-311b-11e9-92d4-1586d882334c.jpg)
+
+
+
