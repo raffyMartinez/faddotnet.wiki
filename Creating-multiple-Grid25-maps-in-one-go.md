@@ -13,7 +13,7 @@ The new features are found in the Create Grid25 map form.
 
 ![grid25 map menu](https://user-images.githubusercontent.com/32430299/52847179-757b5700-3146-11e9-9e33-0eee64117abf.jpg)
 
-As already mentioned, if you want to make grid maps for Western Philippines (i.e. Palawan), use the 50N option. Otherwise select 51N for the rest of the Philippines.
+As already mentioned, if you want to make grid maps for Western Philippines (i.e. Palawan), use the zone 50 option. Otherwise select zone 51 for the rest of the Philippines.
 
 2. Select the major grids where the grid25 map will be located.
 
