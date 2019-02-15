@@ -1,4 +1,5 @@
 A Grid25 map consists of four shapefiles
+
 |Map feature|Description|Shapefile type|Example file name|
 |---|---|---|---|
 |Boundary/MBR|The thick line defining the edge/boundary of the map|polygon|Balud_gridboundary.shp|
