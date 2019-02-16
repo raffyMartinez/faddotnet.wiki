@@ -23,3 +23,28 @@ The window has the following parts
 |Cursor location|The location or coordinates of the mouse in the map|
 |Scale bar|Current scale of the map|
 |Map|Display area of the map|
+
+### The toolbar
+This is the mapping toolbar and their functions
+
+![mapping toolbar](https://user-images.githubusercontent.com/32430299/52893382-8ecbe400-31d6-11e9-913f-2bbf868d2933.jpg)
+
+|Part|Name|Function
+|---|---|---|
+|1|Save|Saves the map|
+|2|Layers|Opens the layers dialog|
+|3||Add layer|Add a layer to the map|
+|4|Attributes|Opens the attributes form|
+|5|Zoom in|Zooms in to the map|
+|6|Zoom out|Zooms out of the map|
+|7||Zoom all|Zoom out to show all layers|
+|8||
+|9||
+|10||
+|11||
+|12||
+|13||
+|14||
+|15||
+|16||
+|17||
