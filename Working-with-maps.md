@@ -66,6 +66,7 @@ You will be asked to locate the file that you want to add.
 Click on the Layers button on the toolbar.
 
 The layers form will open allowing you to work with the layers on the map. Using the layers form you will be able to do the following
+
 |Action|Description|
 |---|---|
 |Show or hide a layer on the map|Check or uncheck the layer to make visible or hidden|
