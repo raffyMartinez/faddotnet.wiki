@@ -33,18 +33,18 @@ This is the mapping toolbar and their functions
 |---|---|---|
 |1|Save|Saves the map|
 |2|Layers|Opens the layers dialog|
-|3||Add layer|Add a layer to the map|
+|3|Add layer|Add a layer to the map|
 |4|Attributes|Opens the attributes form|
 |5|Zoom in|Zooms in to the map|
 |6|Zoom out|Zooms out of the map|
-|7||Zoom all|Zoom out to show all layers|
+|7|Zoom all|Zoom out to show all layers|
 |8||
 |9||
 |10||
 |11||
-|12||
-|13||
-|14||
-|15||
-|16||
-|17||
+|12|Measure|Shows a ruler cursor for measuring distances in the map|
+|13|Clear selection|Clears selection from the current layer|
+|14|Clear all selections|Clears all selections from all layers|
+|15|Show graticule|Adds a graticule to the map|
+|16|Save map to graphic file|Saves the current map window to a TIFF file|
+|17|Close|Closes the map|
