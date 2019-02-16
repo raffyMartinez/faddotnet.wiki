@@ -40,5 +40,26 @@ We click on the layers button on the toolbar.
 
 The layers dialog will open.
 
+The dialog lists the layers that are shown on the map. It has the following parts.
 
+|Part|Function|
+|---|---|
+|Checkbox|Check to show and uncheck to hide layer|
+|Active layer|A bold font indicates the active layer. Some layers only affect the active layer|
+|Layer preview|Shows a preview of the layer's fill color, line color, line thickness, visibility of fill and line|
+
+Click on a layer to make it the active layer. The layer's name should become bold.
+
+Right-click on the active layer to view a shortcut menu.
+
+![layers shortcut menu](https://user-images.githubusercontent.com/32430299/52891162-2116bc80-31c4-11e9-878b-3879097e1f72.jpg)
+
+|Menu|Function|
+|---|---|
+|Add layer|Use to add a layer to the map|
+|Remove layer|Removes the active layer from the map|
+|Properties|Sets the current layer's properties|
+|Export|Export the current layer|
+|Options|Options you can do for the current layer|
+|Move|Moves the current layer to the top, one layer up, one layer down, or to the bottom|
 
