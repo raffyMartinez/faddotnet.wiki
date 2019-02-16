@@ -38,10 +38,10 @@ This is the mapping toolbar and their functions
 |5|Zoom in|Zooms in to the map|
 |6|Zoom out|Zooms out of the map|
 |7|Zoom all|Zoom out to show all layers|
-|8||
-|9||
-|10||
-|11||
+|8|Fit map window|Positions the map window to fit the detail half of the screen|
+|9|Previous view|Sets the appearance of the map to the last one viewed|
+|10|Pan|Pans or moves the map|
+|11|Select|Allows selecting a feature in the active layer|
 |12|Measure|Shows a ruler cursor for measuring distances in the map|
 |13|Clear selection|Clears selection from the current layer|
 |14|Clear all selections|Clears all selections from all layers|
