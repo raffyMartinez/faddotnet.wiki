@@ -11,4 +11,15 @@ The other mode is used when you want to create Grid25 maps of fishing grounds. Y
 ### Working with maps using the default mode
 
 #### Opening a map window
-Click on the map button found in the toolbar
+Click on the map button found in the toolbar. An empty map window will show up.
+
+![mapping empty map](https://user-images.githubusercontent.com/32430299/52893187-b621b180-31d4-11e9-8ea7-36c24acb7adc.jpg)
+
+The window has the following parts
+
+|Part|Function|
+|---|---|
+|Toolbar|The buttons in the toolbar are used to access commonly used functions|
+|Cursor location|The location or coordinates of the mouse in the map|
+|Scale bar|Current scale of the map|
+|Map|Display area of the map|
