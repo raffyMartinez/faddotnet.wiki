@@ -70,6 +70,6 @@ The layers form will open allowing you to work with the layers on the map. Using
 |Action|Description|
 |---|---|
 |Show or hide a layer on the map|Check or uncheck the layer to make visible or hidden|
-|Arrange the layers|Use the shortcut menu|
-|Remove a layer|Use the shortcut menu|
+|Arrange the layers|Use the shortcut menu to move a layer to the top, one layer up or down, or move a layer to the bottom|
+|Remove a layer|Use the shortcut menu to remove a layer from the map|
 |Change appearance of a layer|Double click on a layer|
