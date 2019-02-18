@@ -79,16 +79,21 @@ Our map should now look similar to our next example.
 
 Select the major grids that contain the area that you want to grid out. Follow these steps.
 1. Using the layers dialog, make sure that the Grid25 layer is active.\
-![grid map grid25 active layer](https://user-images.githubusercontent.com/32430299/52980220-13f00c80-3414-11e9-94b7-3152581a8ee0.jpg)\
+![grid map grid25 active layer](https://user-images.githubusercontent.com/32430299/52980220-13f00c80-3414-11e9-94b7-3152581a8ee0.jpg)
+
 2. Using the select tool,\
 ![select feature tool](https://user-images.githubusercontent.com/32430299/52980324-85c85600-3414-11e9-9ab6-71f366241950.jpg)\
 make a selection box making sure to include the major grids that contain the area you want to map.\
 ![grid map select major grid](https://user-images.githubusercontent.com/32430299/52980724-8235ce80-3416-11e9-810e-0e60085312ae.jpg)\
 The major grids touched by the yellow selection become selected and become transparent pink in color.\
-![grid map major grid selected](https://user-images.githubusercontent.com/32430299/52980817-f7090880-3416-11e9-8334-0cfb25839739.jpg)\
+![grid map major grid selected](https://user-images.githubusercontent.com/32430299/52980817-f7090880-3416-11e9-8334-0cfb25839739.jpg)
+
 3.Click on the gridlines button. Notice the change in the cursor\
-![grid map gridline button](https://user-images.githubusercontent.com/32430299/52980894-5c5cf980-3417-11e9-853c-1b11b8717333.jpg)\
+![grid map gridline button](https://user-images.githubusercontent.com/32430299/52980894-5c5cf980-3417-11e9-853c-1b11b8717333.jpg)
+
 4. Make a selection to finally define the shape of the grid map you want to make. Make sure that your selection touches the major grid that you selected.\
-![grid map minorgrid line selection](https://user-images.githubusercontent.com/32430299/52980971-d55c5100-3417-11e9-842e-c43a79e1a02d.jpg)\
-5. The new grid map will appear inside the area you just defined.
+![grid map minorgrid line selection](https://user-images.githubusercontent.com/32430299/52980971-d55c5100-3417-11e9-842e-c43a79e1a02d.jpg)
+
+5. The new grid map will appear inside the area you just defined.\
+![grid map new grid](https://user-images.githubusercontent.com/32430299/52981066-5c112e00-3418-11e9-8978-5467f1a41d81.jpg)
 
