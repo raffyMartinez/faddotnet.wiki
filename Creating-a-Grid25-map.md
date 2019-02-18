@@ -77,8 +77,13 @@ Our map should now look similar to our next example.
 
 ![grid map northern cebu negros](https://user-images.githubusercontent.com/32430299/52980076-611fae80-3413-11e9-8024-ff970144bf0c.jpg)
 
-Select the major grids that contain the area that you want to grid out. Follow these steps.\
+Select the major grids that contain the area that you want to grid out. Follow these steps.
 1. Using the layers dialog, make sure that the Grid25 layer is active.\
 ![grid map grid25 active layer](https://user-images.githubusercontent.com/32430299/52980220-13f00c80-3414-11e9-94b7-3152581a8ee0.jpg)\
-2. Using the select tool
+2. Using the select tool,\
+![select feature tool](https://user-images.githubusercontent.com/32430299/52980324-85c85600-3414-11e9-9ab6-71f366241950.jpg)\
+make a selection box making sure to include the major grids that contain the area you want to map.\
+![grid map select major grid](https://user-images.githubusercontent.com/32430299/52980724-8235ce80-3416-11e9-810e-0e60085312ae.jpg)\
+The major grids touched by the yellow selection become selected and become transparent pink in color.\
+![grid map major grid selected](https://user-images.githubusercontent.com/32430299/52980817-f7090880-3416-11e9-8334-0cfb25839739.jpg)\
 
