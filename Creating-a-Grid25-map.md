@@ -63,3 +63,17 @@ Right-click on the active layer to view a shortcut menu.
 |Options|Options you can do for the current layer|
 |Move|Moves the current layer to the top, one layer up, one layer down, or to the bottom|
 
+Move the Philippines layer to the bottom using the Move shortcut menu. Your map should look like this already.
+
+![grid map move layer bottom](https://user-images.githubusercontent.com/32430299/52979846-7811d100-3412-11e9-8fa1-eba85d7ab2be.jpg)
+
+Zoom to the area where you want to create the grid map. Use the zoom tool in the toolbar
+
+![zoom plus button](https://user-images.githubusercontent.com/32430299/52979892-b27b6e00-3412-11e9-8da1-aa033e0352f1.jpg)
+
+For example, to create a grid map for the fishing ground in area adjacent to Cadiz, Negors Occidental,  Bantayan Island, and Northern Cebu, we first zoom to that area.
+
+Our map should now look similar to our next example.
+
+![grid map northern cebu negros](https://user-images.githubusercontent.com/32430299/52980076-611fae80-3413-11e9-8024-ff970144bf0c.jpg)
+
