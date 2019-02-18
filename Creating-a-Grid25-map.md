@@ -86,4 +86,9 @@ make a selection box making sure to include the major grids that contain the are
 ![grid map select major grid](https://user-images.githubusercontent.com/32430299/52980724-8235ce80-3416-11e9-810e-0e60085312ae.jpg)\
 The major grids touched by the yellow selection become selected and become transparent pink in color.\
 ![grid map major grid selected](https://user-images.githubusercontent.com/32430299/52980817-f7090880-3416-11e9-8334-0cfb25839739.jpg)\
+3.Click on the gridlines button. Notice the change in the cursor\
+![grid map gridline button](https://user-images.githubusercontent.com/32430299/52980894-5c5cf980-3417-11e9-853c-1b11b8717333.jpg)\
+4. Make a selection to finally define the shape of the grid map you want to make. Make sure that your selection touches the major grid that you selected.\
+![grid map minorgrid line selection](https://user-images.githubusercontent.com/32430299/52980971-d55c5100-3417-11e9-842e-c43a79e1a02d.jpg)\
+5. The new grid map will appear inside the area you just defined.
 
