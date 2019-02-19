@@ -127,6 +127,14 @@ The major grids touched by the yellow selection become selected and become trans
 |17|Minor grid color|Double click to change color of minor grid lines|
 |18|Apply formatting|Click to apply formatting|
 
+9. Fit the grid to the window
+If you want to fit the entire grid map to the window, click on the encircled button.
+
+
+10. Turn off other layers to reducing clutter
+Turn off other layers to reduce clutter in the map.
+
+
 
 
 
