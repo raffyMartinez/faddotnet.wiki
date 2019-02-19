@@ -6,7 +6,8 @@ A customized software was developed to reduce labor and minimize avoidable mista
 
 With FAD, a total rewrite of the software was made, and a new user interface was put in place. However, the back-end database running on MS Access still remained the same. FAD will be able to use your previous database encoded using earlier versions of FAD.
 
-
+### Get the installers for FAD
+The installer for the software as well as the latest updates are all found on the [Releases page](https://github.com/raffyMartinez/faddotnet/releases).
 
 - [Installing FAD](https://github.com/raffyMartinez/faddotnet/wiki/Installing-FAD)
 - [Installing MapWinGIS mapping component](https://github.com/raffyMartinez/faddotnet/wiki/Installing-the-mapping-component)
