@@ -32,6 +32,8 @@ Our map window should now look like this.
 
 ![map window with philippines](https://user-images.githubusercontent.com/32430299/52854555-b6c93200-3159-11e9-9c0b-5e7b7b360821.jpg)
 
+When we add layers to the map, the last layer added is placed on top of all other layers. Layers below maybe hidden by the newest added layer. 
+
 The next step is change the appearance of our Philippines layer and move it's position so that it becomes the layer at the bottom.
 
 We click on the layers button on the toolbar.
