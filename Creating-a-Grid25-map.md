@@ -118,13 +118,14 @@ The major grids touched by the yellow selection become selected and become trans
 |8|Minor grid label size|Size of minor grid labels|
 |9|Minor grid label color|Double click to change color of minor grid labels|
 |10|Major grid label|Font size of major grid labels|
-|11|Major grid label|Double click to change color of major grid labels|
-|12|||
-|13|||
-|14|||
-|15|||
-|16|||
-|17|||
+|11|Major grid color|Double click to change color of major grid labels|
+|12|Border thickness|Line width of the map border|
+|13|Border color|Double click to change color of border|
+|14|Major grid thickness|Line width of major grid|
+|15|Major grid color|Double click to change color of major grid|
+|16|Minor grid thickness|Line width of minor grid|
+|17|Minor grid color|Double click to change color of minor grid lines|
+|18|Apply formatting|Click to apply formatting|
 
 
 
