@@ -103,4 +103,29 @@ The major grids touched by the yellow selection become selected and become trans
 7. You can enter the map's title in the field that is shown and then press the encircled button to change the title.\
 ![grid map map title](https://user-images.githubusercontent.com/32430299/52982970-d5fae480-3423-11e9-93dc-a4c9eadcfaaf.jpg)
 
+8. If you want to tweak the appearance of the map, the following items will help you do it.\
+![grid map tweak appearance](https://user-images.githubusercontent.com/32430299/52988908-17978980-343c-11e9-8544-f85f8c1982fe.jpg)
+
+|Item|Description|Function|
+|---|---|---|
+|1|Wrap labels||
+|2|Bold grid labels|Check to make grid labels bold|
+|3|Left labels visible|Check to make minor grid labels on the left side visible|
+|4|Top labels visible|Check to make minor grid labels on the top side visible|
+|5|Right labels visible|Check to make minor grid labels on the right side visible|
+|6|Bottom labels visible|Check to make minor grid labels on the bottom side visible|
+|7|Minor grid label distance|Distance of  minor grid labels from the edge of the map (Use multiples of 500s)|
+|8|Minor grid label size|Size of minor grid labels|
+|9|Minor grid label color|Double click to change color of minor grid labels|
+|10|Major grid label|Font size of major grid labels|
+|11|Major grid label|Double click to change color of major grid labels|
+|12|||
+|13|||
+|14|||
+|15|||
+|16|||
+|17|||
+
+
+
 
