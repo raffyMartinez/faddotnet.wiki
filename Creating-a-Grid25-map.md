@@ -91,9 +91,16 @@ The major grids touched by the yellow selection become selected and become trans
 3. Click on the gridlines button. Notice the change in the cursor\
 ![grid map gridline button](https://user-images.githubusercontent.com/32430299/52980894-5c5cf980-3417-11e9-853c-1b11b8717333.jpg)
 
-4. Make a selection to finally define the shape of the grid map you want to make. Make sure that your selection touches the major grid that you selected.\
+4. Make a selection (yellow) to finally define the shape of the grid map you want to make. Make sure that your selection touches the major grid (pinkish) that you selected.\
 ![grid map minorgrid line selection](https://user-images.githubusercontent.com/32430299/52980971-d55c5100-3417-11e9-842e-c43a79e1a02d.jpg)
 
 5. The new grid map will appear inside the area you just defined.\
 ![grid map new grid](https://user-images.githubusercontent.com/32430299/52981066-5c112e00-3418-11e9-8978-5467f1a41d81.jpg)
+
+6. If you do not like the appearance of your grid map, you can erase what you just did previously by clicking on the this button.\
+![grid map clear button](https://user-images.githubusercontent.com/32430299/52982849-6258d780-3423-11e9-90ac-ee34f7419a66.jpg)
+
+7. You can enter the map's title in the field that is shown and then press the encircled button to change the title.\
+![grid map map title](https://user-images.githubusercontent.com/32430299/52982970-d5fae480-3423-11e9-93dc-a4c9eadcfaaf.jpg)
+
 
