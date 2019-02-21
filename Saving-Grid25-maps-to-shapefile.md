@@ -13,3 +13,5 @@ NOTE: This step is not necessary when you create Grid25 maps using a layout temp
 
 3. You will be asked to select the folder where to save the shapefiles. IF the folder you like does not exist, you can create a new one  by clicking on the Make new folder button.\
 ![grid map save to shapefile select folder](https://user-images.githubusercontent.com/32430299/53152985-02fcf200-35f2-11e9-8b31-3a83100a8709.jpg)
+
+4. If all goes well, you will get 4 shapefiles that comprise your new Grid25 map saved in the folder that you selected.
