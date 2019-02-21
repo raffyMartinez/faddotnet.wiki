@@ -1,4 +1,4 @@
-A Grid25 map consists of four shapefiles
+A [Grid25 map](https://github.com/raffyMartinez/faddotnet/wiki/Grid25-fishing-ground-maps) consists of four shapefiles
 
 |Map feature|Description|Shapefile type|Example file name|
 |---|---|---|---|
