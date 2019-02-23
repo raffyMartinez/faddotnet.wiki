@@ -136,6 +136,14 @@ If you want to fit the entire grid map to the window, click on the encircled but
 10. Turn off other layers to reducing clutter
 Turn off other layers to reduce clutter in the map.
 
+11. Sometines, the Grid25 features will obscure other important features of your map. Consider this example. This map has a point layer showing the urban area of coastal LGUs. Parts of the labels of the LGUs are hidden behind the gridlines  making the labels hard to read.\
+![grid map labels not on top](https://user-images.githubusercontent.com/32430299/53279559-76b31200-374c-11e9-8b46-43eeb753d357.jpg)
+
+To ensure that some layers always stay on top of other layers, use this option accessed using the shortcut menu.\\
+![grid map keep on top menu](https://user-images.githubusercontent.com/32430299/53279637-0953b100-374d-11e9-8b78-c28a25d19165.jpg)
+
+The layer that contain the LGU labels is now on top and the names of the LGUs now come out easier to read.\
+![grid map labels on top](https://user-images.githubusercontent.com/32430299/53279653-428c2100-374d-11e9-96f4-091611d129bd.jpg)
 
 
 
