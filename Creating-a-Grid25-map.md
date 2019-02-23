@@ -130,8 +130,8 @@ The major grids touched by the yellow selection become selected and become trans
 |18|Apply formatting|Click to apply formatting|
 
 9. Fit the grid to the window\
-If you want to fit the entire grid map to the window, click on the encircled button.
-
+If you want to fit the entire grid map to the window, click on the encircled button\
+![grid map fit to window](https://user-images.githubusercontent.com/32430299/53279784-571ce900-374e-11e9-93bf-5fec1ea5a545.jpg)
 
 10. Turn off other layers to reducing clutter\
 Turn off other layers to reduce clutter in the map.
