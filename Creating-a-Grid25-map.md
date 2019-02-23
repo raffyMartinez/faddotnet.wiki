@@ -129,11 +129,11 @@ The major grids touched by the yellow selection become selected and become trans
 |17|Minor grid color|Double click to change color of minor grid lines|
 |18|Apply formatting|Click to apply formatting|
 
-9. Fit the grid to the window
+9. Fit the grid to the window\
 If you want to fit the entire grid map to the window, click on the encircled button.
 
 
-10. Turn off other layers to reducing clutter
+10. Turn off other layers to reducing clutter\
 Turn off other layers to reduce clutter in the map.
 
 11. Sometines, the Grid25 features will obscure other important features of your map. Consider this example. This map has a point layer showing the urban area of coastal LGUs. Parts of the labels of the LGUs are hidden behind the gridlines  making the labels hard to read.\
