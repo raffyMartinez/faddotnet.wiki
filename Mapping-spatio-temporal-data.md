@@ -92,6 +92,7 @@ Next, select 4 closest points that define a grid polygon. As our example below s
 
 7. Finally for this step, click on the Grid button (9). A grid or mesh should show up in our map.\
 ![st mapping mesh](https://user-images.githubusercontent.com/32430299/53322200-a7927300-3915-11e9-98a6-97fa455e0a60.jpg).
+
 Using the layers window, turn off the display of the grid points layer by not checking on its box.\
 ![st mapping hide data points layer](https://user-images.githubusercontent.com/32430299/53322345-166fcc00-3916-11e9-9c66-5c9ef54ea9b0.jpg)
 
