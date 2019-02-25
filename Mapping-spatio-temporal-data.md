@@ -14,3 +14,6 @@ Open a map window by clicking on the map button in the toolbar.\
 
 Open the spatio-temporal mapping tool using the menu item shown.\
 ![st mapping menu](https://user-images.githubusercontent.com/32430299/53317678-8a56a800-3907-11e9-8169-3eb051defa4a.jpg)
+
+The Spatio-Temporal Mapping form will open.\
+![st mapping form tab1](https://user-images.githubusercontent.com/32430299/53317781-f9340100-3907-11e9-880d-44da1679c443.jpg)
