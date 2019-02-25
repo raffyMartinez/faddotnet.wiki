@@ -19,6 +19,7 @@ The Spatio-Temporal Mapping form will open.\
 ![st mapping form tab1](https://user-images.githubusercontent.com/32430299/53318051-d6561c80-3908-11e9-83fb-fa8ace525170.jpg)
 
 The start tab contain the following parts
+
 |Number|Part|Use|
 |---|---|---|
 |1|Open file button|Use to open an excel file that contains spatio-temporal data for mapping|
