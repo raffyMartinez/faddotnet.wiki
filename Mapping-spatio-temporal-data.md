@@ -105,9 +105,11 @@ The mapping tab has the following parts.
 
 |Number|Name|Use|
 |---|---|---|
-|1|List of time periods|The list contain the time periods in our data that will be available for mapping|
+|1|List of time periods|The list contain the time periods in our data that will be available for mapping.\
+An item is upon clicking|
 |2|Map item up|Maps the next item up from the currently selected time period|
 |3|Map item down|Maps the next item down from the currently selected time period|
 |4|Legend and summary|Shows the categories on the map, count of points in a category and percent|
 |5|Graph|Shows how the categories contribute to 100 percent.|
+|6|Export time series to file|Categorizes all the items in the list (1) and exports the result as a text file|
 
