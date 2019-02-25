@@ -33,3 +33,17 @@ The start tab contain the following parts
 |9|Coordinate select|Select the other coordinate column|
 |10|First data column select|Select the first data column |
 |11|Last data column select|Select the last data column|
+
+#### Loading the data
+1. Select an excel file by clicking on button 1.
+2. List the worksheets in the excel file by clicking on button 4.
+3. Select in the list (5) the worksheet containing the data.
+4. Read the contents of the selected worksheet by clicking on button 6.
+5. If the data was successfully read, the number of datapoints will be be shown in 7.
+6. Select the coordinate pairs in 8 and 9
+7. Select the range of temporal data to use in 10 and 11
+
+By this time, the form should look like our next example
+![st mapping form tab1 filed](https://user-images.githubusercontent.com/32430299/53319126-98f38e00-390c-11e9-9e07-27fe07eb1167.jpg)
+
+#### Categorizing the data
