@@ -64,9 +64,10 @@ Open the Categories tab. This tab has the following parts.\
 
 #### Categorizing the data
 
-When we categorize, we examine the data defined by our starting and ending time period which in our example,\
-![st mapping data time period](https://user-images.githubusercontent.com/32430299/53320609-16210200-3911-11e9-8de8-f82beba5363f.jpg)\
-is September 1997 to December 2015.
+When we categorize, we examine the data defined by our starting and ending time period which in our example is September 1997 to December 2015.\
+![st mapping data time period](https://user-images.githubusercontent.com/32430299/53320609-16210200-3911-11e9-8de8-f82beba5363f.jpg)
+
+Using Jenk's - Fisher algorithm, we categorize our data into groups. The algorithm strives to make a group whose values do not differ from each other. As mentioned in this [article about the algorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization), Jenks-Fisher "seeks to reduce the variance within classes and maximize the variance between classes".
 
 1. Select the color scheme (1) to tell apart one category from another. The encircled scheme is recommended\
 ![st mapping select color scheme](https://user-images.githubusercontent.com/32430299/53320072-7020c800-390f-11e9-8ef4-85e591759dd5.jpg)
