@@ -101,8 +101,13 @@ Using the layers window, turn off the display of the grid points layer by not ch
 ### Mapping
 The mapping tab has the following parts.
 
+![st mapping mapping tab](https://user-images.githubusercontent.com/32430299/53322883-acf0bd00-3917-11e9-8395-1ccae3d7471f.jpg)
+
 |Number|Name|Use|
 |---|---|---|
-|1|||
-
+|1|List of time periods|The list contain the time periods in our data that will be available for mapping|
+|2|Map item up|Maps the next item up from the currently selected time period|
+|3|Map item down|Maps the next item down from the currently selected time period|
+|4|Legend and summary|Shows the categories on the map, count of points in a category and percent|
+|5|Graph|Shows how the categories contribute to 100 percent.|
 
