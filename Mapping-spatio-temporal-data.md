@@ -4,6 +4,13 @@ Understanding spatio-temporal dynamics of a fishing ground can help us better ma
 Before using the tool, it is necessary to first format the data using Microsoft Excel so that it becomes usable by FAD3. Refer to the example below as a guide\
 ![st mapping format exce](https://user-images.githubusercontent.com/32430299/53316979-d0f6d300-3904-11e9-815a-723f8b52771f.jpg)
 
-As seen in our example, the first 2 columns contain the coordinates of our data. It does not matter whether or not column A contains longitude instead of latitude. Starting from the third column are the temporal values. So in column C, we have values for Sept-1997, column D contains values for Oct-1997 and so on. This time it is important that our values are arranged from earliest to the latest. So column C must have the earliest time period and the last column to the right must have the latest time period.
+As seen in our example, the first 2 columns contain the coordinates or spatial component of our data. It does not matter whether or not column A contains longitude instead of latitude. Starting from the third column are the temporal values. So in column C, we have values for Sept-1997, column D contains values for Oct-1997 and so on. This time it is important that our values are arranged from earliest to the latest. So column C must have the earliest time period and the last column to the right must have the latest time period.
 
 Save the data as an xslx file type. FAD3 will not be able to work using the earlier xls version.
+
+### Using spatio-temporal data
+Open a map window by clicking on the map button in the toolbar.\
+![mapping button](https://user-images.githubusercontent.com/32430299/52891422-ea41a600-31c5-11e9-8ea6-d539889f12c5.jpg)
+
+Open the spatio-temporal mapping tool using the menu item shown.\
+![st mapping menu](https://user-images.githubusercontent.com/32430299/53317678-8a56a800-3907-11e9-8169-3eb051defa4a.jpg)
