@@ -16,4 +16,19 @@ Open the spatio-temporal mapping tool using the menu item shown.\
 ![st mapping menu](https://user-images.githubusercontent.com/32430299/53317678-8a56a800-3907-11e9-8169-3eb051defa4a.jpg)
 
 The Spatio-Temporal Mapping form will open.\
-![st mapping form tab1](https://user-images.githubusercontent.com/32430299/53317781-f9340100-3907-11e9-880d-44da1679c443.jpg)
+![st mapping form tab1](https://user-images.githubusercontent.com/32430299/53318051-d6561c80-3908-11e9-83fb-fa8ace525170.jpg)
+
+The start tab contain the following parts
+|Number|Part|Use|
+|---|---|---|
+|1|Open file button|Use to open an excel file that contains spatio-temporal data for mapping|
+|2|File name|Contains the file name of the spatio-temporal excel data file|
+|3|Data contains headers checkbox|Check if the data contain headers|
+|4|Read workbook button|Click to list the worksheets in the excel file|
+|5|List of worksheets in the file||
+|6|Read sheet button|Click to read the data in the selected sheet|
+|7|Data row count|The number of data points in the file|
+|8|Coordinate select|Select what column to use for longitude/latitude|
+|9|Coordinate select|Select the other coordinate column|
+|10|First data column select|Select the first data column |
+|11|Last data column select|Select the last data column|
