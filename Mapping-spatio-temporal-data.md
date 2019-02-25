@@ -47,3 +47,11 @@ By this time, the form should look like our next example
 ![st mapping form tab1 filed](https://user-images.githubusercontent.com/32430299/53319126-98f38e00-390c-11e9-9e07-27fe07eb1167.jpg)
 
 #### Categorizing the data
+Open the Categories tab. This tab has the following parts.\
+![st mapping form tab2](https://user-images.githubusercontent.com/32430299/53319489-9fced080-390d-11e9-9a6b-736693d0484b.jpg)
+
+|Number|Name|Use|
+|---|---|---|
+|1|Select color scheme|Select the scheme that will determine the colors of the categories|
+|2|Number of categories|Provide number of categories. Default is 5|
+|3|Categorize button|Categorize data using [Jenk's - Fisher algrorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization)|
