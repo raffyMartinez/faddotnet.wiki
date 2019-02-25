@@ -67,7 +67,7 @@ Open the Categories tab. This tab has the following parts.\
 When we categorize, we examine the data defined by our starting and ending time period which in our example is September 1997 to December 2015.\
 ![st mapping data time period](https://user-images.githubusercontent.com/32430299/53320609-16210200-3911-11e9-8de8-f82beba5363f.jpg)
 
-Using Jenk's - Fisher algorithm, we categorize our data into groups. The algorithm strives to make a group whose values do not differ from each other. As mentioned in this [article about the algorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization), Jenks-Fisher "seeks to reduce the variance within classes and maximize the variance between classes".
+Using Jenk's - Fisher algorithm, we categorize our data into groups. The algorithm strives to make a group whose difference of values from each other is minimized. As mentioned in this [article about the algorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization), Jenks-Fisher "seeks to reduce the variance within classes and maximize the variance between classes".
 
 1. Select the color scheme (1) to tell apart one category from another. The encircled scheme is recommended\
 ![st mapping select color scheme](https://user-images.githubusercontent.com/32430299/53320072-7020c800-390f-11e9-8ef4-85e591759dd5.jpg)
@@ -79,6 +79,22 @@ Using Jenk's - Fisher algorithm, we categorize our data into groups. The algorit
 4. A successful categorization of the data will have a result similar to our next example.\
 ![st mapping categorization result](https://user-images.githubusercontent.com/32430299/53320231-0359fd80-3910-11e9-9eea-1929df388720.jpg)
 
-Notice how the colors assigned to the category is related to the selected scheme. The categories identified contain a range. For example, our first category starts from 0.01092 and ends at 0.32247. There 
+Each category has a color assigned to it. The result also shows the range of values that belong to each category as well as the number of values included.
+
+5. Show the data points on the map by clicking on the data points button. Our map window should now look like our next example.\
+![st mapping data points](https://user-images.githubusercontent.com/32430299/53321647-048d2980-3914-11e9-8eee-c159ea768cb6.jpg)
+
+6. Our next step is to select 4 points in the map which will determine the shape of a single grid. Click on the select tool in the mapping toolbar.\
+![selection tool map](https://user-images.githubusercontent.com/32430299/53321822-78c7cd00-3914-11e9-9a1e-c2c42ee0f853.jpg)
+Next, select 4 closest points that define a grid polygon. As our example below shows, we selected the four points in the map (encircled in blue).\
+![st mapping select 4 points](https://user-images.githubusercontent.com/32430299/53321986-fb508c80-3914-11e9-9bd7-8d7751855fc9.jpg)
+
+
+### Mapping
+The mapping tab has the following parts.
+
+|Number|Name|Use|
+|---|---|---|
+|1|||
 
 
