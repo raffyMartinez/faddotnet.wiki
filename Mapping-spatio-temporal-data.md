@@ -81,13 +81,20 @@ Using Jenk's - Fisher algorithm, we categorize our data into groups. The algorit
 
 Each category has a color assigned to it. The result also shows the range of values that belong to each category as well as the number of values included.
 
-5. Show the data points on the map by clicking on the data points button. Our map window should now look like our next example.\
+5. Show the data points on the map by clicking on the data points button (8). Our map window should now look like our next example.\
 ![st mapping data points](https://user-images.githubusercontent.com/32430299/53321647-048d2980-3914-11e9-8eee-c159ea768cb6.jpg)
 
 6. Our next step is to select 4 points in the map which will determine the shape of a single grid. Click on the select tool in the mapping toolbar.\
 ![selection tool map](https://user-images.githubusercontent.com/32430299/53321822-78c7cd00-3914-11e9-9a1e-c2c42ee0f853.jpg)
+
 Next, select 4 closest points that define a grid polygon. As our example below shows, we selected the four points in the map (encircled in blue).\
 ![st mapping select 4 points](https://user-images.githubusercontent.com/32430299/53321986-fb508c80-3914-11e9-9bd7-8d7751855fc9.jpg)
+
+7. Finally for this step, click on the Grid button (9). A grid or mesh should show up in our map.\
+![st mapping mesh](https://user-images.githubusercontent.com/32430299/53322200-a7927300-3915-11e9-98a6-97fa455e0a60.jpg).
+Using the layers window, turn off the display of the grid points layer by not checking on its box.\
+![st mapping hide data points layer](https://user-images.githubusercontent.com/32430299/53322345-166fcc00-3916-11e9-9c66-5c9ef54ea9b0.jpg)
+
 
 
 ### Mapping
