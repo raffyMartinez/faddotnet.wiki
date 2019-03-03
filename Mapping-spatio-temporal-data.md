@@ -35,9 +35,18 @@ Let us now specify the time period of the data we want to download. As an exampl
 Do the same for the latitude and longitude values.  Be aware where the maximum and minimum values are located\
 ![erddap lat lon max min](https://user-images.githubusercontent.com/32430299/53692978-efad0c00-3dd3-11e9-9355-9ce0eee0d8ad.jpg)
 
-Our next example will show the latitude and longitude values for Visayan Sea already inputted.\
-![erddap visayan sea lon lat](https://user-images.githubusercontent.com/32430299/53693008-65b17300-3dd4-11e9-8200-61e0212ad6c5.jpg)
+We already saw that our download interface has three columns - start, stride, and stop. Stride is a value that allows us to skip downloading some rows. If we have a stride value of 1 then we will be downloading all the values that fit within our start and stop values. If we enter 2 for our stride, then we will download one row and skip the next row.
 
+Our next example will show the latitude and longitude values for Visayan Sea already inputted.\
+![erddap visayan sea lon lat](https://user-images.githubusercontent.com/32430299/53693030-d6f12600-3dd4-11e9-9654-3ace59442727.jpg)
+
+We have to specify the type of file to download by selecting one of the values in the dropdown\
+![erddap types of download](https://user-images.githubusercontent.com/32430299/53693102-56cbc000-3dd6-11e9-8e5e-944a5bb1c812.jpg)
+
+If you want to use the data you will download in FAD, then the best data type to use is csvp. You can also use csv. Do not use csv0 because the data that you will download won't have column headers.\
+![erddap specify file type](https://user-images.githubusercontent.com/32430299/53693138-f25d3080-3dd6-11e9-9a66-2eb8897c5d7d.jpg)
+
+If we are satisfied with the values we have entered, then we can download the data by clicking on the Submit button. 
 
 ### Using spatio-temporal data
 Open a map window by clicking on the map button in the toolbar.\
