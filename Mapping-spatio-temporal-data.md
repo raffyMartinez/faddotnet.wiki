@@ -103,8 +103,8 @@ Open the Categories tab. This tab has the following parts.\
 |10|Grid button|Click to create a mesh or grid from the data points|
 
 #### Categorizing the data
-When we categorize, we examine the data defined by our starting and ending time period which in our example is September 1997 to December 2015.\
-![st mapping data time period](https://user-images.githubusercontent.com/32430299/53320609-16210200-3911-11e9-8de8-f82beba5363f.jpg)
+When we categorize, we examine the data defined by our starting and ending time period which in our example is Januart 2018 to December 2018.\
+![st mapping data time period](https://user-images.githubusercontent.com/32430299/53694606-2bec6680-3dec-11e9-83a4-822d2b9cbd45.jpg)
 
 ##### Jenk's-Fisher's Algorithm
 Using Jenk's - Fisher algorithm, we categorize our data into groups. The algorithm strives to make a group whose difference of values from each other is minimized. As mentioned in this [article about the algorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization), Jenks-Fisher "seeks to reduce the variance within classes and maximize the variance between classes".
