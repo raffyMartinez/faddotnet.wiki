@@ -1,12 +1,29 @@
 Understanding spatio-temporal dynamics of a fishing ground can help us better manage fishery resources. FAD3 has a tool that helps in visualization of how spatial data like chlorophyll and sea surface temperature behaves over time. 
 
-### Formatting the data
-Before using the tool, it is necessary to first format the data using Microsoft Excel so that it becomes usable by FAD3. Refer to the example below as a guide\
-![st mapping format exce](https://user-images.githubusercontent.com/32430299/53316979-d0f6d300-3904-11e9-815a-723f8b52771f.jpg)
+### Getting the data
+There are websites that allow anyone to download spatio-temporal data. However, a lot of these sites uses different approaches in how the data is accessed. Fortunately, NOAA, or the National Oceanic and Atmospheric Administration of the United States created the [ERDDAP website](https://coastwatch.pfeg.noaa.gov/erddap/index.html) which serves as a middleman between data servers and us, users. ERDDAP understands the different protocols these data servers use. In turn, ERDDAP gives us a simple to use interface to download the data.
 
-As seen in our example, the first 2 columns contain the coordinates or spatial component of our data. It does not matter whether or not column A contains longitude instead of latitude. Starting from the third column are the temporal values. So in column C, we have values for Sept-1997, column D contains values for Oct-1997 and so on. This time it is important that our values are arranged from earliest to the latest. So column C must have the earliest time period and the last column to the right must have the latest time period.
+More importantly, ERDDAP allows computer to computer communication. Webpages are used by humans to view content hosted by websites. A computer program such as FAD3 cannot directly use data inside webpages. However, another protocol called RESTful web service allows computer programs to talk directly to websites such as ERDDAP. Using the RESTful protocol, the computer can access the data on a webserver which could be hosted on another continent as if it is just a computer found in your local network.
 
-Save the data as an xslx file type. FAD3 will not be able to work using the earlier xls version.
+### Getting the data manually
+FAD3 will be using the RESTful protocol to directly download oceanographic data hosted on webservers. But it will be useful to be able to do this manually. In our sample exercise, we will download scientific quality chlorophyll a data using ERDDAP.
+
+Before we can download data, we must supply 3 important pieces of information:
+1. Location - we must supply the extent of the data. Usually we have to give the maximum and minimum latitude and longitudes that enclose the area we are interested in.
+2. Time - we supply a time start and a time end for the data that we want to download. For example we may want to get data starting from January 1, 2018 and ending on the present date.
+3. Data - we supply the data that we want to get. Examples of available data include chlorophyll a, sea surface temperature, and hotspots where coral bleaching may happen.
+
+#### Downloading the data
+1. Navigate to the [ERDDAP homepage](https://coastwatch.pfeg.noaa.gov/erddap/index.html).
+2. Use the search tool and input "chlorophyll science quality" to get a listing of possible downloads.\
+![erddap home page](https://user-images.githubusercontent.com/32430299/53692498-064f6500-3dcc-11e9-9c8b-c1a26bc605b5.jpg)
+
+3. Although the results are not all science quality, the listing at the top usually contain the most relevant result.\
+![erddap search results](https://user-images.githubusercontent.com/32430299/53692518-7f4ebc80-3dcc-11e9-91c6-f205968f0d8f.jpg)
+4. Looking at the first three rows of the results, we can see that we can download daily, weekly, and monthly composite chlorophyll data. 
+5. We will download monthly composite data so we will click on the data link as shown in our example.\
+![erddap search results download link encirlced](https://user-images.githubusercontent.com/32430299/53692573-495e0800-3dcd-11e9-8c0d-c3a538ababb1.jpg)
+
 
 ### Using spatio-temporal data
 Open a map window by clicking on the map button in the toolbar.\
