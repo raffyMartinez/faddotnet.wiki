@@ -26,7 +26,7 @@ Before we can download data, we must supply 3 important pieces of information:
 5. We will download monthly composite data so we will click on the data link as shown in our next example.\
 ![erddap search results download link encirlced](https://user-images.githubusercontent.com/32430299/53692573-495e0800-3dcd-11e9-8c0d-c3a538ababb1.jpg)
 
-6. In our download page we see the title and a table with 3 columns (1,2,3) and 4 rows (5,6,7,8). We also see some sliders (encircled in blue) for adjusting the values of the parameters in our 4 rows.\
+6. In our download page we see the title and a table with 3 columns (1,2,3) and 4 rows (4,5,6,7). We also see some sliders (encircled in blue) for adjusting the values of the parameters in our 4 rows.\
 ![erddap download page](https://user-images.githubusercontent.com/32430299/53692847-af4c8e80-3dd1-11e9-8f94-a668c81aeb9e.jpg)
 
 Let us now specify the time period of the data we want to download. As an example we want to download data for the entire year of 2018 up to the present time. Move the slider (blue) until the date in the textbox (red) is the one we want. You can also type the value directly in the text box.
