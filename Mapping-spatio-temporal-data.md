@@ -103,8 +103,8 @@ Open the Categories tab. This tab has the following parts.\
 |10|Grid button|Click to create a mesh or grid from the data points|
 
 #### Categorizing the data
-When we categorize, we examine the data defined by our starting and ending time period which in our example is Januart 2018 to December 2018.\
-![st mapping data time period](https://user-images.githubusercontent.com/32430299/53694606-2bec6680-3dec-11e9-83a4-822d2b9cbd45.jpg)
+When we categorize, we examine the data defined by our starting and ending time period which in our example is January 2018 to December 2018.\
+![st mapping data time period](https://user-images.githubusercontent.com/32430299/53694631-7e2d8780-3dec-11e9-88a3-d0327c9e6d91.jpg)
 
 ##### Jenk's-Fisher's Algorithm
 Using Jenk's - Fisher algorithm, we categorize our data into groups. The algorithm strives to make a group whose difference of values from each other is minimized. As mentioned in this [article about the algorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization), Jenks-Fisher "seeks to reduce the variance within classes and maximize the variance between classes".
@@ -128,13 +128,13 @@ Using Jenk's - Fisher algorithm, we categorize our data into groups. The algorit
 Each category has a color assigned to it. The result also shows the range of values that belong to each category as well as the number of values included.
 
 5. Show the data points on the map by clicking on the data points button (8). Our map window should now look like our next example.\
-![st mapping data points](https://user-images.githubusercontent.com/32430299/53321647-048d2980-3914-11e9-8eee-c159ea768cb6.jpg)
+![st mapping data points](https://user-images.githubusercontent.com/32430299/53694729-f21c5f80-3ded-11e9-8121-9f0bb2a537df.jpg)
 
 6. Our next step is to select 4 points in the map which will determine the shape of a single grid. Click on the select tool in the mapping toolbar.\
-![selection tool map](https://user-images.githubusercontent.com/32430299/53321822-78c7cd00-3914-11e9-9a1e-c2c42ee0f853.jpg)
+![selection tool map](https://user-images.githubusercontent.com/32430299/53694742-2263fe00-3dee-11e9-8cca-a1e9c2dd27a4.jpg)
 
 Next, select 4 closest points that define a grid polygon. As our example below shows, we selected the four points in the map (encircled in blue).\
-![st mapping select 4 points](https://user-images.githubusercontent.com/32430299/53321986-fb508c80-3914-11e9-9bd7-8d7751855fc9.jpg)
+![st mapping select 4 points](https://user-images.githubusercontent.com/32430299/53694736-0b251080-3dee-11e9-925b-979ff8497a90.jpg)
 
 7. Finally for this step, click on the Grid button (9). A grid or mesh should show up in our map.\
 ![st mapping mesh](https://user-images.githubusercontent.com/32430299/53322200-a7927300-3915-11e9-98a6-97fa455e0a60.jpg).
