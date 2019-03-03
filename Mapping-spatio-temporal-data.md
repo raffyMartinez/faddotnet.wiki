@@ -15,13 +15,15 @@ Before we can download data, we must supply 3 important pieces of information:
 
 #### Downloading the data
 1. Navigate to the [ERDDAP homepage](https://coastwatch.pfeg.noaa.gov/erddap/index.html).
-2. Use the search tool and input "chlorophyll science quality" to get a listing of possible downloads.\
-![erddap home page](https://user-images.githubusercontent.com/32430299/53692498-064f6500-3dcc-11e9-9c8b-c1a26bc605b5.jpg)
+2. Use the search tool (encircled) and input "chlorophyll science quality" to get a listing of possible downloads.\
+![erddap home page](https://user-images.githubusercontent.com/32430299/53692594-ad80cc00-3dcd-11e9-8f30-324e4fce9cea.jpg)
 
 3. Although the results are not all science quality, the listing at the top usually contain the most relevant result.\
 ![erddap search results](https://user-images.githubusercontent.com/32430299/53692518-7f4ebc80-3dcc-11e9-91c6-f205968f0d8f.jpg)
+
 4. Looking at the first three rows of the results, we can see that we can download daily, weekly, and monthly composite chlorophyll data. 
-5. We will download monthly composite data so we will click on the data link as shown in our example.\
+
+5. We will download monthly composite data so we will click on the data link as shown in our next example.\
 ![erddap search results download link encirlced](https://user-images.githubusercontent.com/32430299/53692573-495e0800-3dcd-11e9-8c0d-c3a538ababb1.jpg)
 
 
