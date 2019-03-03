@@ -87,27 +87,34 @@ By this time, the form should look like our next example\
 
 ### Categories
 Open the Categories tab. This tab has the following parts.\
-![st mapping form tab2](https://user-images.githubusercontent.com/32430299/53319489-9fced080-390d-11e9-9a6b-736693d0484b.jpg)
+![st mapping form tab2](https://user-images.githubusercontent.com/32430299/53694463-6c4ae500-3dea-11e9-821a-ce0b825c2ad9.jpg)
 
 |Number|Name|Use|
 |---|---|---|
 |1|Select color scheme|Select the scheme that will determine the colors of the categories|
-|2|Number of categories|Provide number of categories. Default is 5|
-|3|Categorize button|Categorize data using [Jenk's - Fisher algrorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization)|
-|4|Categorization result|The categories, with assigned color, number of data points in the category will be listed here|
-|5|Number of values|Number of values categorized|
-|6|Minimum|Data minima categorized|
-|7|Maximum|Data maxima categorized|
-|8|Data points button|Click to show the data points or spatial component of the data|
-|9|Grid button|Click to create a mesh or grid from the data points|
+|2|Classification scheme|Select scheme to classify the data for mapping|
+|3|Number of categories|Provide number of categories. Default is 5|
+|4|Categorize button|Categorize data using the selected scheme. Default is [Jenk's - Fisher algrorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization)|
+|5|Categorization result|The categories, with assigned color, number of data points in the category will be listed here|
+|6|Number of values|Number of values categorized|
+|7|Minimum|Data minima categorized|
+|8|Maximum|Data maxima categorized|
+|9|Data points button|Click to show the data points or spatial component of the data|
+|10|Grid button|Click to create a mesh or grid from the data points|
 
 #### Categorizing the data
-
 When we categorize, we examine the data defined by our starting and ending time period which in our example is September 1997 to December 2015.\
 ![st mapping data time period](https://user-images.githubusercontent.com/32430299/53320609-16210200-3911-11e9-8de8-f82beba5363f.jpg)
 
+##### Jenk's-Fisher's Algorithm
 Using Jenk's - Fisher algorithm, we categorize our data into groups. The algorithm strives to make a group whose difference of values from each other is minimized. As mentioned in this [article about the algorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization), Jenks-Fisher "seeks to reduce the variance within classes and maximize the variance between classes".
 
+##### Equal interval
+
+##### User defined interval
+
+
+#### Steps to categorize data
 1. Select the color scheme (1) to tell apart one category from another. The encircled scheme is recommended\
 ![st mapping select color scheme](https://user-images.githubusercontent.com/32430299/53320072-7020c800-390f-11e9-8ef4-85e591759dd5.jpg)
 
