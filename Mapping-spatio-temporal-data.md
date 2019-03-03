@@ -57,7 +57,7 @@ Open the spatio-temporal mapping tool using the menu item shown.\
 ![st mapping menu](https://user-images.githubusercontent.com/32430299/53317678-8a56a800-3907-11e9-8169-3eb051defa4a.jpg)
 
 The Spatio-Temporal Mapping form will open.\
-![st mapping form tab1](https://user-images.githubusercontent.com/32430299/53318051-d6561c80-3908-11e9-83fb-fa8ace525170.jpg)
+![st mapping form tab1](https://user-images.githubusercontent.com/32430299/53694152-8df59d80-3de5-11e9-9fd4-c1da01a3cb9d.jpg)
 
 The start tab contain the following parts
 
