@@ -6,7 +6,7 @@ There are websites that allow anyone to download spatio-temporal data. However, 
 More importantly, ERDDAP allows computer to computer communication. Webpages are used by humans to view content hosted by websites. A computer program such as FAD3 cannot directly use data inside webpages. However, another protocol called RESTful web service allows computer programs to talk directly to websites such as ERDDAP. Using the RESTful protocol, the computer can access the data on a webserver which could be hosted on another continent as if it is just a computer found in your local network.
 
 ### Getting the data manually
-FAD3 will be using the RESTful protocol to directly download oceanographic data hosted on webservers. But it will be useful to be able to do this manually. In our sample exercise, we will download scientific quality chlorophyll a data using ERDDAP.
+FAD3 will be using the RESTful protocol to directly download oceanographic data hosted on webservers. But it will be useful know how to download the data manually. In our sample exercise, we will download scientific quality chlorophyll a data using ERDDAP.
 
 Before we can download data, we must supply 3 important pieces of information:
 1. Location - we must supply the extent of the data. Usually we have to give the maximum and minimum latitude and longitudes that enclose the area we are interested in.
@@ -25,6 +25,18 @@ Before we can download data, we must supply 3 important pieces of information:
 
 5. We will download monthly composite data so we will click on the data link as shown in our next example.\
 ![erddap search results download link encirlced](https://user-images.githubusercontent.com/32430299/53692573-495e0800-3dcd-11e9-8c0d-c3a538ababb1.jpg)
+
+6. In our download page we see the title and a table with 3 columns (1,2,3) and 4 rows (5,6,7,8). We also see some sliders (encircled in blue) for adjusting the values of the parameters in our 4 rows.\
+![erddap download page](https://user-images.githubusercontent.com/32430299/53692847-af4c8e80-3dd1-11e9-8f94-a668c81aeb9e.jpg)
+
+Let us now specify the time period of the data we want to download. As an example we want to download data for the entire year of 2018 up to the present time. Move the slider (blue) until the date in the textbox (red) is the one we want. You can also type the value directly in the text box.
+![erddap input time slider](https://user-images.githubusercontent.com/32430299/53692931-20407600-3dd3-11e9-902f-410900d8b718.jpg)
+
+Do the same for the latitude and longitude values.  Be aware where the maximum and minimum values are located\
+![erddap lat lon max min](https://user-images.githubusercontent.com/32430299/53692978-efad0c00-3dd3-11e9-9355-9ce0eee0d8ad.jpg)
+
+Our next example will show the latitude and longitude values for Visayan Sea already inputted.\
+![erddap visayan sea lon lat](https://user-images.githubusercontent.com/32430299/53693008-65b17300-3dd4-11e9-8200-61e0212ad6c5.jpg)
 
 
 ### Using spatio-temporal data
