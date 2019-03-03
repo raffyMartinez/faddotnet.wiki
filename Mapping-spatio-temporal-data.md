@@ -134,15 +134,16 @@ Each category has a color assigned to it. The result also shows the range of val
 ![selection tool map](https://user-images.githubusercontent.com/32430299/53694742-2263fe00-3dee-11e9-8cca-a1e9c2dd27a4.jpg)
 
 Next, select 4 closest points that define a grid polygon. As our example below shows, we selected the four points in the map (encircled in blue).\
-![st mapping select 4 points](https://user-images.githubusercontent.com/32430299/53694736-0b251080-3dee-11e9-925b-979ff8497a90.jpg)
+![st mapping select 4 points](https://user-images.githubusercontent.com/32430299/53694765-65be6c80-3dee-11e9-8f92-0f4425960f49.jpg)
 
 7. Finally for this step, click on the Grid button (9). A grid or mesh should show up in our map.\
-![st mapping mesh](https://user-images.githubusercontent.com/32430299/53322200-a7927300-3915-11e9-98a6-97fa455e0a60.jpg).
+![st mapping mesh with points](https://user-images.githubusercontent.com/32430299/53694840-25132300-3def-11e9-98c7-de881870979f.jpg)
 
 Using the layers window, turn off the display of the grid points layer by not checking on its box.\
 ![st mapping hide data points layer](https://user-images.githubusercontent.com/32430299/53322345-166fcc00-3916-11e9-9c66-5c9ef54ea9b0.jpg)
 
-
+Our map, without the data points, should now look like this\
+![st mapping mesh](https://user-images.githubusercontent.com/32430299/53694804-b1711600-3dee-11e9-95a2-db72a2b79bd3.jpg)
 
 ### Mapping
 The mapping tab has the following parts.
