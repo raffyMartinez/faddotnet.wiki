@@ -57,35 +57,34 @@ Open the spatio-temporal mapping tool using the menu item shown.\
 ![st mapping menu](https://user-images.githubusercontent.com/32430299/53317678-8a56a800-3907-11e9-8169-3eb051defa4a.jpg)
 
 The Spatio-Temporal Mapping form will open.\
-![st mapping form tab1](https://user-images.githubusercontent.com/32430299/53694152-8df59d80-3de5-11e9-9fd4-c1da01a3cb9d.jpg)
+![st mapping form tab1](https://user-images.githubusercontent.com/32430299/53694253-19bbf980-3de7-11e9-8707-1e0d6c02e0d8.jpg)
 
 The start tab contain the following parts
 
 |Number|Part|Use|
 |---|---|---|
-|1|Open file button|Use to open an excel file that contains spatio-temporal data for mapping|
-|2|File name|Contains the file name of the spatio-temporal excel data file|
-|3|Data contains headers checkbox|Check if the data contain headers|
-|4|Read workbook button|Click to list the worksheets in the excel file|
-|5|List of worksheets in the file||
-|6|Read sheet button|Click to read the data in the selected sheet|
+|1|Open file button|Use to open the data file that contains spatio-temporal data for mapping|
+|2|File name|Contains the file name of the spatio-temporal data file|
+|3|Select column name for longitude values|Select from the list the column for longitude|
+|4|Select column name for latitude values|Select from the list the column for latitude|
+|5|Select column name for temporal values|Select from the list the column for temporal values|
+|6|Select column name for value to be mapped|Select from the list the name of the data to be mapped|
 |7|Data row count|The number of data points in the file|
-|8|Coordinate select|Select what column to use for longitude/latitude|
-|9|Coordinate select|Select the other coordinate column|
-|10|First data column select|Select the first data column |
-|11|Last data column select|Select the last data column|
+|8|Start time period|Select time period to start|
+|9|End time period|Select time period to end|
+|10|Inland points|Number of points that are inland|
 
 #### Loading the data
-1. Select an excel file by clicking on button 1.
+1. Select the data file by clicking on button 1.
 2. List the worksheets in the excel file by clicking on button 4.
-3. Select in the list (5) the worksheet containing the data.
-4. Read the contents of the selected worksheet by clicking on button 6.
-5. If the data was successfully read, the number of datapoints will be be shown in 7.
-6. Select the coordinate pairs in 8 and 9
-7. Select the range of temporal data to use in 10 and 11
+3. In the longitude column dropdown list, select the name for longitude data.
+4. Select latitude, temporal and values column using their respective dropdown lists.
+5. Click on the Read file button.
+6. When the file is successfully read, the status indicator will say "Finished reading data"
+7. Provide start and end time periods for mapping.
 
-By this time, the form should look like our next example
-![st mapping form tab1 filed](https://user-images.githubusercontent.com/32430299/53319126-98f38e00-390c-11e9-9e07-27fe07eb1167.jpg)
+By this time, the form should look like our next example\
+![st mapping form tab1 filed](https://user-images.githubusercontent.com/32430299/53694321-1117f300-3de8-11e9-8412-fc387a747fc7.jpg)
 
 ### Categories
 Open the Categories tab. This tab has the following parts.\
