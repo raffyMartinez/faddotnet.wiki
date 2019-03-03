@@ -76,12 +76,11 @@ The start tab contain the following parts
 
 #### Loading the data
 1. Select the data file by clicking on button 1.
-2. List the worksheets in the excel file by clicking on button 4.
-3. In the longitude column dropdown list, select the name for longitude data.
-4. Select latitude, temporal and values column using their respective dropdown lists.
-5. Click on the Read file button.
-6. When the file is successfully read, the status indicator will say "Finished reading data"
-7. Provide start and end time periods for mapping.
+2. In the longitude column dropdown list, select the name for longitude data.
+3. Select latitude, temporal and values column using their respective dropdown lists.
+4. Click on the Read file button.
+5. When the file is successfully read, the status indicator will say "Finished reading data"
+6. Provide start and end time periods for mapping.
 
 By this time, the form should look like our next example\
 ![st mapping form tab1 filed](https://user-images.githubusercontent.com/32430299/53694321-1117f300-3de8-11e9-8412-fc387a747fc7.jpg)
