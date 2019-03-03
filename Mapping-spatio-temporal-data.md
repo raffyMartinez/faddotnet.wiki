@@ -3,7 +3,7 @@ Understanding spatio-temporal dynamics of a fishing ground can help us better ma
 ### Getting the data
 There are websites that allow anyone to download spatio-temporal data. However, a lot of these sites uses different approaches in how the data is accessed. Fortunately, NOAA, or the National Oceanic and Atmospheric Administration of the United States created the [ERDDAP website](https://coastwatch.pfeg.noaa.gov/erddap/index.html) which serves as a middleman between data servers and us, users. ERDDAP understands the different protocols these data servers use. In turn, ERDDAP gives us a simple to use interface to download the data.
 
-More importantly, ERDDAP allows computer to computer communication. Webpages are used by humans to view content hosted by websites. A computer program such as FAD3 cannot directly use data inside webpages. However, another protocol called RESTful web service allows computer programs to talk directly to websites such as ERDDAP. Using the RESTful protocol, the computer can access the data on a webserver which could be hosted on another continent as if it is just a computer found in your local network.
+More importantly, ERDDAP allows computer to computer communication. Webpages are used by humans to view content hosted by websites. A computer program such as FAD3 cannot directly use data inside webpages. However, another protocol called RESTful web service allows computer programs to talk directly to servers such as ERDDAP. Using the RESTful protocol, the computer can access the data on a webserver which could be hosted on another continent as if it is just a computer found in your local network.
 
 ### Getting the data manually
 FAD3 will be using the RESTful protocol to directly download oceanographic data hosted on webservers. But it will be useful know how to download the data manually. In our sample exercise, we will download scientific quality chlorophyll a data using ERDDAP.
@@ -46,7 +46,8 @@ We have to specify the type of file to download by selecting one of the values i
 If you want to use the data you will download in FAD, then the best data type to use is csvp. You can also use csv. Do not use csv0 because the data that you will download won't have column headers.\
 ![erddap specify file type](https://user-images.githubusercontent.com/32430299/53693138-f25d3080-3dd6-11e9-9a66-2eb8897c5d7d.jpg)
 
-If we are satisfied with the values we have entered, then we can download the data by clicking on the Submit button. 
+If we are satisfied with the values we have entered, then we can download the data by clicking on the Submit button (encircled in red). After a shortwhile, you will be asked what to do with the data you just finished downloading.\
+![erddap downloaded data](https://user-images.githubusercontent.com/32430299/53693242-a0b5a580-3dd8-11e9-8f7b-1296827b3cb7.jpg) 
 
 ### Using spatio-temporal data
 Open a map window by clicking on the map button in the toolbar.\
