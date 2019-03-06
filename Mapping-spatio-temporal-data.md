@@ -140,7 +140,7 @@ Next, select 4 closest points that define a grid polygon. As our example below s
 ![st mapping mesh with points](https://user-images.githubusercontent.com/32430299/53694840-25132300-3def-11e9-98c7-de881870979f.jpg)
 
 Using the layers window, turn off the display of the grid points layer by not checking on its box.\
-![st mapping hide data points layer](https://user-images.githubusercontent.com/32430299/53322345-166fcc00-3916-11e9-9c66-5c9ef54ea9b0.jpg)
+![st mapping hide data points layer](https://user-images.githubusercontent.com/32430299/53875951-b1685480-4040-11e9-860e-92d94e516b2c.jpg)
 
 Our map, without the data points, should now look like this\
 ![st mapping mesh](https://user-images.githubusercontent.com/32430299/53694804-b1711600-3dee-11e9-95a2-db72a2b79bd3.jpg)
