@@ -43,8 +43,8 @@ Our next example will show the latitude and longitude values for Visayan Sea alr
 We have to specify the type of file to download by selecting one of the values in the dropdown\
 ![erddap types of download](https://user-images.githubusercontent.com/32430299/53693102-56cbc000-3dd6-11e9-8e5e-944a5bb1c812.jpg)
 
-If you want to use the data you will download in FAD, then the best data type to use is csvp. You can also use csv. Do not use csv0 because the data that you will download won't have column headers.\
-![erddap specify file type](https://user-images.githubusercontent.com/32430299/53693138-f25d3080-3dd6-11e9-9a66-2eb8897c5d7d.jpg)
+If you want to use the data you will download in FAD, then the best data type to use is nccsv. NCCSV file types include an extensive metadata that describes the data that you will download. You can also use csvp or cvs. Do not use csv0 because the data that you will download won't have column headers.\
+![erddap specify file type](https://user-images.githubusercontent.com/32430299/53875240-102cce80-403f-11e9-965a-81175d18483b.jpg)
 
 If we are satisfied with the values we have entered, then we can download the data by clicking on the Submit button (encircled in red). After a shortwhile, you will be asked what to do with the data you just finished downloading.\
 ![erddap downloaded data](https://user-images.githubusercontent.com/32430299/53693242-a0b5a580-3dd8-11e9-8f7b-1296827b3cb7.jpg) 
