@@ -6,7 +6,7 @@ In our example below, we wanted to download the ISO 9115 metadata for AVHRR Path
 To proceed with downloading of gridded data using ERDDAP, first, we must have an open map window. Click on the button to open the map.\
 ![open map window button](https://user-images.githubusercontent.com/32430299/52891422-ea41a600-31c5-11e9-8ea6-d539889f12c5.jpg)
 
-The we use this menu item to open the download form.\
+Then we use this menu item to open the download form.\
 ![st download grid menu](https://user-images.githubusercontent.com/32430299/54005875-11bcda80-4196-11e9-9dce-7ac55cf2bcd5.jpg)
 
 The download data form will show up in your screen. The form has the following parts\
