@@ -14,7 +14,10 @@ The download data form will show up in your screen. The form has the following p
 
 |Number|Part name|function|
 |---|---|---|
-|1|Create download extent|Download extent defines that encloses the data you are interested in.|
+|1|Create download extent|Download extent defines that encloses the data you are interested in.To create an extent, we can:\
+ * Drag a selection box in the map across the the area we are interested in
+ * Use the extent of an existing layer
+ * Manually input the coordinates of an extent|
 |2|Extent coordinates|Coordinates of the extents are shown here|
 |3|Folder path|This shows the path to the folder where the metadata files are saved|
 |4|Locate folder button|Click on this button to locate the folder where the metadata xml files are saved|
