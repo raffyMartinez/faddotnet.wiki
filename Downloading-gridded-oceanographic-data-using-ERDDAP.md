@@ -55,11 +55,19 @@ The data that you will be able to downloaded from ERDDAP using FAD3 is only limi
 
 Aside from the title of the dataset, each metadata file is used by FAD3 to know the start and ending dates of the data, frequency of the data, and cell size of the grid. But that is not all what FAD3 knows about the dataset.
 
-To actually download a dataset, open the ERDDAP>griddap data access form by clicking on the encircled button.\
+To actually download a dataset, open the ERDDAP>griddap data access form by clicking on the encircled button. This example below shows that we have selected Global Chloropyll data by NOAA VIIRs.\
 ![st download erddap griddap access](https://user-images.githubusercontent.com/32430299/54011908-2ce81400-41af-11e9-92dd-4cfe9aba1cf9.jpg)
 
 This is the griddap data access form for downloading monthly composite, chlorophyll data.\
 ![st download erddap griddap form](https://user-images.githubusercontent.com/32430299/54012962-9cabce00-41b2-11e9-95e3-ef647d0b1a4b.jpg)
+
+What this form will do is:\
+* Get the geographical extent of the dataset
+* Get the start and end time period of the data
+* Get the vertical extent, if applicable 
+* Get the grid variables 
+
+
 
 
 
