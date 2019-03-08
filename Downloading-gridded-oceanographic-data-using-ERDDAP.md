@@ -39,7 +39,7 @@ The coordinates of the extent that you created will be listed as shown.\
 ![st download extent coordinates](https://user-images.githubusercontent.com/32430299/54009670-adeedd80-41a6-11e9-9ea3-986dc65fb9d2.jpg)
 
 ### Create a list of dataset for possible download
-As mentioned earlier, FAD3 uses the metadata xml files that you downloaded from ERDDAP as the basis for downloading data using ERDDAP. In other words, the only way FAD3 can download sea surface temperature (SST) using ERDDAP is to have the corresponding SST metadata xml file saved in your computer.
+As mentioned earlier, FAD3 uses the metadata xml files that you downloaded from ERDDAP as the basis for downloading data using ERDDAP. In other words, FAD3 can only download a dataset such as sea surface temperature (SST) if a copy of the corresponding SST metadata xml file is saved in your computer. Of course, you can download the data manually as described in [this page](https://github.com/raffyMartinez/faddotnet/wiki/Mapping-spatio-temporal-data#getting-the-data-manually).
 
 So we must provide the folder where the metadafiles are saved. We do this by clicking on the Open Metada folder button.\
 ![st download open metadata folder button](https://user-images.githubusercontent.com/32430299/54010054-2efaa480-41a8-11e9-93bd-925b3126d158.jpg)
