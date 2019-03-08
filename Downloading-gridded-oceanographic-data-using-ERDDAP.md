@@ -22,8 +22,7 @@ The download data form will show up in your screen. The form has the following p
 |6|Download selected dataset|Click on this button to open a form to further specify the details of the dataset that you will download|
 |7|Close button|Closes this form|
 
-*** Create an extent by selecting an area in the map
-
+### Create an extent by selecting an area in the map
 Make sure that the Use a selection box option is selected\
 ![st download selection box option](https://user-images.githubusercontent.com/32430299/54009319-50a65c80-41a5-11e9-8774-bf6dee1aaa9b.jpg)
 
