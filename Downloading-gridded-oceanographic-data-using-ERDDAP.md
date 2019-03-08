@@ -13,7 +13,7 @@ The download data form will show up in your screen. The form has the following p
 ![st download gridded data form](https://user-images.githubusercontent.com/32430299/54006049-c22ade80-4196-11e9-9154-a644a7a88071.jpg)
 
 |Number|Part name|function|
-|---|---|---|---|
+|---|---|---|
 |1|Create download extent|Download extent defines that encloses the data you are interested in.|
 |2|Extent coordinates|Coordinates of the extents are shown here|
 |3|Folder path|This shows the path to the folder where the metadata files are saved|
