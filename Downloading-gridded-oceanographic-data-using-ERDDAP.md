@@ -1,6 +1,6 @@
-FAD3 is able to download gridded, oceanographic data using ERDDAP. A full list of downloadble data is shown on [ERDDAP>griddap](https://coastwatch.pfeg.noaa.gov/erddap/griddap/index.html?page=1&itemsPerPage=1000). FAD3 will not use the list shown on the griddap page. Instead, you have to download the metadata of the dataset you want to use and save it to your computer. The metadata saved on your computer will be used by FAD in downloading gridded data.
+FAD3 is able to download gridded, oceanographic data using ERDDAP. A full list of downloadble data is shown on [ERDDAP>griddap](https://coastwatch.pfeg.noaa.gov/erddap/griddap/index.html?page=1&itemsPerPage=1000). FAD3 will not use the list shown on this page. Instead, you have to download the metadata of the dataset you want to use and save it to your computer. The metadata saved on your computer will be used by FAD in downloading gridded data.
 
-In our example below, we wanted to download the ISO 9115 metadata for AVHRR Pathfinder Version 5.3 L3-Collated (L3C) SST, Global, 0.0417°, 1981-present, Daytime (1 Day Composite). We clicked on encircled link (red), then we saved the metadata to the computer.\
+In our example below, we wanted to download the ISO 9115 metadata for AVHRR Pathfinder Version 5.3 L3-Collated (L3C) SST, Global, 0.0417°, 1981-present, Daytime (1 Day Composite). We clicked on encircled link (red), then we saved the metadata file to the computer.\
 ![st download iso metadata](https://user-images.githubusercontent.com/32430299/53997743-533e8d00-4178-11e9-9471-ecade35dd116.jpg)
 
 To proceed with downloading of gridded data using ERDDAP, first, we must have an open map window. Click on the button to open the map.\
@@ -11,6 +11,13 @@ The we use this menu item to open the download form.\
 
 The download data form will show up in your screen. The form has the following parts\
 ![st download gridded data form](https://user-images.githubusercontent.com/32430299/54006049-c22ade80-4196-11e9-9154-a644a7a88071.jpg)
+
+|Number|Part name|function|
+|---|---|---|---
+|1|Create download extent|Download extent defines that encloses the data you are interested in. We can create extent in three ways.\
+* By dragging a selection box across the map
+* By using the extent of an existing layer
+* By manually entering the coordinates of the extent|
 
 
 
