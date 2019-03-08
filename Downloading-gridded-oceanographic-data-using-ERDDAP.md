@@ -47,6 +47,7 @@ So we must provide the folder where the metadafiles are saved. We do this by cli
 Locate the folder where the files are saved.\
 ![st download locate metadata folder](https://user-images.githubusercontent.com/32430299/54010130-87ca3d00-41a8-11e9-8922-7ed70dd44501.jpg)
 
-
+If the folder contains xml metadata files, it will be listed as shown.\
+![st download metadata listed](https://user-images.githubusercontent.com/32430299/54010613-679b7d80-41aa-11e9-8a64-6bfa2a0d817d.jpg)
 
 
