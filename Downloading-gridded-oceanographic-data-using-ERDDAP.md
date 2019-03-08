@@ -12,13 +12,15 @@ The we use this menu item to open the download form.\
 The download data form will show up in your screen. The form has the following parts\
 ![st download gridded data form](https://user-images.githubusercontent.com/32430299/54006049-c22ade80-4196-11e9-9154-a644a7a88071.jpg)
 
-|Number|Part name|function|
+|Number|Part name|Function|
 |---|---|---|
 |1|Create download extent|Download extent defines that encloses the data you are interested in.To create an extent, we can: 1.) drag a selection box in the map across the the area we are interested in, 2.) Use the extent of an existing layer, or 3.) manually input the coordinates of an extent|
 |2|Extent coordinates|Coordinates of the extents are shown here|
 |3|Folder path|This shows the path to the folder where the metadata files are saved|
 |4|Locate folder button|Click on this button to locate the folder where the metadata xml files are saved|
 |5|Dataset list|This is the list of dataset that you want to download. Each item in the list is taken from a metadafile that you downloaded|
+|6|Download selected dataset|Click on this button to open a form to further specify the details of the dataset that you will download|
+|7|Close button|Closes this form|
 
 
 
