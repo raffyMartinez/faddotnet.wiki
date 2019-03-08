@@ -50,7 +50,17 @@ Locate the folder where the files are saved.\
 If the folder contains xml metadata files, it will be listed as shown.\
 ![st download metadata listed](https://user-images.githubusercontent.com/32430299/54010732-f6a89580-41aa-11e9-9d2e-331c71314a77.jpg)
 
-The data that you can download from ERDDAP using FAD3 is only limited by what is shown on the list. The metadata tath you downloaded has important details that describes the dataset. The next example below shows some of these details.\
+The data that you will be able to downloaded from ERDDAP using FAD3 is only limited by the metadafiles that are shown on the list. Each file has important details that describes the dataset as how our next example will show\
 ![st download list details](https://user-images.githubusercontent.com/32430299/54010876-81899000-41ab-11e9-835f-0914834dd836.jpg)
+
+Aside from the title of the dataset, each metadata file is used by FAD3 to know the start and ending dates of the data, frequency of the data, and cell size of the grid. But that is not all what FAD3 knows about the dataset.
+
+To actually download a dataset, open the ERDDAP>griddap data access form by clicking on the encircled button.\
+![st download erddap griddap access](https://user-images.githubusercontent.com/32430299/54011908-2ce81400-41af-11e9-92dd-4cfe9aba1cf9.jpg)
+
+This is the griddap data access form for downloading monthly composite, chlorophyll data.\
+![st download erddap griddap form](https://user-images.githubusercontent.com/32430299/54012962-9cabce00-41b2-11e9-95e3-ef647d0b1a4b.jpg)
+
+
 
 
