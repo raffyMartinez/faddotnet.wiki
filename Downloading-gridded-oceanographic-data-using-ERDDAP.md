@@ -48,6 +48,9 @@ Locate the folder where the files are saved.\
 ![st download locate metadata folder](https://user-images.githubusercontent.com/32430299/54010130-87ca3d00-41a8-11e9-8922-7ed70dd44501.jpg)
 
 If the folder contains xml metadata files, it will be listed as shown.\
-![st download metadata listed](https://user-images.githubusercontent.com/32430299/54010613-679b7d80-41aa-11e9-8a64-6bfa2a0d817d.jpg)
+![st download metadata listed](https://user-images.githubusercontent.com/32430299/54010732-f6a89580-41aa-11e9-9d2e-331c71314a77.jpg)
+
+The data that you can download from ERDDAP using FAD3 is only limited by what is shown on the list. The metadata tath you downloaded has important details that describes the dataset. The next example below shows some of these details.\
+![st download list details](https://user-images.githubusercontent.com/32430299/54010876-81899000-41ab-11e9-835f-0914834dd836.jpg)
 
 
