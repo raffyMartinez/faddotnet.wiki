@@ -22,5 +22,21 @@ The download data form will show up in your screen. The form has the following p
 |6|Download selected dataset|Click on this button to open a form to further specify the details of the dataset that you will download|
 |7|Close button|Closes this form|
 
+*** Create an extent by selecting an area in the map
+Make sure that the Use a selection box option is selected\
+![st download selection box option](https://user-images.githubusercontent.com/32430299/54009319-50a65c80-41a5-11e9-8774-bf6dee1aaa9b.jpg)
+
+If not yet selected, click on the selection tool button in the mapping toolbar
+![selection tool button](https://user-images.githubusercontent.com/32430299/53694742-2263fe00-3dee-11e9-8cca-a1e9c2dd27a4.jpg)
+
+Next, select the area in the map that you want to map out.\
+![st download define selection in map](https://user-images.githubusercontent.com/32430299/54009548-2f923b80-41a6-11e9-90be-37195910446c.jpg)
+
+A new layer is created. The extent of this new layer will be used to download the data using ERDDAP.\
+![st download extent created](https://user-images.githubusercontent.com/32430299/54009549-2f923b80-41a6-11e9-96a7-1ec2dd7c00c9.jpg)
+
+The coordinates of the extent that you created will be listed as shown.\
+![st download extent coordinates](https://user-images.githubusercontent.com/32430299/54009670-adeedd80-41a6-11e9-9ea3-986dc65fb9d2.jpg)
+
 
 
