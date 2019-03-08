@@ -14,7 +14,7 @@ The download data form will show up in your screen. The form has the following p
 
 |Number|Part name|function|
 |---|---|---|
-|1|Create download extent|Download extent defines that encloses the data you are interested in.To create an extent, we can:\
+|1|Create download extent|Download extent defines that encloses the data you are interested in.To create an extent, we can:<br>
  * Drag a selection box in the map across the the area we are interested in
  * Use the extent of an existing layer
  * Manually input the coordinates of an extent|
