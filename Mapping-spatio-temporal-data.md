@@ -93,7 +93,7 @@ The metadata page contains extensive documentation and description about the dat
 The next page contains a summary of the dataset that we just read\
 ![st mapping data summary](https://user-images.githubusercontent.com/32430299/54404134-84393780-470d-11e9-8cda-f0044c7c8d51.jpg)
 
-!Summary item|Description|
+|Summary item|Description|
 |---|---|
 |Number of time periods|Number of time slices contained in the dataset|
 |Number of point coordinates|Number of points that make up the gridded dataset|
@@ -105,20 +105,22 @@ The next page contains a summary of the dataset that we just read\
 
 ### Categories
 Open the Categories tab. This tab has the following parts.\
-![st mapping form tab2](https://user-images.githubusercontent.com/32430299/53694463-6c4ae500-3dea-11e9-821a-ce0b825c2ad9.jpg)
+![st mapping form tab2](https://user-images.githubusercontent.com/32430299/54406758-4ab8fa00-4716-11e9-8c8c-e055ba96e331.jpg)
 
 |Number|Name|Use|
 |---|---|---|
-|1|Select color scheme|Select the scheme that will determine the colors of the categories|
-|2|Classification scheme|Select scheme to classify the data for mapping|
-|3|Number of categories|Provide number of categories. Default is 5|
-|4|Categorize button|Categorize data using the selected scheme. Default is [Jenk's - Fisher algrorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization)|
-|5|Categorization result|The categories, with assigned color, number of data points in the category will be listed here|
-|6|Number of values|Number of values categorized|
-|7|Minimum|Data minima categorized|
-|8|Maximum|Data maxima categorized|
-|9|Data points button|Click to show the data points or spatial component of the data|
-|10|Grid button|Click to create a mesh or grid from the data points|
+|1|Data points button|Click to show the data points or spatial component of the data|
+|2|Grid button|Click to create a mesh or grid from the data points|
+|3|Select color scheme|Select the scheme that will determine the colors of the categories|
+|4|Classification scheme|Select scheme to classify the data for mapping|
+|5|Number of categories|Provide number of categories. Default is 5|
+|6|Categorize button|Categorize data using the selected scheme. Default is [Jenk's - Fisher algrorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization)|
+|7|Categorization result|The categories, with assigned color, number of data points in the category will be listed here|
+|8|Number of periods|Number of time periods selected in the dataset|
+|9|Number of values|Number of values in the categorized dataset|
+|10|Minimum|Data minima categorized|
+|11|Maximum|Data maxima categorized|
+12|Unique values|Number of unique values in the categorized dataset|
 
 #### Categorizing the data
 When the data is categorized, FAD3 examines the data that belongs to the starting and ending time period which in our example is January 2018 to December 2018.\
@@ -129,44 +131,43 @@ Jenk's - Fisher algorithm categorize the data into groups. The algorithm strives
 
 ##### Equal interval
 
-##### User defined interval
-
-#### Unique values
+##### Unique values
 Unique values places each unique value in the dataset into its own category. This classification scheme only makes sense if the dataset contains categorical or nominal variables. The order or magnitude of the nominal values do not mean anything. One example of categorical data that we will soon be encountering is the Coral Reef Watch Bleaching Alert Area. 
 
 |Category|Description|
+|---|---|
 |0|No Stress|
 |1|Bleaching Watch|
 |2|Bleaching Warning|
 |3|Bleaching Alert Level 1|
 |4|Bleaching Alert Level 2|
+
+##### User defined interval
  
 #### Steps to categorize data
-1. Select the color scheme (1) to tell apart one category from another. The encircled scheme is recommended\
+1. Click on the data points button (1). Our map window should now look like our next example.\
+![st mapping data points](https://user-images.githubusercontent.com/32430299/53694729-f21c5f80-3ded-11e9-8121-9f0bb2a537df.jpg)
+
+
+2. Next, select 4 closest points that define a grid polygon. As our example below shows, we selected the four points in the map (encircled in blue).\
+![st mapping select 4 points](https://user-images.githubusercontent.com/32430299/53694765-65be6c80-3dee-11e9-8f92-0f4425960f49.jpg)
+
+3. Finally for this step, click on the Grid button (9). A grid or mesh should show up in our map.\
+![st mapping mesh with points](https://user-images.githubusercontent.com/32430299/53694840-25132300-3def-11e9-98c7-de881870979f.jpg)
+
+4. Select the color scheme (1) to tell apart one category from another. The encircled scheme is recommended\
 ![st mapping select color scheme](https://user-images.githubusercontent.com/32430299/53320072-7020c800-390f-11e9-8ef4-85e591759dd5.jpg)
 
-2. Enter the number of categories in 2. The default of 5 is acceptable.
+5. Enter the number of categories in 2. The default of 5 is acceptable.
 
-3. Click on the Categorize button (3).
+6. Click on the Categorize button (6).
 
-4. A successful categorization of the data will have a result similar to our next example.\
+7. A successful categorization of the data will have a result similar to our next example.\
 ![st mapping categorization result](https://user-images.githubusercontent.com/32430299/53320231-0359fd80-3910-11e9-9eea-1929df388720.jpg)
 
 Each category has a color assigned to it. The result also shows the range of values that belong to each category as well as the number of values included.
 
-5. Show the data points on the map by clicking on the data points button (8). Our map window should now look like our next example.\
-![st mapping data points](https://user-images.githubusercontent.com/32430299/53694729-f21c5f80-3ded-11e9-8121-9f0bb2a537df.jpg)
-
-6. Our next step is to select 4 points in the map which will determine the shape of a single grid. Click on the select tool in the mapping toolbar.\
-![selection tool map](https://user-images.githubusercontent.com/32430299/53694742-2263fe00-3dee-11e9-8cca-a1e9c2dd27a4.jpg)
-
-Next, select 4 closest points that define a grid polygon. As our example below shows, we selected the four points in the map (encircled in blue).\
-![st mapping select 4 points](https://user-images.githubusercontent.com/32430299/53694765-65be6c80-3dee-11e9-8f92-0f4425960f49.jpg)
-
-7. Finally for this step, click on the Grid button (9). A grid or mesh should show up in our map.\
-![st mapping mesh with points](https://user-images.githubusercontent.com/32430299/53694840-25132300-3def-11e9-98c7-de881870979f.jpg)
-
-Using the layers window, turn off the display of the grid points layer by not checking on its box.\
+8. Using the layers window, turn off the display of the grid points layer by not checking on its box.\
 ![st mapping hide data points layer](https://user-images.githubusercontent.com/32430299/53875951-b1685480-4040-11e9-860e-92d94e516b2c.jpg)
 
 Our map, without the data points, should now look like this\
