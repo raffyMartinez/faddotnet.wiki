@@ -59,7 +59,7 @@ To actually download a dataset, open the ERDDAP>griddap data access form by clic
 ![st download erddap griddap access](https://user-images.githubusercontent.com/32430299/54011908-2ce81400-41af-11e9-92dd-4cfe9aba1cf9.jpg)
 
 This is the griddap data access form for downloading monthly composite, chlorophyll data.\
-![st download erddap griddap form](https://user-images.githubusercontent.com/32430299/54012962-9cabce00-41b2-11e9-95e3-ef647d0b1a4b.jpg)
+![st download ERDDAP griddap form](https://user-images.githubusercontent.com/32430299/54423645-1829f400-474c-11e9-8783-1fc191f9c079.jpg)
 
 What this form will do is:
 * Get the geographical extent of the dataset
