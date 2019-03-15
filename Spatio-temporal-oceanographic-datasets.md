@@ -52,3 +52,5 @@ If you want to use the data you will download in FAD, then the best data type to
 If we are satisfied with the values we have entered, then we can download the data by clicking on the Submit button (encircled in red). After a shortwhile, you will be asked what to do with the data you just finished downloading.\
 ![erddap downloaded data](https://user-images.githubusercontent.com/32430299/53693242-a0b5a580-3dd8-11e9-8f7b-1296827b3cb7.jpg) 
 
+### Mapping spatio-temporal data
+The next section discusses how to [use FAD3 to map spatio-temporal datasets](https://github.com/raffyMartinez/faddotnet/wiki/Mapping-spatio-temporal-data)
