@@ -58,7 +58,7 @@ Open the spatio-temporal mapping tool using the menu item shown.\
 ![st mapping menu](https://user-images.githubusercontent.com/32430299/53317678-8a56a800-3907-11e9-8169-3eb051defa4a.jpg)
 
 The Spatio-Temporal Mapping form will open.\
-![st mapping form tab1](https://user-images.githubusercontent.com/32430299/53694253-19bbf980-3de7-11e9-8707-1e0d6c02e0d8.jpg)
+![![st mapping form tab1](https://user-images.githubusercontent.com/32430299/54402876-c744dc00-4708-11e9-8c20-431be50003cb.jpg))
 
 The start tab contain the following parts
 
@@ -70,10 +70,9 @@ The start tab contain the following parts
 |4|Select column name for latitude values|Select from the list the column for latitude|
 |5|Select column name for temporal values|Select from the list the column for temporal values|
 |6|Select column name for value to be mapped|Select from the list the name of the data to be mapped|
-|7|Data row count|The number of data points in the file|
+|7|Read file button|Reads the data in the selected file|
 |8|Start time period|Select time period to start|
 |9|End time period|Select time period to end|
-|10|Inland points|Number of points that are inland|
 
 #### Loading the data
 1. Select the data file by clicking on button 1.
