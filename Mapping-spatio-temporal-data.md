@@ -5,10 +5,10 @@ There are websites that allow anyone to download spatio-temporal data. However, 
 
 More importantly, ERDDAP allows computer to computer communication. Webpages are used by humans to view content hosted by websites. A computer program such as FAD3 cannot directly use data inside webpages. However, another protocol called RESTful web service allows computer programs to talk directly to servers such as ERDDAP. Using the RESTful protocol, the computer can access the data on a webserver which could be hosted on another continent as if it is just a computer found in your local network.
 
-FAD3 has the capabitlity to download spatio-temporal oceanographic data and is discussed [here](https://github.com/raffyMartinez/faddotnet/wiki/Using-FAD3-to-downloading-gridded-oceanographic-data-using-ERDDAP)
+FAD3 has the capabitlity to download spatio-temporal oceanographic data and is discussed [here](https://github.com/raffyMartinez/faddotnet/wiki/Using-FAD3-to-download-gridded-oceanographic-data-using-ERDDAP)
 
 ### Getting the data manually
-FAD3 is able to [directly download oceanographic data hosted on webservers](https://github.com/raffyMartinez/faddotnet/wiki/Using-FAD3-to-downloading-gridded-oceanographic-data-using-ERDDAP) by using RESTful protocol. But it will be useful know how to download the data manually. In our sample exercise, we will download scientific quality chlorophyll a data using ERDDAP.
+FAD3 is able to [directly download oceanographic data hosted on webservers](https://github.com/raffyMartinez/faddotnet/wiki/Using-FAD3-to-download-gridded-oceanographic-data-using-ERDDAP) by using RESTful protocol. But it will be useful know how to download the data manually. In our sample exercise, we will download scientific quality chlorophyll a data using ERDDAP.
 
 Before we can download data, we must supply 3 important pieces of information:
 1. Location - we must supply the extent of the data. Usually we have to give the maximum and minimum latitude and longitudes that enclose the area we are interested in.
