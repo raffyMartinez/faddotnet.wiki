@@ -15,7 +15,7 @@ Before we can download data, we must supply 3 important pieces of information:
 
 #### Downloading the data
 1. Navigate to the [ERDDAP homepage](https://coastwatch.pfeg.noaa.gov/erddap/index.html).
-1. Navigate to the [ERDDAP homepage](https://coastwatch.pfeg.noaa.gov/erddap/index.html){:target="_blank" rel="noopener"}
+1. Navigate to the [ERDDAP homepage](https://coastwatch.pfeg.noaa.gov/erddap/index.html {:target="_blank" rel="noopener"})
 2. Use the search tool (encircled) and input "chlorophyll science quality" to get a listing of possible downloads.\
 ![erddap home page](https://user-images.githubusercontent.com/32430299/53692594-ad80cc00-3dcd-11e9-8f30-324e4fce9cea.jpg)
 
