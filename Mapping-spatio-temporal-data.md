@@ -152,22 +152,24 @@ Unique values places each unique value in the dataset into its own category. Thi
 2. Next, select 4 closest points that define a grid polygon. As our example below shows, we selected the four points in the map (encircled in blue).\
 ![st mapping select 4 points](https://user-images.githubusercontent.com/32430299/53694765-65be6c80-3dee-11e9-8f92-0f4425960f49.jpg)
 
-3. Finally for this step, click on the Grid button (9). A grid or mesh should show up in our map.\
+3. Click on the Grid button (2). A grid or mesh should show up in our map.\
 ![st mapping mesh with points](https://user-images.githubusercontent.com/32430299/53694840-25132300-3def-11e9-98c7-de881870979f.jpg)
 
-4. Select the color scheme (1) to tell apart one category from another. The encircled scheme is recommended\
+4. Select the color scheme (3) to tell apart one category from another. The encircled scheme is recommended\
 ![st mapping select color scheme](https://user-images.githubusercontent.com/32430299/53320072-7020c800-390f-11e9-8ef4-85e591759dd5.jpg)
 
-5. Enter the number of categories in 2. The default of 5 is acceptable.
+5. Enter the number of categories in (5). The default of 5 is acceptable.
 
 6. Click on the Categorize button (6).
 
-7. A successful categorization of the data will have a result similar to our next example.\
+7. A successful categorization of the data will have a result (7) similar to our next example.\
 ![st mapping categorization result](https://user-images.githubusercontent.com/32430299/53320231-0359fd80-3910-11e9-9eea-1929df388720.jpg)
 
 Each category has a color assigned to it. The result also shows the range of values that belong to each category as well as the number of values included.
 
-8. Using the layers window, turn off the display of the grid points layer by not checking on its box.\
+8. A summary of the classified dataset is shown in (8) to (12).
+
+9. Using the layers window, turn off the display of the grid points layer by not checking on its box.\
 ![st mapping hide data points layer](https://user-images.githubusercontent.com/32430299/53875951-b1685480-4040-11e9-860e-92d94e516b2c.jpg)
 
 Our map, without the data points, should now look like this\
