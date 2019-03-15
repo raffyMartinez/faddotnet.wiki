@@ -58,7 +58,7 @@ Open the spatio-temporal mapping tool using the menu item shown.\
 ![st mapping menu](https://user-images.githubusercontent.com/32430299/53317678-8a56a800-3907-11e9-8169-3eb051defa4a.jpg)
 
 The Spatio-Temporal Mapping form will open.\
-![![st mapping form tab1](https://user-images.githubusercontent.com/32430299/54402876-c744dc00-4708-11e9-8c20-431be50003cb.jpg))
+![st mapping form tab1](https://user-images.githubusercontent.com/32430299/54402876-c744dc00-4708-11e9-8c20-431be50003cb.jpg)
 
 The start tab contain the following parts
 
@@ -84,6 +84,24 @@ The start tab contain the following parts
 
 By this time, the form should look like our next example\
 ![st mapping form tab1 filed](https://user-images.githubusercontent.com/32430299/54403667-d9744980-470b-11e9-838e-a2c637278dc2.jpg)
+
+### Metadata
+The metadata page contains extensive documentation and description about the dataset that you just opened\
+![st mapping metadata page](https://user-images.githubusercontent.com/32430299/54403770-366fff80-470c-11e9-80ec-e7b2614363fb.jpg)
+
+### Dataset summary
+The next page contains a summary of the dataset that we just read\
+![st mapping data summary](https://user-images.githubusercontent.com/32430299/54404134-84393780-470d-11e9-8cda-f0044c7c8d51.jpg)
+
+!Summary item|Description|
+|---|---|
+|Number of time periods|Number of time slices contained in the dataset|
+|Number of point coordinates|Number of points that make up the gridded dataset|
+|Inland points|Number of points that were detected inland|
+|Number of values|Number of values in the dataset|
+|Number of unique values|Number of unique values|
+|Maximum|Maximum value found in the dataset|
+|Minimum|Minimum value found in the dataset|
 
 ### Categories
 Open the Categories tab. This tab has the following parts.\
