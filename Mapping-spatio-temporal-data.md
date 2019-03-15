@@ -121,17 +121,26 @@ Open the Categories tab. This tab has the following parts.\
 |10|Grid button|Click to create a mesh or grid from the data points|
 
 #### Categorizing the data
-When we categorize, we examine the data defined by our starting and ending time period which in our example is January 2018 to December 2018.\
+When the data is categorized, FAD3 examines the data that belongs to the starting and ending time period which in our example is January 2018 to December 2018.\
 ![st mapping data time period](https://user-images.githubusercontent.com/32430299/53694631-7e2d8780-3dec-11e9-88a3-d0327c9e6d91.jpg)
 
 ##### Jenk's-Fisher's Algorithm
-Using Jenk's - Fisher algorithm, we categorize our data into groups. The algorithm strives to make a group whose difference of values from each other is minimized. As mentioned in this [article about the algorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization), Jenks-Fisher "seeks to reduce the variance within classes and maximize the variance between classes".
+Jenk's - Fisher algorithm categorize the data into groups. The algorithm strives to make groups where for each group, the difference of values from each other is minimized. At the same time, the differences among groups is maximized. As mentioned in this [article about the algorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization), Jenks-Fisher "seeks to reduce the variance within classes and maximize the variance between classes".
 
 ##### Equal interval
 
 ##### User defined interval
 
+#### Unique values
+Unique values places each unique value in the dataset into its own category. This classification scheme only makes sense if the dataset contains categorical or nominal variables. The order or magnitude of the nominal values do not mean anything. One example of categorical data that we will soon be encountering is the Coral Reef Watch Bleaching Alert Area. 
 
+|Category|Description|
+|0|No Stress|
+|1|Bleaching Watch|
+|2|Bleaching Warning|
+|3|Bleaching Alert Level 1|
+|4|Bleaching Alert Level 2|
+ 
 #### Steps to categorize data
 1. Select the color scheme (1) to tell apart one category from another. The encircled scheme is recommended\
 ![st mapping select color scheme](https://user-images.githubusercontent.com/32430299/53320072-7020c800-390f-11e9-8ef4-85e591759dd5.jpg)
