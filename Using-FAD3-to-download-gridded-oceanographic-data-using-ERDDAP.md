@@ -63,9 +63,9 @@ This is the griddap data access form for downloading monthly composite, chloroph
 
 What this form will do is:
 * Set up the grid dimensions consisting of
- * Geographical extent (start and end longitude and latitude) of the dataset
- * Get the start and end time period of the data
- * Get the vertical extent, if applicable 
+   * Geographical extent (start and end longitude and latitude) of the dataset
+   * Get the start and end time period of the data
+   * Get the vertical extent, if applicable 
 * Get the grid variables 
 * Set up the download URL
 * refresh the metadata
