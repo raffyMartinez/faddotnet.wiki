@@ -67,6 +67,11 @@ What this form will do is:
    * Start and end time period of the data
    * Vertical extent, if applicable 
 * Get the grid variables 
+* Set the type of file to download. The file types that FAD3 can work with include:
+   * nccsv file type - contains metadata of the dataset (recommended)
+   * csv file type - does not contain metadata
+   * csv0 file type - does not contain metadata
+   * other types - ERDDAP recognized more data types. If you want to uses these other types, then you will have to download the file manually on the [ERDDAP>griddap website](https://coastwatch.pfeg.noaa.gov/erddap/griddap/index.html?page=1&itemsPerPage=1000)
 * Set up the download URL
 * Refresh the metadata
 * Download the dataset
