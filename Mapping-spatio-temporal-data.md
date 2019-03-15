@@ -83,7 +83,7 @@ The start tab contain the following parts
 6. Provide start and end time periods for mapping.
 
 By this time, the form should look like our next example\
-![st mapping form tab1 filed](https://user-images.githubusercontent.com/32430299/53694321-1117f300-3de8-11e9-8412-fc387a747fc7.jpg)
+![st mapping form tab1 filed](https://user-images.githubusercontent.com/32430299/54403667-d9744980-470b-11e9-838e-a2c637278dc2.jpg)
 
 ### Categories
 Open the Categories tab. This tab has the following parts.\
