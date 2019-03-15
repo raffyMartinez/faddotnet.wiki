@@ -8,7 +8,7 @@ More importantly, ERDDAP allows computer to computer communication. Webpages are
 FAD3 has the capabitlity to download spatio-temporal oceanographic data and is discussed [here](https://github.com/raffyMartinez/faddotnet/wiki/Using-FAD3-to-downloading-gridded-oceanographic-data-using-ERDDAP)
 
 ### Getting the data manually
-FAD3 will be using the RESTful protocol to directly download oceanographic data hosted on webservers. But it will be useful know how to download the data manually. In our sample exercise, we will download scientific quality chlorophyll a data using ERDDAP.
+FAD3 will be using the RESTful protocol to directly [download oceanographic data hosted on webservers]((https://github.com/raffyMartinez/faddotnet/wiki/Using-FAD3-to-downloading-gridded-oceanographic-data-using-ERDDAP)). But it will be useful know how to download the data manually. In our sample exercise, we will download scientific quality chlorophyll a data using ERDDAP.
 
 Before we can download data, we must supply 3 important pieces of information:
 1. Location - we must supply the extent of the data. Usually we have to give the maximum and minimum latitude and longitudes that enclose the area we are interested in.
