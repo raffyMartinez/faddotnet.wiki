@@ -64,15 +64,23 @@ This is the griddap data access form for downloading monthly composite, chloroph
 What this form will do is:
 * Set up the grid dimensions consisting of
    * Geographical extent (start and end longitude and latitude) of the dataset
-   * Get the start and end time period of the data
-   * Get the vertical extent, if applicable 
+   * Start and end time period of the data
+   * Vertical extent, if applicable 
 * Get the grid variables 
 * Set up the download URL
-* refresh the metadata
-* download the dataset
-* close and cancel the download
+* Refresh the metadata
+* Download the dataset
+* Close and cancel the download
 
-When the form has all the requirements, it will construct a URL that will be sent to the ERDDAP server. 
+When the form has all the requirements, it will construct a URL that will be sent to the ERDDAP server. You can see the URL by clicking on the Download URL link.
+
+To refresh the metadata, and thereby refreshing the end time period of the dataset, click on the Refresh button.
+
+To download the dataset using FAD3, click on the download button.
+
+You will see a download progress window like the example shown below.\
+![st mapping download form](https://user-images.githubusercontent.com/32430299/54425367-1c581080-4750-11e9-9228-ba72094f1c55.jpg)
+
 
 
 
