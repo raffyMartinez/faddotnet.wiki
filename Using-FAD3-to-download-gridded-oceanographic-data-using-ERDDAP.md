@@ -71,13 +71,13 @@ What this form will do is:
    * nccsv file type - contains metadata of the dataset (recommended)
    * csv file type - does not contain metadata
    * csv0 file type - does not contain metadata
-   * other types - ERDDAP recognized more data types. If you want to uses these other types, then you will have to download the file manually on the [ERDDAP>griddap website](https://coastwatch.pfeg.noaa.gov/erddap/griddap/index.html?page=1&itemsPerPage=1000)
+   * other types - ERDDAP recognizes more data types. If you want to uses these other types, then you will have to download the file manually on the [ERDDAP>griddap website](https://coastwatch.pfeg.noaa.gov/erddap/griddap/index.html?page=1&itemsPerPage=1000)
 * Set up the download URL
 * Refresh the metadata
 * Download the dataset
 * Close and cancel the download
 
-When the form has all the requirements, it will construct a URL that will be sent to the ERDDAP server. You can see the URL by clicking on the Download URL link.
+When the form has all the requirements, it will construct a URL that will be sent to the ERDDAP server. You can see the URL by clicking on the Download URL link. You can copy the download URL and paste it on any web browser's address bar if you want.
 
 To refresh the metadata, and thereby refreshing the end time period of the dataset, click on the Refresh button.
 
