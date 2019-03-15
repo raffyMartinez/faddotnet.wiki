@@ -1,0 +1,139 @@
+### Using spatio-temporal data
+Open a map window by clicking on the map button in the toolbar.\
+![mapping button](https://user-images.githubusercontent.com/32430299/52891422-ea41a600-31c5-11e9-8ea6-d539889f12c5.jpg)
+
+Open the spatio-temporal mapping tool using the menu item shown.\
+![st mapping menu](https://user-images.githubusercontent.com/32430299/53317678-8a56a800-3907-11e9-8169-3eb051defa4a.jpg)
+
+The Spatio-Temporal Mapping form will open.\
+![st mapping form tab1](https://user-images.githubusercontent.com/32430299/54402876-c744dc00-4708-11e9-8c20-431be50003cb.jpg)
+
+The start tab contain the following parts
+
+|Number|Part|Use|
+|---|---|---|
+|1|Open file button|Use to open the data file that contains spatio-temporal data for mapping|
+|2|File name|Contains the file name of the spatio-temporal data file|
+|3|Select column name for longitude values|Select from the list the column for longitude|
+|4|Select column name for latitude values|Select from the list the column for latitude|
+|5|Select column name for temporal values|Select from the list the column for temporal values|
+|6|Select column name for value to be mapped|Select from the list the name of the data to be mapped|
+|7|Read file button|Reads the data in the selected file|
+|8|Start time period|Select time period to start|
+|9|End time period|Select time period to end|
+
+#### Loading the data
+1. Select the data file by clicking on button 1.
+2. In the longitude column dropdown list, select the name for longitude data.
+3. Select latitude, temporal and values column using their respective dropdown lists.
+4. Click on the Read file button.
+5. When the file is successfully read, the status indicator will say "Finished reading data"
+6. Provide start and end time periods for mapping.
+
+By this time, the form should look like our next example\
+![st mapping form tab1 filed](https://user-images.githubusercontent.com/32430299/54403667-d9744980-470b-11e9-838e-a2c637278dc2.jpg)
+
+### Metadata
+The metadata page contains extensive documentation and description about the dataset that you just opened\
+![st mapping metadata page](https://user-images.githubusercontent.com/32430299/54403770-366fff80-470c-11e9-80ec-e7b2614363fb.jpg)
+
+### Dataset summary
+The next page contains a summary of the dataset that we just read\
+![st mapping data summary](https://user-images.githubusercontent.com/32430299/54404134-84393780-470d-11e9-8cda-f0044c7c8d51.jpg)
+
+|Summary item|Description|
+|---|---|
+|Number of time periods|Number of time slices contained in the dataset|
+|Number of point coordinates|Number of points that make up the gridded dataset|
+|Inland points|Number of points that were detected inland|
+|Number of values|Number of values in the dataset|
+|Number of unique values|Number of unique values|
+|Maximum|Maximum value found in the dataset|
+|Minimum|Minimum value found in the dataset|
+
+### Categories
+Open the Categories tab. This tab has the following parts.\
+![st mapping form tab2](https://user-images.githubusercontent.com/32430299/54406758-4ab8fa00-4716-11e9-8c8c-e055ba96e331.jpg)
+
+|Number|Name|Use|
+|---|---|---|
+|1|Data points button|Click to show the data points or spatial component of the data|
+|2|Grid button|Click to create a mesh or grid from the data points|
+|3|Select color scheme|Select the scheme that will determine the colors of the categories|
+|4|Classification scheme|Select scheme to classify the data for mapping|
+|5|Number of categories|Provide number of categories. Default is 5|
+|6|Categorize button|Categorize data using the selected scheme. Default is [Jenk's - Fisher algrorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization)|
+|7|Categorization result|The categories, with assigned color, number of data points in the category will be listed here|
+|8|Number of periods|Number of time periods selected in the dataset|
+|9|Number of values|Number of values in the categorized dataset|
+|10|Minimum|Data minima categorized|
+|11|Maximum|Data maxima categorized|
+12|Unique values|Number of unique values in the categorized dataset|
+
+#### Categorizing the data
+When the data is categorized, FAD3 examines the data that belongs to the starting and ending time period which in our example is January 2018 to December 2018.\
+![st mapping data time period](https://user-images.githubusercontent.com/32430299/53694631-7e2d8780-3dec-11e9-88a3-d0327c9e6d91.jpg)
+
+##### Jenk's-Fisher's Algorithm
+Jenk's - Fisher algorithm categorize the data into groups. The algorithm strives to make groups where for each group, the difference of values from each other is minimized. At the same time, the differences among groups is maximized. As mentioned in this [article about the algorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization), Jenks-Fisher "seeks to reduce the variance within classes and maximize the variance between classes".
+
+##### Equal interval
+
+##### Unique values
+Unique values places each unique value in the dataset into its own category. This classification scheme only makes sense if the dataset contains categorical or nominal variables. The order or magnitude of the nominal values do not mean anything. One example of categorical data that we will soon be encountering is the Coral Reef Watch Bleaching Alert Area. 
+
+|Category|Description|
+|---|---|
+|0|No Stress|
+|1|Bleaching Watch|
+|2|Bleaching Warning|
+|3|Bleaching Alert Level 1|
+|4|Bleaching Alert Level 2|
+
+##### User defined interval
+ 
+#### Steps to categorize data
+1. Click on the data points button (1). Our map window should now look like our next example.\
+![st mapping data points](https://user-images.githubusercontent.com/32430299/53694729-f21c5f80-3ded-11e9-8121-9f0bb2a537df.jpg)
+
+
+2. Next, select 4 closest points that define a grid polygon. As our example below shows, we selected the four points in the map (encircled in blue).\
+![st mapping select 4 points](https://user-images.githubusercontent.com/32430299/53694765-65be6c80-3dee-11e9-8f92-0f4425960f49.jpg)
+
+3. Click on the Grid button (2). A grid or mesh should show up in our map.\
+![st mapping mesh with points](https://user-images.githubusercontent.com/32430299/53694840-25132300-3def-11e9-98c7-de881870979f.jpg)
+
+4. Select the color scheme (3) to tell apart one category from another. The encircled scheme is recommended\
+![st mapping select color scheme](https://user-images.githubusercontent.com/32430299/53320072-7020c800-390f-11e9-8ef4-85e591759dd5.jpg)
+
+5. Enter the number of categories in (5). The default of 5 is acceptable.
+
+6. Click on the Categorize button (6).
+
+7. A successful categorization of the data will have a result (7) similar to our next example.\
+![st mapping categorization result](https://user-images.githubusercontent.com/32430299/53320231-0359fd80-3910-11e9-9eea-1929df388720.jpg)
+
+Each category has a color assigned to it. The result also shows the range of values that belong to each category as well as the number of values included.
+
+8. A summary of the classified dataset is shown in (8) to (12).
+
+9. Using the layers window, turn off the display of the grid points layer by not checking on its box.\
+![st mapping hide data points layer](https://user-images.githubusercontent.com/32430299/53875951-b1685480-4040-11e9-860e-92d94e516b2c.jpg)
+
+Our map, without the data points, should now look like this\
+![st mapping mesh](https://user-images.githubusercontent.com/32430299/53694804-b1711600-3dee-11e9-95a2-db72a2b79bd3.jpg)
+
+### Mapping
+The mapping tab has the following parts.
+
+![st mapping mapping tab](https://user-images.githubusercontent.com/32430299/53322883-acf0bd00-3917-11e9-8395-1ccae3d7471f.jpg)
+
+|Number|Name|Use|
+|---|---|---|
+|1|List of time periods|The list contain the time periods in our data that will be available for mapping\. Click on an item to see it on the map.|
+|2|Map item up|Maps the next item up from the currently selected time period|
+|3|Map item down|Maps the next item down from the currently selected time period|
+|4|Legend and summary|Shows the categories on the map, count of points in a category and percent|
+|5|Graph|Shows how the categories contribute to 100 percent.|
+|6|Export time series to file|Categorizes all the items in the list (1) and exports the result as a text file|
+
