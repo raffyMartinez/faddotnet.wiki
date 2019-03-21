@@ -115,7 +115,7 @@ Categorizing the data can only proceed after you have loaded a dataset file, rea
 
 We click on the Data points button (1) in order to create a mesh (2) that represents that data points of the dataset. 
 
-2. However, we may get a dataset where the shape of the grid is not rectangular. In this case when we click on the Data points button, we will get a grid of points similar to out next example.\
+2. Less commonly, we may get a dataset where the shape of the grid is not rectangular. In this case when we click on the Data points button, we will get a grid of points similar to out next example.\
 ![st mapping non-regular grid](https://user-images.githubusercontent.com/32430299/54747307-7aca3680-4c09-11e9-8cd2-6565cab5a459.jpg)
 
 In this case, we have to select 4 adjacent points that define a grid cell. As our example below shows, we selected the four points in the map (encircled in red).\
