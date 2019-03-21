@@ -136,7 +136,7 @@ Our map, without the data points, should now look like this\
 ### Mapping
 The mapping tab has the following parts.
 
-![st mapping mapping tab](https://user-images.githubusercontent.com/32430299/53322883-acf0bd00-3917-11e9-8395-1ccae3d7471f.jpg)
+![st mapping mapping tab](https://user-images.githubusercontent.com/32430299/54749387-5709ef00-4c0f-11e9-92de-901bf0e21b06.jpg)
 
 |Number|Name|Use|
 |---|---|---|
