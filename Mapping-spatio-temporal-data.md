@@ -78,6 +78,22 @@ When the data is categorized, FAD3 examines the data that belongs to the startin
 Jenk's - Fisher algorithm categorize the data into groups. The algorithm strives to make groups where for each group, the difference of values from each other is minimized. At the same time, the differences among groups is maximized. As mentioned in this [article about the algorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization), Jenks-Fisher "seeks to reduce the variance within classes and maximize the variance between classes".
 
 ##### Equal interval
+Equal interval divides the  range of the dataset( maximum and minimum) into equally sized intervals or subranges. This classification method emphasizes the quantity of an attribute relative to another. If this option is selected, you will be asked to input some numbers required to do the classification.
+
+![st mapping equal interval form](https://user-images.githubusercontent.com/32430299/54743782-1ce52100-4c00-11e9-9cc9-4bcc62e3a3d0.jpg)
+
+|Part|Description/Function|
+|---|---|
+|1|Equal interval option is selected|
+|2|Categorize button is clicked to open a form where you make the intervals|
+|3|Range of the dataset showing minimum and maximum values|
+|4|Enter starting value of the intervals|
+|5|Enter size of the interval|
+|6|Enter number of classes desired, or|
+|7|Enter end value of the intervals|
+|8|Press to create sub-intervals or classes|
+|9|List of intervals created|
+
 
 ##### Unique values
 Unique values places each unique value in the dataset into its own category. This classification scheme only makes sense if the dataset contains categorical or nominal variables. The order or magnitude of the nominal values do not mean anything. One example of categorical data that we will soon be encountering is the Coral Reef Watch Bleaching Alert Area. 
