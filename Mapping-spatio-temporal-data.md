@@ -70,10 +70,6 @@ Open the Categories tab. This tab has the following parts.\
 |11|Maximum|Data maxima categorized|
 12|Unique values|Number of unique values in the categorized dataset|
 
-#### Categorizing the data
-When the data is categorized, FAD3 examines the data that belongs to the starting and ending time period which in our example is January 2018 to December 2018.\
-![st mapping data time period](https://user-images.githubusercontent.com/32430299/53694631-7e2d8780-3dec-11e9-88a3-d0327c9e6d91.jpg)
-
 ##### Jenk's-Fisher's Algorithm
 Jenk's - Fisher algorithm categorize the data into groups. The algorithm strives to make groups where for each group, the difference of values from each other is minimized. At the same time, the differences among groups is maximized. As mentioned in this [article about the algorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization), Jenks-Fisher "seeks to reduce the variance within classes and maximize the variance between classes".
 
@@ -109,32 +105,25 @@ Unique values places each unique value in the dataset into its own category. Thi
 ##### User defined interval
  
 #### Steps to categorize data
-1. Click on the data points button (1). Our map window should now look like our next example.\
-![st mapping data points](https://user-images.githubusercontent.com/32430299/53694729-f21c5f80-3ded-11e9-8121-9f0bb2a537df.jpg)
+Categorizing the data can only proceed after you have loaded a dataset file, read the data, and specified the starting and ending time period.\
+![st mapping data time period](https://user-images.githubusercontent.com/32430299/53694631-7e2d8780-3dec-11e9-88a3-d0327c9e6d91.jpg)
 
+1. Our example below shows the most common steps we do in categorizing the data.\
+![st mapping categorize 1](https://user-images.githubusercontent.com/32430299/54746339-de069980-4c06-11e9-9ae9-325251a7a1a9.jpg)
 
-2. Next, select 4 closest points that define a grid polygon. As our example below shows, we selected the four points in the map (encircled in blue).\
-![st mapping select 4 points](https://user-images.githubusercontent.com/32430299/53694765-65be6c80-3dee-11e9-8f92-0f4425960f49.jpg)
+We click on the Data points button (1) in order to create a mesh (2) that represents that data points of the dataset. 
+
+2. However, we may get a dataset where the shape of the grid is not rectangular. In this case when we click on the Data points button, we will get a grid of points similar to out next example.\
+![st mapping non-regular grid](https://user-images.githubusercontent.com/32430299/54747307-7aca3680-4c09-11e9-8cd2-6565cab5a459.jpg)
+
+In this case, we have to select 4 adjacent points that define a grid cell. As our example below shows, we selected the four points in the map (encircled in blue).\
+![st mapping non-regular grid select points](https://user-images.githubusercontent.com/32430299/54747511-1c518800-4c0a-11e9-9fdb-bebbaebb12b1.jpg)
 
 3. Click on the Grid button (2). A grid or mesh should show up in our map.\
 ![st mapping mesh with points](https://user-images.githubusercontent.com/32430299/53694840-25132300-3def-11e9-98c7-de881870979f.jpg)
 
-4. Select the color scheme (3) to tell apart one category from another. The encircled scheme is recommended\
-![st mapping select color scheme](https://user-images.githubusercontent.com/32430299/53320072-7020c800-390f-11e9-8ef4-85e591759dd5.jpg)
-
-5. Enter the number of categories in (5). The default of 5 is acceptable.
-
-6. Click on the Categorize button (6).
-
-7. A successful categorization of the data will have a result (7) similar to our next example.\
-![st mapping categorization result](https://user-images.githubusercontent.com/32430299/53320231-0359fd80-3910-11e9-9eea-1929df388720.jpg)
-
-Each category has a color assigned to it. The result also shows the range of values that belong to each category as well as the number of values included.
-
-8. A summary of the classified dataset is shown in (8) to (12).
-
-9. Using the layers window, turn off the display of the grid points layer by not checking on its box.\
-![st mapping hide data points layer](https://user-images.githubusercontent.com/32430299/53875951-b1685480-4040-11e9-860e-92d94e516b2c.jpg)
+4. Then we select what categorization option to use and then click on the Categorize button (3). The results of the categorization will appear in (4). Each category has a color assigned to it. The result also shows the range of values that belong to each category as well as the number of values included. Some summary numbers will be shown in (5).\
+![st mapping categorize 2](https://user-images.githubusercontent.com/32430299/54746340-de9f3000-4c06-11e9-9e81-8f3122e0aab1.jpg)
 
 Our map, without the data points, should now look like this\
 ![st mapping mesh](https://user-images.githubusercontent.com/32430299/53694804-b1711600-3dee-11e9-95a2-db72a2b79bd3.jpg)
