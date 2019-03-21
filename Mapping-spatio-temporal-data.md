@@ -121,7 +121,7 @@ We click on the Data points button (1) in order to create a mesh (2) that repres
 In this case, we have to select 4 adjacent points that define a grid cell. As our example below shows, we selected the four points in the map (encircled in red).\
 ![st mapping non-regular grid select points](https://user-images.githubusercontent.com/32430299/54747511-1c518800-4c0a-11e9-9fdb-bebbaebb12b1.jpg)
 
-3. Click on the Grid button (2). A grid or mesh should show up in our map.\
+3. Click on the Grid button. A grid or mesh should show up in our map.\
 ![st mapping non-regular grid mesh](https://user-images.githubusercontent.com/32430299/54747972-4b1c2e00-4c0b-11e9-8efe-25c5af4e79c3.jpg)
 
 In order to hide the grid points and show only the mesh, use the layers window to uncheck the visibility of the grid points layer.\
