@@ -70,6 +70,7 @@ Open the Categories tab. This tab has the following parts.\
 |11|Maximum|Data maxima categorized|
 12|Unique values|Number of unique values in the categorized dataset|
 
+#### Classification options that you can use
 ##### Jenk's-Fisher's Algorithm
 Jenk's - Fisher algorithm categorize the data into groups. The algorithm strives to make groups where for each group, the difference of values from each other is minimized. At the same time, the differences among groups is maximized. As mentioned in this [article about the algorithm](https://en.wikipedia.org/wiki/Jenks_natural_breaks_optimization), Jenks-Fisher "seeks to reduce the variance within classes and maximize the variance between classes".
 
@@ -103,6 +104,7 @@ Unique values places each unique value in the dataset into its own category. Thi
 |4|Bleaching Alert Level 2|
 
 ##### User defined interval
+This option is still being developed
  
 #### Steps to categorize data
 Categorizing the data can only proceed after you have loaded a dataset file, read the data, and specified the starting and ending time period.\
@@ -116,7 +118,7 @@ We click on the Data points button (1) in order to create a mesh (2) that repres
 2. However, we may get a dataset where the shape of the grid is not rectangular. In this case when we click on the Data points button, we will get a grid of points similar to out next example.\
 ![st mapping non-regular grid](https://user-images.githubusercontent.com/32430299/54747307-7aca3680-4c09-11e9-8cd2-6565cab5a459.jpg)
 
-In this case, we have to select 4 adjacent points that define a grid cell. As our example below shows, we selected the four points in the map (encircled in blue).\
+In this case, we have to select 4 adjacent points that define a grid cell. As our example below shows, we selected the four points in the map (encircled in red).\
 ![st mapping non-regular grid select points](https://user-images.githubusercontent.com/32430299/54747511-1c518800-4c0a-11e9-9fdb-bebbaebb12b1.jpg)
 
 3. Click on the Grid button (2). A grid or mesh should show up in our map.\
