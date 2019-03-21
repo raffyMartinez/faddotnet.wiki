@@ -122,7 +122,7 @@ In this case, we have to select 4 adjacent points that define a grid cell. As ou
 ![st mapping non-regular grid select points](https://user-images.githubusercontent.com/32430299/54747511-1c518800-4c0a-11e9-9fdb-bebbaebb12b1.jpg)
 
 3. Click on the Grid button. A grid or mesh should show up in our map.\
-![st mapping non-regular grid mesh](https://user-images.githubusercontent.com/32430299/54747972-4b1c2e00-4c0b-11e9-8efe-25c5af4e79c3.jpg)
+![st mapping non-regular grid mesh](https://user-images.githubusercontent.com/32430299/54748855-d39bce00-4c0d-11e9-8a99-66efac8233e6.jpg)
 
 In order to hide the grid points and show only the mesh, use the layers window to uncheck the visibility of the grid points layer.\
 ![st mapping non-regular grid uncheck points](https://user-images.githubusercontent.com/32430299/54748179-e1505400-4c0b-11e9-97d8-fef9883cbc0a.jpg)
