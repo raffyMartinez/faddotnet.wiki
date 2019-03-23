@@ -148,3 +148,14 @@ The mapping tab has the following parts.
 |5|Graph|Shows how the categories contribute to 100 percent.|
 |6|Export time series to file|Categorizes all the items in the list (1) and exports the result as a text file|
 
+### Exporting time series and viewing a time series graph
+The Export to time series button exports the numbers of all time slices to a text file.\
+![st mapping mapping time slice](https://user-images.githubusercontent.com/32430299/54864199-c2c69600-4d8e-11e9-86e2-41f67e2b3c64.jpg)
+
+The text file is similar to this example.\
+![st mapping time series text](https://user-images.githubusercontent.com/32430299/54864254-c4448e00-4d8f-11e9-9658-0fe8868a619d.jpg)
+
+You can open the text file, copy the tabular data between the #BeginData# and #EndData# tags, and paste it into MS Excel. In Excel, you can do further analysis of the time series data.
+
+In FAD, after exporting the data, you can view the time series as a graph.\
+![st mapping time series graph](https://user-images.githubusercontent.com/32430299/54864309-7da36380-4d90-11e9-98f2-b7ae9ebe7235.jpg)
