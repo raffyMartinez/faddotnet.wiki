@@ -132,9 +132,6 @@ In order to hide the grid points and show only the mesh, use the layers window t
 4. Then we select what categorization option to use and then click on the Categorize button (3). The results of the categorization will appear in (4). Each category has a color assigned to it. The result also shows the range of values that belong to each category as well as the number of values included. Some summary numbers will be shown in (5).\
 ![st mapping categorize 2](https://user-images.githubusercontent.com/32430299/54746340-de9f3000-4c06-11e9-9e81-8f3122e0aab1.jpg)
 
-Our map, without the data points, should now look like this\
-![st mapping mesh](https://user-images.githubusercontent.com/32430299/53694804-b1711600-3dee-11e9-95a2-db72a2b79bd3.jpg)
-
 ### Mapping
 The mapping tab has the following parts.
 
