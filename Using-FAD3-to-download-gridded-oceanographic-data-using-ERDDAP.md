@@ -86,8 +86,5 @@ To download the dataset using FAD3, click on the download button.
 You will see a download progress window like the example shown below.\
 ![st mapping download form](https://user-images.githubusercontent.com/32430299/54425367-1c581080-4750-11e9-9228-ba72094f1c55.jpg)
 
-
-
-
-
-
+### When downloading does not seem to work
+As you may have already guessed, the files that you will be downloading can easily get big, especially if the geographical extent exceeds a degree of latitude and longitude. If your temporal dimension spans several years worth of data, it will be very easy to create a download that could be more than 100 megabytes in size. So when the download progress seems to be standing still after 5 minutes, the most likely reason is that the webserver has timed out. To verify this, copy the URL created by the Donwload URL link and paste it to any browser'w address bar. You will see the timeout error, but who knows,  your download might proceed successfully.
