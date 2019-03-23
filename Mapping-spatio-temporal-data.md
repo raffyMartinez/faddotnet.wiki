@@ -37,6 +37,8 @@ By this time, the form should look like our next example\
 The metadata page contains extensive documentation and description about the dataset that you just opened\
 ![st mapping metadata page](https://user-images.githubusercontent.com/32430299/54403770-366fff80-470c-11e9-80ec-e7b2614363fb.jpg)
 
+Metadata is only available on NCCSV file types. Other csv file types do not contain metadata.
+
 ### Dataset summary
 The next page contains a summary of the dataset that we just read\
 ![st mapping data summary](https://user-images.githubusercontent.com/32430299/54404134-84393780-470d-11e9-8cda-f0044c7c8d51.jpg)
@@ -93,7 +95,7 @@ Equal interval divides the  range of the dataset( maximum and minimum) into equa
 
 
 ##### Unique values
-Unique values places each unique value in the dataset into its own category. This classification scheme only makes sense if the dataset contains categorical or nominal variables. The order or magnitude of the nominal values do not mean anything. One example of categorical data that we will soon be encountering is the Coral Reef Watch Bleaching Alert Area. 
+This classification scheme puts each unique value in the dataset into its own category. This scheme only makes sense if the dataset contains categorical or nominal variables. The order or magnitude of the nominal values do not mean anything. One example of categorical data that we will soon be encountering is the Coral Reef Watch Bleaching Alert Area. 
 
 |Category|Description|
 |---|---|
@@ -110,7 +112,7 @@ This option is still being developed
 Categorizing the data can only proceed after you have loaded a dataset file, read the data, and specified the starting and ending time period.\
 ![st mapping data time period](https://user-images.githubusercontent.com/32430299/53694631-7e2d8780-3dec-11e9-88a3-d0327c9e6d91.jpg)
 
-1. Our example below shows the most common steps we do in categorizing the data.\
+1. The most common first steps we do in categorizing the data is illustrated in our example shown below.\
 ![st mapping categorize 1](https://user-images.githubusercontent.com/32430299/54746339-de069980-4c06-11e9-9ae9-325251a7a1a9.jpg)
 
 We click on the Data points button (1) in order to create a mesh (2) that represents that data points of the dataset. 
