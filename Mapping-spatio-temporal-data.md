@@ -153,7 +153,7 @@ The Export to time series button exports the numbers of all time slices to a tex
 ![st mapping mapping time slice](https://user-images.githubusercontent.com/32430299/54864199-c2c69600-4d8e-11e9-86e2-41f67e2b3c64.jpg)
 
 The text file is similar to this example.\
-![st mapping time series text](https://user-images.githubusercontent.com/32430299/54864254-c4448e00-4d8f-11e9-9658-0fe8868a619d.jpg)
+![st mapping time series text](https://user-images.githubusercontent.com/32430299/54864350-09b58b00-4d91-11e9-86b1-eb27dc2db213.jpg)
 
 You can open the text file, copy the tabular data between the #BeginData# and #EndData# tags, and paste it into MS Excel. In Excel, you can do further analysis of the time series data.
 
