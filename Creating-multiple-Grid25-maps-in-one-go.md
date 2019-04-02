@@ -58,20 +58,20 @@ There are two buttons inside.\
 
 ![layout template created](https://user-images.githubusercontent.com/32430299/52695726-38795e00-2fa8-11e9-9cf7-2e78ee223a40.jpg)
 
-7. Provide panel titles by opening the attribute form. To open the attribute form, click on button 1 located inside the first tab.\ 
+7. Provide panel titles by opening the attribute form. To open the attribute form, click on button 1 located inside the first tab.
+
 ![layout tab buttons](https://user-images.githubusercontent.com/32430299/55393527-00d26f80-5570-11e9-8837-72f5fcf3975e.jpg)
 
 The attribute table will show up. Earlier, we specified that our template will contain two rows and two columns. Therefore, the attribute table will have four rows. Input titles as shown in the next example. Make sure to fill up all title fields.
 
-![inputting panel titles](https://user-images.githubusercontent.com/32430299/52697000-67450380-2fab-11e9-9853-a48b9ccbd97f.jpg)
+![Provide panel titles](https://user-images.githubusercontent.com/32430299/52697000-67450380-2fab-11e9-9853-a48b9ccbd97f.jpg)
 
 8. Open the second tab of the layout grid form.\
 Type in the name of the fishing ground.\
-Specify the folder where to save the Grid25 maps by pressing on the encircled button and selecting the folder\
-Click on the save button when done.\
-What will happen next is that FAD3 will make four Grid25 maps. Each map's title will be taken from the attribute table.
+What will happen next is that FAD3 will make four Grid25 maps. Each map's title will be taken from panel titles that you just entered using the attribute table.
 
-![input fishing ground](https://user-images.githubusercontent.com/32430299/52697689-eedf4200-2fac-11e9-8123-0b0d024a6812.jpg)
+
+![input fishing ground](https://user-images.githubusercontent.com/32430299/55395441-26617800-5574-11e9-908c-85d0edb90ffe.jpg)
 
 9. When the save operation is successful, the last Grid25 map created will be displayed on the map.
 
