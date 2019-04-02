@@ -46,9 +46,9 @@ There are two buttons inside.\
 
 |Button|Name|Function|
 |---|---|---|
-|1|Panel titles|Click on this button to be able to provide titles to each panel in the layout grid|
+|1|Panel titles|Click on this button to provide titles to each panel in the layout grid|
 |2|Edit layout|Click on this button to edit the layout of the panel, in other words, to change the number of rows and columns of the layout, and the amount of overlap|
-
+<br>
 
 5. Create a selection (yellow) making sure that it includes part or all of the selected major grids (pink).
 
