@@ -23,16 +23,16 @@ As already mentioned, if you want to make grid maps for Western Philippines (i.e
 
 3. Press button 1 to open the layout grids form.
 
-4. Format your layout using the form.
+4. Format your layout using the form.\
+![layout helper form 1](https://user-images.githubusercontent.com/32430299/55393203-65d99580-556f-11e9-9a09-b73beae7adb6.jpg)
 
-![layout helper form 1](https://user-images.githubusercontent.com/32430299/52694755-b25c1800-2fa5-11e9-8fb6-c0db2cffb2a7.jpg)
-
-This form contains three tabs:
+This form contains four tabs:
 * Layout
-* Grid and save
+* Fishing ground
 * Results 
+* Save
 
-![layout helper tabs](https://user-images.githubusercontent.com/32430299/52696378-d7eb2080-2fa9-11e9-8641-3a594f3a203c.jpg)
+![layout helper tabs](https://user-images.githubusercontent.com/32430299/55393319-9faa9c00-556f-11e9-9e53-de21b638172b.jpg)
 
 The first tab contains the following fields which will affect the layout as discussed below\
 Page width - not implemented\
@@ -40,6 +40,12 @@ Page height - not implemented\
 Rows - sets how many grid rows the layout template will have\
 Columns - sets how many grid columns the template will have\
 Overlap - sets amount of overlap between adjacent grids
+
+There are two buttons inside.\
+![layout tab buttons](https://user-images.githubusercontent.com/32430299/55393527-00d26f80-5570-11e9-8837-72f5fcf3975e.jpg)
+
+1. Panel titles - Click on this button to be able to provide titles to each panel in the layout grid.
+2. Edit layout - Click on this button to edit the layout of the panel, in other words, to change the number of rows and columns of the layout, and the amount of overlap.
 
 5. Create a selection (yellow) making sure that it includes part or all of the selected major grids (pink).
 
