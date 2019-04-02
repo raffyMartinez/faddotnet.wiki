@@ -49,6 +49,7 @@ There are two buttons inside.\
 |1|Panel titles|Click on this button to be able to provide titles to each panel in the layout grid|
 |2|Edit layout|Click on this button to edit the layout of the panel, in other words, to change the number of rows and columns of the layout, and the amount of overlap|
 
+
 5. Create a selection (yellow) making sure that it includes part or all of the selected major grids (pink).
 
 ![defining layout template](https://user-images.githubusercontent.com/32430299/52695397-601bf680-2fa7-11e9-95a9-78c9b9548f26.jpg)
