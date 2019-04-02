@@ -69,18 +69,18 @@ The attribute table will show up. Earlier, we specified that our template will c
 Type in the name of the fishing ground.\
 What will happen next is that FAD3 will make four Grid25 maps. Each map's title will be taken from panel titles that you just entered using the attribute table.
 
-
 ![input fishing ground](https://user-images.githubusercontent.com/32430299/55395441-26617800-5574-11e9-908c-85d0edb90ffe.jpg)
 
-9. When the save operation is successful, the last Grid25 map created will be displayed on the map.
+9. Open the third tab of the layout grid form to see the results of what we just did.
 
-![last panel created](https://user-images.githubusercontent.com/32430299/52698684-fb649a00-2fae-11e9-9258-cc51ac9a60c3.jpg)
-
-Open the third tab of the layout grid form to see the results of what we just did.
-
+We will see a list of gridded maps. One of the maps is checked.
 ![results list layout](https://user-images.githubusercontent.com/32430299/55396216-f2875200-5575-11e9-8ff5-8fb336888ad8.jpg)
 
-If you want to add or remove subgrid lines to the map, click on the encircled button to [open a form to add or remove subgrid lines](https://github.com/raffyMartinez/faddotnet/wiki/Adding-subgrid-lines-to-the-map).
+The map that is checked is shown on the map window.
+![last panel created](https://user-images.githubusercontent.com/32430299/52698684-fb649a00-2fae-11e9-9258-cc51ac9a60c3.jpg)
+
+If you want to add or remove subgrid lines to the map, click on the encircled button to [open a form to add or remove subgrid lines].\
+(https://github.com/raffyMartinez/faddotnet/wiki/Adding-subgrid-lines-to-the-map).
 
 Just click on the checkbox to view the other maps that we made. We can only view one map at a time. At the bottom of the form is a checkbox for automatically expanding the map make it fill up the map form. 
 
