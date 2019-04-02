@@ -44,8 +44,10 @@ Overlap - sets amount of overlap between adjacent grids
 There are two buttons inside.\
 ![layout tab buttons](https://user-images.githubusercontent.com/32430299/55393527-00d26f80-5570-11e9-8837-72f5fcf3975e.jpg)
 
-1. Panel titles - Click on this button to be able to provide titles to each panel in the layout grid.
-2. Edit layout - Click on this button to edit the layout of the panel, in other words, to change the number of rows and columns of the layout, and the amount of overlap.
+|Button|Name|Function|
+|---|---|---|
+|1|Panel titles|Click on this button to be able to provide titles to each panel in the layout grid|
+|2|Edit layout|Click on this button to edit the layout of the panel, in other words, to change the number of rows and columns of the layout, and the amount of overlap|
 
 5. Create a selection (yellow) making sure that it includes part or all of the selected major grids (pink).
 
