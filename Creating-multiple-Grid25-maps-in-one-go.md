@@ -79,8 +79,7 @@ We will see a list of gridded maps. One of the maps is checked.
 The map that is checked is shown on the map window.
 ![last panel created](https://user-images.githubusercontent.com/32430299/52698684-fb649a00-2fae-11e9-9258-cc51ac9a60c3.jpg)
 
-If you want to add or remove subgrid lines to the map, click on the encircled button to [open a form to add or remove subgrid lines].\
-(https://github.com/raffyMartinez/faddotnet/wiki/Adding-subgrid-lines-to-the-map).
+If you want to add or remove subgrid lines to the map, click on the encircled button to [open a form to add or remove subgrid lines](https://github.com/raffyMartinez/faddotnet/wiki/Adding-subgrid-lines-to-the-map).
 
 Just click on the checkbox to view the other maps that we made. We can only view one map at a time. At the bottom of the form is a checkbox for automatically expanding the map make it fill up the map form. 
 
