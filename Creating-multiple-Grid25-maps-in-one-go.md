@@ -8,7 +8,6 @@ The numbered buttons in our example serves as the interface for the operation.\
 The function of the buttons are:
 1. Define a new layout template - Pressing this button will open a form that will guide you in creating a grid layout template.
 2. Retrieve existing layout template file - Pressing this button allows you to open an existing layout file.
-3. Subgrids -  Add or remove subgrid lines to the map.
 
 #### Defining a new grid layout template and creating multiple grid maps
 1. Open the Grid25 map window using this menu item.
@@ -79,7 +78,9 @@ What will happen next is that FAD3 will make four Grid25 maps. Each map's title 
 
 Open the third tab of the layout grid form to see the results of what we just did.
 
-![results of layout grid](https://user-images.githubusercontent.com/32430299/52699307-6bbfeb00-2fb0-11e9-93ed-77c48960d9ec.jpg)
+![results list layout](https://user-images.githubusercontent.com/32430299/55396216-f2875200-5575-11e9-8ff5-8fb336888ad8.jpg)
+
+If you want to add or remove subgrid lines to the map, click on the encircled button to [open a form to add or remove subgrid lines](https://github.com/raffyMartinez/faddotnet/wiki/Adding-subgrid-lines-to-the-map).
 
 Just click on the checkbox to view the other maps that we made. We can only view one map at a time. At the bottom of the form is a checkbox for automatically expanding the map make it fill up the map form. 
 
