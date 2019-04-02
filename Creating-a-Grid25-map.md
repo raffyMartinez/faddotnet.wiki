@@ -106,7 +106,7 @@ The major grids touched by the yellow selection become selected and become trans
 ![grid map map title](https://user-images.githubusercontent.com/32430299/52982970-d5fae480-3423-11e9-93dc-a4c9eadcfaaf.jpg)
 
 8. If you want to tweak the appearance of the map, the following items will help you do it.\
-![grid map tweak appearance](https://user-images.githubusercontent.com/32430299/52988908-17978980-343c-11e9-8544-f85f8c1982fe.jpg)
+![grid map tweak appearance](https://user-images.githubusercontent.com/32430299/55385372-8c8fd000-555f-11e9-99dc-38abee16924c.jpg)
 
 |Item|Description|Function|
 |---|---|---|
@@ -128,6 +128,7 @@ The major grids touched by the yellow selection become selected and become trans
 |16|Minor grid thickness|Line width of minor grid|
 |17|Minor grid color|Double click to change color of minor grid lines|
 |18|Apply formatting|Click to apply formatting|
+|19|Subgrid map|[Add subgrid lines to the map](https://github.com/raffyMartinez/faddotnet/wiki/Adding-subgrid-lines-to-the-map)|
 
 9. Fit the grid to the window\
 If you want to fit the entire grid map to the window, click on the encircled button\
