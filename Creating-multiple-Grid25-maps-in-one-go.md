@@ -3,7 +3,7 @@ We already discussed how to [make a Grid25 fishing ground map](https://github.co
 But there is an easy way of making multiple grid maps in a single operation. The idea is to use a grid template where each grid cell serves as the boundary of a Grid25 map. Each grid cell has a title field which will become the title of the grid map within the grid's boundary.
 
 The numbered buttons in our example serves as the interface for the operation.\
-![updated grid25 form](https://user-images.githubusercontent.com/32430299/55392908-c3211700-556e-11e9-8cac-bd7190294e96.jpg)
+![updated grid25 form](https://user-images.githubusercontent.com/32430299/55396511-9cff7500-5576-11e9-9d48-c43872059df7.jpg)
 
 The function of the buttons are:
 1. Define a new layout template - Pressing this button will open a form that will guide you in creating a grid layout template.
