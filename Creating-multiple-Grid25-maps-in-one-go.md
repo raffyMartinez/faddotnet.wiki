@@ -93,8 +93,9 @@ To save gridded maps, click on button 5 to locate the folder where the gridded m
 
 To save the layout template, click on button 7 to specify the file name.
 
-#### Opening an existing layout template and saved grid maps
-This option applies if you have both the layout template files and Grid25 maps saved in your computer. What will happen here is that FAD3 will load the template file and all the Grid25 maps that correspond to the template.
+#### Opening an existing layout template and displaying the gridded maps
+
+FAD3 can open a saved layout template file and display the gridded maps that are contained in each panel of the template.
 
 1. Click on encircled button of the form. Locate the template file that you want to use. 
 
@@ -106,7 +107,7 @@ This option applies if you have both the layout template files and Grid25 maps s
 
 Click on the encircled button to open the layout grid form.
 
-3. The individual Grid25 maps saved in your computer's hard drive will be opened. Select the Results tab of the form to see a list of Grid25 maps that is loaded. Click on any checkbox to make a map visible.
+3. Select the Results tab of the form to see a list of Grid25 maps that is loaded. Click on any checkbox to make a map visible.
 
 ![results list layout](https://user-images.githubusercontent.com/32430299/52831613-34685000-3110-11e9-8bef-756a742f11d4.jpg)
 
