@@ -73,17 +73,25 @@ What will happen next is that FAD3 will make four Grid25 maps. Each map's title 
 
 9. Open the third tab of the layout grid form to see the results of what we just did.
 
-We will see a list of gridded maps. One of the maps is checked.
+We will see a list of gridded maps. One of the maps will be checked.
 ![results list layout](https://user-images.githubusercontent.com/32430299/55396216-f2875200-5575-11e9-8ff5-8fb336888ad8.jpg)
 
-The map that is checked is shown on the map window.
+The item on that is checked is shown on the map window.
 ![last panel created](https://user-images.githubusercontent.com/32430299/52698684-fb649a00-2fae-11e9-9258-cc51ac9a60c3.jpg)
 
 If you want to add or remove subgrid lines to the map, click on the encircled button to [open a form to add or remove subgrid lines](https://github.com/raffyMartinez/faddotnet/wiki/Adding-subgrid-lines-to-the-map).
 
 Just click on the checkbox to view the other maps that we made. We can only view one map at a time. At the bottom of the form is a checkbox for automatically expanding the map make it fill up the map form. 
 
-10. To save the layout template, click on the Save template button (encircled).
+10. The last tab allows us to save the gridded maps and the layout template.
+
+![save grid layout tab](https://user-images.githubusercontent.com/32430299/55451735-d1227680-5606-11e9-9f94-f7d76ad6f65a.jpg)
+
+This panel has 2 panels (1 & 2). Panel 1 is used for saving the gridded maps while panel 2 is used for saving the layout template. 
+
+To save gridded maps, specify the folder where the gridded map files will be saved. Click on button 5. After selecting the folder, click on button 4 to save the grids.
+
+To save the layout template, click on button 7 to specify the file name.
 
 #### Opening an existing layout template and saved grid maps
 This option applies if you have both the layout template files and Grid25 maps saved in your computer. What will happen here is that FAD3 will load the template file and all the Grid25 maps that correspond to the template.
