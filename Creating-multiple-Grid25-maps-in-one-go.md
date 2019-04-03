@@ -89,7 +89,7 @@ Just click on the checkbox to view the other maps that we made. We can only view
 
 This panel has 2 panels (1 & 2). Panel 1 is used for saving the gridded maps while panel 2 is used for saving the layout template. 
 
-To save gridded maps, specify the folder where the gridded map files will be saved. Click on button 5. After selecting the folder, click on button 4 to save the grids.
+To save gridded maps, click on button 5 to locate the folder where the gridded map files will be saved. After selecting the folder, click on button 4 to save the grids.
 
 To save the layout template, click on button 7 to specify the file name.
 
@@ -110,23 +110,6 @@ Click on the encircled button to open the layout grid form.
 
 ![results list layout](https://user-images.githubusercontent.com/32430299/52831613-34685000-3110-11e9-8bef-756a742f11d4.jpg)
 
-#### Creating new grid maps based on an existing template
-This option is used when you have a copy of the template file but you have no Grid25 maps. Use this option when you want to create Grid25 maps based on the template that you have.
-
-Using this option, you can easily make grid maps using a shorter process compared to the steps outlined in [Defining a new grid layout template and creating multiple grid maps](https://github.com/raffyMartinez/faddotnet/wiki/Creating-multiple-Grid25-maps-in-one-go#defining-a-new-grid-layout-template-and-creating-multiple-grid-maps).
-
-1. Follow steps 1 and 2 as outlined [here](https://github.com/raffyMartinez/faddotnet/wiki/Creating-multiple-Grid25-maps-in-one-go#opening-an-existing-layout-template-and-saved-grid-maps). When you click on the Results tab, you will see that it is empty.
-
-For example, someone gave you the template for Visayan Sea. When the layout template is displayed on the map it will look like this.
-![template open in window](https://user-images.githubusercontent.com/32430299/52831162-958f2400-310e-11e9-8b23-e96ef04c6477.jpg)
-
-As mentioned earlier, the results tab will be empty. To construct all four grid maps, right click on the list and select on Rebuild all Grid25 map on the shortcut menu.
-
-![rebuild all grid maps](https://user-images.githubusercontent.com/32430299/52834120-223fdf00-311b-11e9-9728-479772b3be1e.jpg).
-
-The software will build all the maps and the results is now filled up.
-
-![grid25 map after rebuild](https://user-images.githubusercontent.com/32430299/52834195-84004900-311b-11e9-92d4-1586d882334c.jpg)
 
 
 
