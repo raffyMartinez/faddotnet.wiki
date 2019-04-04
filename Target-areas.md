@@ -1,6 +1,7 @@
 Target areas are where a collection of fish landing sites are located. While there is no hard rule what defines a target area, usually it is a contiguous coastline, or a recognized ecosystem which can stretch in size from coves, to bays, to entire islands, or can be as large as biodiversity areas.
 
-So to create a new target area, we right click on the Database item that is found on the Navigation pane and choose New target area in the menu.
+### Creating a new target area
+To create a new target area, we open a shortcut menu by right clicking on the Database item that is found on the Navigation pane and clicking on New target area.
 
 ![new aoi](https://user-images.githubusercontent.com/32430299/49494966-6ea9ab80-f89c-11e8-9b4a-8560afe537a0.jpg)
 
