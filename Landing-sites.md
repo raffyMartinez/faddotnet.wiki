@@ -57,6 +57,16 @@ The choices that are available include:
 |New sampling|Adds a new fish landing sampling to a landing site.|
 |Delete|Deletes a landing site from the database.|
 
+### Editing a landing site
+To edit a landing site, first we need to select or click on any landing site. Then we can either:
+
+1. Right click on any landing site open a shortcut menu. Then we click on the Landing site properties menu.
+
+2. Double click on any item that is inside the encricled landing site properties.\
+![landing site properties encircled](https://user-images.githubusercontent.com/32430299/55530347-59bd1780-56d8-11e9-8a07-8f41486478e8.jpg)
+
+With either action, the landing site properties form will open allowing us to edit the landing site.
+
 ### Summary statistics
 Every time after a sampling is added to a landing site, the summary statistics gets updated. In the next example, Banban landing site already have five fish landings sampled, distributed among ten types of fishing gears. The numbers beside each gear shows the contribution of the gear to the total.
 
