@@ -6,7 +6,7 @@ So to create a new target area, we right click on the Database item that is foun
 
 You will be asked for the details of the new Target Area/AOI.
 
-![addnewaoi](https://user-images.githubusercontent.com/32430299/49495019-97ca3c00-f89c-11e8-9730-c1166503dd59.jpg)
+![create new targer area form](https://user-images.githubusercontent.com/32430299/55520613-b35d1c00-56af-11e9-965b-72db1f7e8a25.jpg)
 
 |Part|Description|
 |----|--------|
@@ -16,9 +16,10 @@ You will be asked for the details of the new Target Area/AOI.
 |4. Other grid tab|Used to define a fishing grid that other than Grid25. This is the older version of the grid map which is based on one nautical mile sized grids. This is only used for databases encoded using earlier versions of FAD|
 |5. MBR tab|Used to define the MBR or minimum bounding rectangle of the study area|
 |6. UTM zone selection|There are only 2 choices, Zone 50 and Zone 51. Zone 50 is used if the target area is in Palawan and vicinity. Zone 51 is used for other areas in the Philippines.|
-|7. Description and extent of Grid25 fishing ground grid maps|This is where we enter the extent of the fishing ground for the target area. We can use one or more maps per target area.<br><br> **NOTE:** If this information is missing, you will not be able to encode sampling data.|
-|8. Remove a map|Used to remove a grid map|
-|9. Add a map|Used to add a grid map|
+|7. Select sub-grid style|You can choose to have 4 (2x2), 9 (3x3), or no sub-grid.|
+|8. Description and extent of Grid25 fishing ground grid maps|This is where we enter the extent of the fishing ground for the target area. We can use one or more maps per target area.<br><br> **NOTE:** If this information is missing, you will not be able to encode sampling data.|
+|9. Remove a map|Used to remove a grid map|
+|10. Add a map|Used to add a grid map|
 
 The most important task that we have to do is to define the extent of the fishing ground of our target area. In order to do this, we use gridded maps of our fishing ground. We can use one or more maps for our fishing ground. It is encouraged to use more than one map in order to avoid squeezing into one map our gridded fishing ground. If we have a large fishing ground and is fitted into one piece of paper, it will always result in a very small grids that is hard to read and easy to commit mistakes.
 
