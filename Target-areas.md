@@ -41,6 +41,17 @@ The grid system status can be one of four values.
 
 FAD3 as a fisheries assessment database can only be fully used if the grid system is Grid25. Other grid system makes FAD3 a read-only database, and mapping functions cannot be used.
 
+### Editing a target area
+Select any target area by clicking on a target area name in the navigation pane. Then we can either:
+
+1. Open a shortcut menu by right-clicking on a target area and select Target area properties.\
+![edit target area menu](https://user-images.githubusercontent.com/32430299/55524349-a0524800-56bf-11e9-8620-245ee15f6dd8.jpg)
+
+2. Or we double click on any of the items inside the encircled target area properties.\
+![target area properties encircled](https://user-images.githubusercontent.com/32430299/55524469-1eaeea00-56c0-11e9-821b-93683609b447.jpg)
+
+Using either actions, we will open the target area properties form. We can then proceed to edit 
+
 ### Summary statistics
 Below the properties are the summary statistics of the target area. Since this is a new target area, statistics such as number of samplings is zero. Years sampling, enumerators, and landing sites are all blank. Fishery inventories likewise is zero.
 
