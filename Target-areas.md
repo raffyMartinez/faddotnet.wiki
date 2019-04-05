@@ -46,11 +46,11 @@ Select any target area by clicking on a target area name in the navigation pane.
 
 1. Open a shortcut menu by right-clicking on a target area and select Target area properties.\
 ![edit target area menu](https://user-images.githubusercontent.com/32430299/55524349-a0524800-56bf-11e9-8620-245ee15f6dd8.jpg)
-
+<br>
 
 2. Or we double click on any of the items inside the encircled target area properties.\
 ![target area properties encircled](https://user-images.githubusercontent.com/32430299/55524469-1eaeea00-56c0-11e9-821b-93683609b447.jpg)
-
+<br>
 
 Using either actions, we will open the target area properties form. We can then proceed to edit 
 
