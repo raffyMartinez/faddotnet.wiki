@@ -22,6 +22,7 @@ The installer for the software as well as the latest updates are all found on th
   - [Creating multiple Grid25 maps](https://github.com/raffyMartinez/faddotnet/wiki/Creating-multiple-Grid25-maps-in-one-go)
   - [Saving Grid25 maps to a shapefile](https://github.com/raffyMartinez/faddotnet/wiki/Saving-Grid25-maps-to-shapefile)
   - [Saving Grid25 maps to a graphic file](https://github.com/raffyMartinez/faddotnet/wiki/Saving-Grid25-maps-to-a-graphic-file)
+  - [Download a PDF booklet on grid mapping using FAD3](https://github.com/raffyMartinez/faddotnet/wiki/Download-a-PDF-booklet-on-creating-grid-maps-using-FAD3)
 - [Defining extent of target area fishing ground](https://github.com/raffyMartinez/faddotnet/wiki/Defining-extent-of-target-area-fishing-ground)
 - [Use multiple and smaller grid maps in a target area](https://github.com/raffyMartinez/faddotnet/wiki/Use-multiple-and-smaller-grid-maps-in-a-target-area)
 - [Enumerators](https://github.com/raffyMartinez/faddotnet/wiki/Enumerators)
