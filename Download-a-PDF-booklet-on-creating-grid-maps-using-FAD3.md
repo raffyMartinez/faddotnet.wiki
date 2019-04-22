@@ -1,1 +1,1 @@
-You can now [download a booklet on Grid mapping using FAD3]([Grid25 maps.pdf](https://github.com/raffyMartinez/faddotnet/files/3102573/Grid25.maps.pdf)).
+You can now [download a PDF bookelt](https://github.com/raffyMartinez/faddotnet/files/3102573/Grid25.maps.pdf) on grid mapping using FAD3
