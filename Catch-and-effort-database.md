@@ -37,7 +37,7 @@ The data written in the forms are encoded to the database. New fish landing samp
 
 The window for encoding sampling data will open.
 
-![sampling form](https://user-images.githubusercontent.com/32430299/62331139-9580b600-b4ed-11e9-8c67-d81b195705e9.jpg)
+![sampling form](https://user-images.githubusercontent.com/32430299/62331717-5bb0af00-b4ef-11e9-8564-4167c8679bc1.jpg)
 
 This form has the following parts.
 
