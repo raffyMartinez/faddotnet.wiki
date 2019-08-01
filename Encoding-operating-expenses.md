@@ -9,3 +9,5 @@ This will open a form where you can input expenses, similar to our example:
 To encode individual expense items such as fuel, motor oil, and supplies, click on the green colored Add button. To delete an expense item, make sure it is selected and then click on the black Remove button.
 
 To delete the entire operating expense data, click on the delete button.
+
+Clicking on the OK button will save any edits while the Cancel button will close the form without saving any edits.
