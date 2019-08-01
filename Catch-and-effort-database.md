@@ -76,8 +76,8 @@ This form has the following parts.
 |31|Opens a window for inputting vessel dimension|
 |32|Displays operating expenses for this fishing operation|
 |33|Notes|
-|32|Cancel and closes the window|
-|33|Saves the sampling data|
+|33|Cancel and closes the window|
+|34|Saves the sampling data|
 
 ### Encoding data for the first time
 There are some things to know the first few times fish landing data is encoded into the database. One is that FAD does not know what fishing gears are operated in the target area. Another thing is that FAD does not know the specs/characteristics of the fishing gears that are used. These information will be supplied by you.
