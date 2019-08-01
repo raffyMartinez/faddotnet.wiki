@@ -37,7 +37,7 @@ The data written in the forms are encoded to the database. New fish landing samp
 
 The window for encoding sampling data will open.
 
-![sampling form](https://user-images.githubusercontent.com/32430299/49980066-d6db4a00-ff8c-11e8-88d7-e59a250fa338.jpg)
+![sampling form](https://user-images.githubusercontent.com/32430299/62331139-9580b600-b4ed-11e9-8c67-d81b195705e9.jpg)
 
 This form has the following parts.
 
@@ -68,12 +68,14 @@ This form has the following parts.
 |23|Time gear was hauled|No|
 |24|Number of times gear was hauled|No|
 |25|Number of fishers|No|
-|26|Select type of vessel used||
-|27|Engine used||
-|28|Engine horsepower||
-|29|Dimension of fishing vessel|
-|30|Opens a window for inputting vessel dimension|
-|31|Notes|
+|26|Vessel identifier|
+|27|Select type of vessel used||
+|28|Engine used||
+|29|Engine horsepower||
+|30|Dimension of fishing vessel|
+|31|Opens a window for inputting vessel dimension|
+|32|Displays operating expenses for this fishing operation|
+|33|Notes|
 |32|Cancel and closes the window|
 |33|Saves the sampling data|
 
