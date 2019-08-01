@@ -68,14 +68,14 @@ This form has the following parts.
 |23|Time gear was hauled|No|
 |24|Number of times gear was hauled|No|
 |25|Number of fishers|No|
-|26|Vessel identifier|
-|27|Select type of vessel used||
-|28|Engine used||
-|29|Engine horsepower||
-|30|Dimension of fishing vessel|
-|31|Opens a window for inputting vessel dimension|
-|32|Displays operating expenses for this fishing operation|
-|33|Notes|
+|26|Vessel identifier|No|
+|27|Select type of vessel used|Yes|
+|28|Engine used|No|
+|29|Engine horsepower|No|
+|30|Dimension of fishing vessel|No|
+|31|Opens a window for inputting vessel dimension|No|
+|32|Displays operating expenses for this fishing operation|No|
+|33|Notes|No|
 |33|Cancel and closes the window|
 |34|Saves the sampling data|
 
