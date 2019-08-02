@@ -6,7 +6,7 @@ To get to the summary, click to open a target area (1), then click (2) to open a
 
 The summary will have the following columns.
 |Column name|Description|
-|-|-|
+|---|---|
 |Reference #|Reference number of the sampling data that is encoded in the database|
 |Sampling date|Date sampling was conducted|
 |Catch composition|Number of species comprising the catch|
