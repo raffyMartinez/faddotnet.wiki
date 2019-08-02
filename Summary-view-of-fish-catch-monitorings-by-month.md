@@ -5,6 +5,7 @@ FAD3 has a summary view that shows a list of fish catch monitorings by month. It
 To get to the summary, click to open a target area (1), then click (2) to open a landing site, click on (3) to open a fishing gear, then click on any month (4) to view a summary view.
 
 The summary will have the following columns.
+
 |Column name|Description|
 |---|---|
 |Reference #|Reference number of the sampling data that is encoded in the database|
