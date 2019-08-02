@@ -1,4 +1,4 @@
-FAD3 has a summary view that shows a list of fish catch monitorings that were encoded. This list is specific to a target area/landing site/fishing gear and month sampled. It is similar to our next example shown below.
+FAD3 has a summary view that shows a list of [encoded fish catch monitoring](https://github.com/raffyMartinez/faddotnet/wiki/Catch-and-effort-database#adding-a-new-sampling). This list is specific to a target area/landing site/fishing gear and month sampled. It is similar to our next example shown below.
 
 ![summary view fish catch monitoring](https://user-images.githubusercontent.com/32430299/62356636-1c607d80-b544-11e9-9ba2-89c19c480bcf.jpg)
 
