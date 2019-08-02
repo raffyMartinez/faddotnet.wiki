@@ -1,6 +1,4 @@
-After encoding effort data, the next thing that we will encode is catch composition. 
-
-After saving effort data, we will now see the data that is already saved in the database.
+After saving effort data, we will now see that the data is already saved in the database. So the next thing that we will do is to encode catch composition. 
 
 Click on the Catch button to view the catch composition table.
 
