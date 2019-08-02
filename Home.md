@@ -19,6 +19,7 @@ The installer for the software as well as the latest updates are all found on th
 - [Landing sites](https://github.com/raffyMartinez/faddotnet/wiki/Landing-sites)
 - [Catch and effort](https://github.com/raffyMartinez/faddotnet/wiki/Catch-and-effort-database)
   - [Expenses of fishing operation](https://github.com/raffyMartinez/faddotnet/wiki/Encoding-operating-expenses)
+  - [Catch composition](https://github.com/raffyMartinez/faddotnet/wiki/Catch-composition)
 - [Summary view of fishing effort](https://github.com/raffyMartinez/faddotnet/wiki/Summary-view-of-fish-catch-monitorings-by-month)
 - [Viewing details of a fishing effort](https://github.com/raffyMartinez/faddotnet/wiki/Viewing-the-catch-and-effort-data-of-a-fishing-operation)
 - [Editing the data of a fishing effort](https://github.com/raffyMartinez/faddotnet/wiki/Editing-the-data-of-a-fishing-operation)
