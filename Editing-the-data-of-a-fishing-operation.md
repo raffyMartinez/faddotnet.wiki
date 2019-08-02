@@ -1,0 +1,3 @@
+If you want to edit the data of a fishing effort/fishing operation that is already saved in the database, (open the detail view)[https://github.com/raffyMartinez/faddotnet/wiki/Viewing-the-catch-and-effort-data-of-a-fishing-operation] of the effort and double click anywhere on the data.
+
+![editing saved fishing effort](https://user-images.githubusercontent.com/32430299/62359170-d528bb80-b548-11e9-8199-7e1e6032ef01.jpg)
