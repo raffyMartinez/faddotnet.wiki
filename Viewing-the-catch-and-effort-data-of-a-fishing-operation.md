@@ -1,4 +1,4 @@
-To view the catch and effort data from a fishing operation, open a summary view of the gear and landing site that you are interested in.
+To view the catch and effort data from a fishing operation, [open a summary view](https://github.com/raffyMartinez/faddotnet/wiki/Summary-view-of-fish-catch-monitorings-by-month) of the gear and landing site that you are interested in.
 
 Then double click on any row in the summary view. The details of the selected row will open.
 
