@@ -19,6 +19,7 @@ The installer for the software as well as the latest updates are all found on th
 - [Landing sites](https://github.com/raffyMartinez/faddotnet/wiki/Landing-sites)
 - [Catch and effort](https://github.com/raffyMartinez/faddotnet/wiki/Catch-and-effort-database)
   - [Expenses of fishing operation](https://github.com/raffyMartinez/faddotnet/wiki/Encoding-operating-expenses)
+- [Summary view of fishing effort](https://github.com/raffyMartinez/faddotnet/wiki/Summary-view-of-fish-catch-monitorings-by-month)
 - [Grid25 fishing ground maps](https://github.com/raffyMartinez/faddotnet/wiki/Grid25-fishing-ground-maps)
   - [Creating a Grid25 map](https://github.com/raffyMartinez/faddotnet/wiki/Creating-a-Grid25-map)
   - [Creating multiple Grid25 maps](https://github.com/raffyMartinez/faddotnet/wiki/Creating-multiple-Grid25-maps-in-one-go)
