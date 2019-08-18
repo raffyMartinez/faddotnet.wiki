@@ -12,10 +12,6 @@ As seen near the button, there is a Operating expenses field. The "x" indicates 
 
 Double clicking on the detail view will open the form for editing or adding a new fish catch monitoring sampling. There is a new text field and a new button on the form.
 
-A row with an "x" on the Expenses column indicates that the fish catch monitoring has fishing expense column already encoded.
-
-The form for encoding details of the sampled catch, there will be a new text field and a new button for expenses.
-
 ![updated sampling form with expenses](https://user-images.githubusercontent.com/32430299/63220592-c59ea900-c1bd-11e9-850c-00e8ca21e2ae.jpg)
 
 To add or edit operating costs, click on the Costs button. This will open the Cost of operation form.
