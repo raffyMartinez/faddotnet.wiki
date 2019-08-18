@@ -18,4 +18,14 @@ To add or edit operating costs, click on the Costs button. This will open the Co
 
 ![Cost of operation form](https://user-images.githubusercontent.com/32430299/63220477-1c56b380-c1bb-11e9-8a76-bc56cd4fb0aa.jpg)
 
+To add a new cost item, click on the "+" button. To remove an expense item, select it on the list and then click on the "-' button. To delete the entire expense data, click on the Delete button. 
+
+To edit an existing expense item, double click it on the list.
+
+The edit expense item form allows you to input the name, amount, unit, and number of units of the expense.
+
+![edit cost item](https://user-images.githubusercontent.com/32430299/63220729-5d04fb80-c1c0-11e9-95b0-73efa9a68fa3.jpg)
+
+As seen on the form, expense items and units can be selected using drop-down lists. Selecting from drop-down lists will minimize but won't prevent spelling variations of items.
+
 
