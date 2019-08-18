@@ -4,9 +4,15 @@ The sampling form has a button that allows operating expenses to be encoded.
 
 This will open a form where you can input expenses, similar to our example:
 
-![cost of operation form](https://user-images.githubusercontent.com/32430299/62332052-9a933480-b4f0-11e9-8383-711affc6e515.jpg)
+![cost of operation form_new](https://user-images.githubusercontent.com/32430299/63220477-1c56b380-c1bb-11e9-8a76-bc56cd4fb0aa.jpg)
 
 To encode individual expense items such as fuel, motor oil, and supplies, click on the green colored Add button. To delete an expense item, make sure it is selected and then click on the black Remove button.
+
+This opens another form where the details of each operating expense can be inputted.
+
+![cost of fishing expense item form](https://user-images.githubusercontent.com/32430299/63220498-6cce1100-c1bb-11e9-90e2-8a2d003b756d.jpg)
+
+Click on the Ok button to save the expense item.
 
 To delete the entire operating expense data, click on the delete button.
 
