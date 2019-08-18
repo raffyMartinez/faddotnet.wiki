@@ -1,0 +1,25 @@
+## August 18, 2019 update
+
+In this update, you will be able to include expense per operation for each fishing trip. In the summary overview that lists the samplings encoded for each month, you will see the a new column.
+
+![cost column in overview](https://user-images.githubusercontent.com/32430299/63220533-6724fb00-c1bc-11e9-9adf-8847bfe3833b.jpg)
+
+When a row in the summary view is double clicked, it will open the details view of that sampling.
+
+![Detail of a fishing operation](https://user-images.githubusercontent.com/32430299/62358350-1ddf7500-b547-11e9-97df-346b7cff0258.jpg)
+
+As seen near the button, there is a Operating expenses field. The "x" indicates that the operating expenses for the sampling is encoded into the database.
+
+Double clicking on the detail view will open the form for editing or adding a new fish catch monitoring sampling. There is a new text field and a new button on the form.
+
+A row with an "x" on the Expenses column indicates that the fish catch monitoring has fishing expense column already encoded.
+
+The form for encoding details of the sampled catch, there will be a new text field and a new button for expenses.
+
+![updated sampling form with expenses](https://user-images.githubusercontent.com/32430299/63220592-c59ea900-c1bd-11e9-850c-00e8ca21e2ae.jpg)
+
+To add or edit operating costs, click on the Costs button. This will open the Cost of operation form.
+
+![Cost of operation form](https://user-images.githubusercontent.com/32430299/63220477-1c56b380-c1bb-11e9-8a76-bc56cd4fb0aa.jpg)
+
+
