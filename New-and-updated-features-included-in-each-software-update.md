@@ -8,9 +8,9 @@ When a row in the summary view is double clicked, it will open the details view 
 
 ![Detail of a fishing operation](https://user-images.githubusercontent.com/32430299/62358350-1ddf7500-b547-11e9-97df-346b7cff0258.jpg)
 
-As seen near the button, there is a Operating expenses field. The "x" indicates that the operating expenses for the sampling is encoded into the database.
+As seen near the bottom, there is a Operating expenses field. The "x" indicates that the operating expenses for the sampling is encoded into the database.
 
-Double clicking on the detail view will open the form for editing or adding a new fish catch monitoring sampling. There is a new text field and a new button on the form.
+Double clicking on the detail view will open the form for editing or adding a new fish catch monitoring sampling. As shown in the form below, there is a new text field and a new button on the form.
 
 ![updated sampling form with expenses](https://user-images.githubusercontent.com/32430299/63220592-c59ea900-c1bd-11e9-850c-00e8ca21e2ae.jpg)
 
