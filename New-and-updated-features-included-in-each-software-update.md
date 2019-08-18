@@ -1,6 +1,6 @@
 ## August 18, 2019 update
 
-In this update, you will be able to include expense per operation for each fishing trip. In the summary overview that lists the samplings encoded for each month, you will see the a new column.
+In this update, you will be able to include expense per operation for each fishing trip. In the summary overview that lists the samplings encoded for each month, you will see a new column for fishing expense. If a column has an "x" on it, it means that the expenses for the sampled fishing effort is already saved in the database.
 
 ![cost column in overview](https://user-images.githubusercontent.com/32430299/63220533-6724fb00-c1bc-11e9-9adf-8847bfe3833b.jpg)
 
