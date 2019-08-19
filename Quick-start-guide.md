@@ -9,6 +9,7 @@
 |7. Import local names of fishing gears||
 |8. Create a new target area|[Creating or editing a target area](https://github.com/raffyMartinez/faddotnet/wiki/Target-areas)|
 |9. Create landing sites within the target area|[Creating or editing a landing site](https://github.com/raffyMartinez/faddotnet/wiki/Landing-sites)|
-|10. Add a new sampling in a landing site||
-|11. Add catch composition to a sampled effort||
-|12. Add meristic data to catch (Length frequency or Length/Sex/Weight/Gonadal maturity stage)||
+|10. View a list of samplings in a landing site|[Listing of samplings by a gear, by month in a landing site](https://github.com/raffyMartinez/faddotnet/wiki/Summary-view-of-fish-catch-monitorings-by-month)|
+|11. Add a new sampling in a landing site||
+|12. Add catch composition to a sampled effort||
+|13. Add meristic data to catch (Length frequency or Length/Sex/Weight/Gonadal maturity stage)||
