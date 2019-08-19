@@ -2,11 +2,13 @@
 * [Download and install FAD](https://github.com/raffyMartinez/faddotnet/wiki/Installing-FAD)
 * [Download and install MapWinGIS](https://github.com/raffyMartinez/faddotnet/wiki/Installing-the-mapping-component)
 
+
 2. Be aware of the installation folder and its importance. Every time you update FAD software, the updates should be applied to the files inside the installation folder.
 * [The installation folder](https://github.com/raffyMartinez/faddotnet/wiki/The-installation-folder)
 * [What to do after FAD is installed](https://github.com/raffyMartinez/faddotnet/wiki/Opening-FAD-for-the-first-time)
 
-Create a new database or you can use an existing database.
+
+3. Create a new database or you can use an existing database.
 
 Import species names of fishery products like fish, squids, crustaceans (shrimps and crabs)
 
