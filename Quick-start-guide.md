@@ -7,7 +7,7 @@
 |5. Import local names of fishery products||
 |6. Import fishing gears||
 |7. Import local names of fishing gears||
-|8. Create a new target area||
+|8. Create a new target area|[Creating or editing a new target area](https://github.com/raffyMartinez/faddotnet/wiki/Target-areas)|
 |9. Create landing sites within the target area||
 |10. Add a new sampling in a landing site||
 |11. Add catch composition to a sampled effort||
