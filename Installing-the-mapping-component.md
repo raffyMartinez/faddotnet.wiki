@@ -5,7 +5,7 @@ Mapwindows is installed separately from FAD. It can be downloaded at [Mapwindows
 **NOTE:** The Fisheries Assessment Database software will work even if the mapping software is not installed.
 
 Here is a step by step guide to installing the mapping component
-1. Get a copy of the installer. Make sure to download the 32-bit version.
+1. Get a copy of the installer. Make sure to [download the 32-bit version](https://github.com/MapWindow/MapWinGIS/releases/download/v4.9.6.0/MapWinGIS-only-v4.9.6.1-Win32.exe).
 
 ![Mapwingis installer](https://user-images.githubusercontent.com/32430299/49483652-faa4de80-f86e-11e8-90a8-2e4438c62eef.jpg)
 
