@@ -1,3 +1,6 @@
+## November 14, 2019 update
+This update fixed a bug where the weight of an individual fish that are measured for gonadal maturity stage cannot be shown on the form.
+
 ## August 18, 2019 update
 
 In this update, you will be able to include expense per operation for each fishing trip. In the summary overview that lists the samplings encoded for each month, you will see a new column for fishing expense. If a column has an "x" on it, it means that the expenses for the sampled fishing effort is already saved in the database.
