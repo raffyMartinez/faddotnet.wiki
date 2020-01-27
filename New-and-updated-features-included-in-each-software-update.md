@@ -1,3 +1,15 @@
+## January 27, 2020 update
+A viewer that displays the complete gear specification and operating expense for a sampled landed catch has been added. Please refer to the screenshot for guidance.
+
+
+![view specs and expense 1](https://user-images.githubusercontent.com/32430299/73167503-ea1a8c00-4132-11ea-840f-0dcc759bc665.jpg)
+Right click to get a context menu
+
+
+![view specs and expense 2](https://user-images.githubusercontent.com/32430299/73167505-ea1a8c00-4132-11ea-9803-b6143b873ca4.jpg)
+The fishing gear specifications and cost of operation for the selected fishing operation is displayed.
+
+
 ## November 14, 2019 update
 This update fixed a bug where the weight of an individual fish that are measured for gonadal maturity stage cannot be shown on the form.
 
