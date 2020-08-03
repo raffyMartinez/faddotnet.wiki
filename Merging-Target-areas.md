@@ -22,6 +22,16 @@ It is possible to encode fish landing data in separate computers. To join the da
 
 ![merge - merge source to destination form](https://user-images.githubusercontent.com/32430299/89145151-71353a80-d582-11ea-8d98-8d86a01032d7.jpg)<br><br>
 
-7. To start merging, check the Confirmation box then click the Merge button.
+7.If possible conflicts on reference numbers are detected, click on the View conflicts button to see a graph that shows what range of numbers are conflicting. If the source target area is a copy of the destination target area, then the conflicts are expected and is not a problem. However, if the source database is not a copy, then it is very possible that you will have different samplings with the same reference number. The solution is to make the source reference numbers bigger in order to prevent conflicts. 
 
-8. After a short while, you will see a message telling you that the merging was finished.
+![merge - conflcts](https://user-images.githubusercontent.com/32430299/89151083-aba6d380-d592-11ea-9ab2-af815e8f4f08.jpg)<br><br>
+
+7. If you click on the View results button, you will see a graph that compares the number of records between source and destination target areas. Since we have not merged yet, the values for Destination after (orange bars) are all zeros.
+
+![merge-results before](https://user-images.githubusercontent.com/32430299/89151086-aea1c400-d592-11ea-8949-de079de708d3.jpg)<br><br>
+
+8. To start merging, check the Confirmation box then click the Merge button.
+
+9. After a short while, you will see a message telling you that the merging was finished.
+
+10. If you click again on the View results button, you will see an updated graph of record counts. From this graph, the ideal result should show that record counts for destination after merging and source should be the same.
