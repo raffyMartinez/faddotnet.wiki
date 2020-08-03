@@ -39,3 +39,7 @@ It is possible to encode fish landing data in separate computers. To join the da
 10. If you click again on the View results button, you will see an updated graph of record counts. From this graph, the ideal result should show that counts for Destination after and Source should be the same.
 
 ![merge-results after](https://user-images.githubusercontent.com/32430299/89151462-9da58280-d593-11ea-8b74-6ea84f101a54.jpg)<br><br>
+
+11. You can also view the numerical data that is used to make the graphs. Just click on the Export results button
+
+![merge-export results](https://user-images.githubusercontent.com/32430299/89168697-ce93b080-d5af-11ea-9b51-85cb2f2e4bd6.jpg)
