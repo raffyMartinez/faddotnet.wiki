@@ -53,4 +53,4 @@ The installer for the software as well as the latest updates are all found on th
 - [Spatio-temporal data](https://github.com/raffyMartinez/faddotnet/wiki/Spatio-temporal-oceanographic-datasets)
   - [Using FAD to map spatio-temporal data](https://github.com/raffyMartinez/faddotnet/wiki/Mapping-spatio-temporal-data)
   - [Using FAD to download spatio-temporal data](https://github.com/raffyMartinez/faddotnet/wiki/Using-FAD3-to-download-gridded-oceanographic-data-using-ERDDAP)
-  - [Merging data encoded using different computers to one single database](https://github.com/raffyMartinez/faddotnet/wiki/Merging-Target-areas)
+- [Merging data encoded using different computers to one single database](https://github.com/raffyMartinez/faddotnet/wiki/Merging-Target-areas)
