@@ -26,7 +26,7 @@ It is possible to encode fish landing data in separate computers. To join the da
 
 ![merge - conflcts](https://user-images.githubusercontent.com/32430299/89151083-aba6d380-d592-11ea-9ab2-af815e8f4f08.jpg)<br><br>
 
-7. If you click on the View results button, you will see a graph that compares the number of records between source and destination target areas. Since we have not merged yet, the values for Destination after (orange bars) are all zeros.
+7. If you click on the View results button, you will see a graph that compares the number of records between source and destination target areas. Since we have not merged yet, the values for Destination after (orange bars) are all zeros - hence are not visible in the graph
 
 ![merge-results before](https://user-images.githubusercontent.com/32430299/89151086-aea1c400-d592-11ea-8949-de079de708d3.jpg)<br><br>
 
