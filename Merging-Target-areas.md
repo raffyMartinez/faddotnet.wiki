@@ -22,3 +22,6 @@ It is possible to encode fish landing data in separate computers. To join the da
 
 ![merge - merge source to destination form](https://user-images.githubusercontent.com/32430299/89145151-71353a80-d582-11ea-8d98-8d86a01032d7.jpg)<br><br>
 
+7. To start merging, check the Confirmation box then click the Merge button.
+
+8. After a short while, you will see a message telling you that the merging was finished.
