@@ -16,7 +16,7 @@ It is possible to encode fish landing data in separate computers. To join the da
 
 ![merge - source database](https://user-images.githubusercontent.com/32430299/89145153-74302b00-d582-11ea-97c3-c90986eecda0.jpg)<br><br>
 
-5. Check one database. Then click on the Merge to destination button.
+5. Check one target area. Then click on the Merge to destination button.
 
 6. You will see the statistics of the destination target area. Compare statistics of source and destination to verify.
 
