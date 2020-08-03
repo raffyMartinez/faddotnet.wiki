@@ -34,4 +34,8 @@ It is possible to encode fish landing data in separate computers. To join the da
 
 9. After a short while, you will see a message telling you that the merging was finished.
 
-10. If you click again on the View results button, you will see an updated graph of record counts. From this graph, the ideal result should show that record counts for destination after merging and source should be the same.
+![merge - finished](https://user-images.githubusercontent.com/32430299/89151377-68009980-d593-11ea-90d9-5b59e64c90e1.jpg)<br><br>
+
+10. If you click again on the View results button, you will see an updated graph of record counts. From this graph, the ideal result should show that counts for Destination after and Source should be the same.
+
+![merge-results after](https://user-images.githubusercontent.com/32430299/89151462-9da58280-d593-11ea-8b74-6ea84f101a54.jpg)<br><br>
