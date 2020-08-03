@@ -40,6 +40,6 @@ It is possible to encode fish landing data in separate computers. To join the da
 
 ![merge-results after](https://user-images.githubusercontent.com/32430299/89151462-9da58280-d593-11ea-8b74-6ea84f101a54.jpg)<br><br>
 
-11. You can also view the numerical data that is used to make the graphs. Just click on the Export results button
+11. You can also view the numerical data that is used to make the graphs. When you click on the Export results button, you can save the results either as a csv or a txt file. You can open a csv file in excel.
 
 ![merge-export results](https://user-images.githubusercontent.com/32430299/89168697-ce93b080-d5af-11ea-9b51-85cb2f2e4bd6.jpg)
