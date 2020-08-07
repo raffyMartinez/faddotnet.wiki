@@ -2,7 +2,7 @@ It is possible to encode fish landing data in separate computers. To join the da
 
 But before doing any merging, it is important that you already have a backup copy of the database that will contain the merged data. This database is the destination database because it will receive the data from the source database.
 
-1. To merge database, first select a target area. This is the destination database. 
+1. To merge database, first select a target area. This is the destination target area. 
 
 ![merge -select AOI](https://user-images.githubusercontent.com/32430299/89145158-772b1b80-d582-11ea-8cc5-37f699413a20.jpg)<br><br>
 
@@ -24,7 +24,7 @@ But before doing any merging, it is important that you already have a backup cop
 
 ![merge - merge source to destination form](https://user-images.githubusercontent.com/32430299/89145151-71353a80-d582-11ea-8d98-8d86a01032d7.jpg)<br><br>
 
-7.If possible conflicts on reference numbers are detected, click on the View conflicts button to see a graph that shows what range of numbers are conflicting. If the source target area is a copy of the destination target area, then the overlaps are expected and is not a problem. However, if the source database is not a copy, then it is very possible that you will have different samplings with the same reference number. The solution is to make the source reference numbers bigger in order to prevent conflicts. 
+7.If possible conflicts on reference numbers are detected, click on the View conflicts button to see a graph that shows what range of numbers are conflicting. If the source target area is a copy of the destination target area, then these are overlaps and are not conflicts. Overlaps are expected and is not a problem. However, if the source database is not a copy, then it is very possible that you will have different samplings with the same reference number. The solution is to make the source reference numbers bigger in order to prevent conflicts. 
 
 ![merge - conflcts](https://user-images.githubusercontent.com/32430299/89151083-aba6d380-d592-11ea-9ab2-af815e8f4f08.jpg)<br><br>
 
